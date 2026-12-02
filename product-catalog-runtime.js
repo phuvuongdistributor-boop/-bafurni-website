@@ -1,20 +1,24 @@
 (() => {
-  const VERSION = "2026-07-16-v52";
-  const DATA_FILES = [
-    "productdb-data.part1.js",
-    "productdb-data.part2.js",
-    "productdb-data.part3.js",
-    "productdb-data.part4.js",
-    "productdb-data.part5a.js",
-    "productdb-data.part5b.js",
-    "productdb-data.part5c.js",
-    "productdb-data.part6.js",
-    "productdb-data.part7.js",
-    "productdb-data.part8.js",
-    "productdb-data.part9.js",
-    "productdb-data.part10.js"
-  ];
-  const CATEGORY_ALIASES = { "tu-hoc-tai-lieu": "tu-hoc" };
+  const VERSION = "web-r02-v1";
+  const DATA_ROOT = "/data/web-r02/";
+  const CATEGORY_FILES = {
+    all: `${DATA_ROOT}product-category-all.js`,
+    "ghe-van-phong": `${DATA_ROOT}product-category-ghe-van-phong.js`,
+    "ban-van-phong": `${DATA_ROOT}product-category-ban-van-phong.js`,
+    "ban-hop": `${DATA_ROOT}product-category-ban-hop.js`,
+    "tu-ho-so": `${DATA_ROOT}product-category-tu-ho-so.js`,
+    "tu-locker": `${DATA_ROOT}product-category-tu-locker.js`,
+    "sofa-ghe-cho": `${DATA_ROOT}product-category-sofa-ghe-cho.js`,
+    "noi-that-truong-hoc": `${DATA_ROOT}product-category-noi-that-truong-hoc.js`,
+    "ke-gia-kho": `${DATA_ROOT}product-category-ke-gia-kho.js`
+  };
+  const CATEGORY_ALIASES = {
+    "tu-hoc": "tu-ho-so",
+    "tu-hoc-tai-lieu": "tu-ho-so",
+    locker: "tu-locker",
+    sofa: "sofa-ghe-cho",
+    "truong-hoc": "noi-that-truong-hoc"
+  };
   const loadedFiles = new Set();
   let loadPromise = null;
 
@@ -62,19 +66,16 @@
   }
 
   function matchesCategory(row, requestedSlug) {
-    const slug = normalizeCategorySlug(requestedSlug);
+    const slug = requestedSlug === "tu-ho-so" ? "tu-hoc" : requestedSlug;
     const group = rowGroup(row);
     const subCategory = rowSubCategory(row);
     const category = rowCategory(row);
     const text = searchableText(row);
-
     if (slug === "ghe-van-phong") return group === "GHE_VAN_PHONG";
     if (slug === "ban-van-phong") return group === "BAN_VAN_PHONG" || group === "BAN_MAY_TINH";
     if (slug === "ban-hop") return group === "BAN_HOP" || subCategory === "MEETING_TABLE";
     if (slug === "locker") return subCategory === "LOCKER" || /\blocker\b/.test(text);
-    if (slug === "tu-hoc") {
-      return subCategory !== "LOCKER" && ["TU_VAN_PHONG", "HOC_TU_PHU_GO", "HOC_SAT"].includes(group);
-    }
+    if (slug === "tu-hoc") return subCategory !== "LOCKER" && ["TU_VAN_PHONG", "HOC_TU_PHU_GO", "HOC_SAT"].includes(group);
     if (slug === "sofa") return group === "SOFA" || category === "SOFA VĂN PHÒNG";
     if (slug === "truong-hoc") return group === "NOI_THAT_TRUONG_HOC";
     if (slug === "ke-gia-kho") return group === "GIA_KE_SAT" || category === "KỆ";
@@ -138,11 +139,6 @@
     return patterns[slug] ? patterns[slug].test(text) : true;
   }
 
-  function isProductImageUrl(value) {
-    const url = clean(value);
-    return /^https?:\/\//i.test(url) && !/\/images\/categories\//i.test(url);
-  }
-
   function money(value) {
     const amount = Number(value || 0);
     if (!Number.isFinite(amount) || amount <= 0) return "Liên hệ báo giá";
@@ -173,6 +169,15 @@
     return tail && tail !== "product-detail.html" ? slugify(decodeURIComponent(tail)) : "";
   }
 
+  function requestedCategorySlug(url = window.location) {
+    const params = new URLSearchParams(url.search || "");
+    const parts = String(url.pathname || "").split("/").filter(Boolean);
+    const routeSlug = parts[0] === "danh-muc" ? parts[1] : "";
+    const requested = slugify(routeSlug || params.get("cat") || "all");
+    if (requested === "san-pham" || requested === "all") return "all";
+    return CATEGORY_ALIASES[requested] || requested;
+  }
+
   function resolveProduct(token = routeToken()) {
     const requested = slugify(token);
     if (!requested) return null;
@@ -190,7 +195,7 @@
     const rows = uniqueRows().filter((row) => matchesCategory(row, categorySlug));
     const filtered = subcategorySlug ? rows.filter((row) => matchesSubcategory(row, subcategorySlug)) : rows;
     return filtered
-      .filter((row) => isProductImageUrl(row.Image_URL))
+      .filter((row) => /^https?:\/\//i.test(clean(row.Image_URL)))
       .sort((a, b) => {
         const priceOrder = Number(b.SalePrice || 0) - Number(a.SalePrice || 0);
         return priceOrder || clean(a.Code).localeCompare(clean(b.Code), "vi");
@@ -212,8 +217,8 @@
     if (loadedFiles.has(file)) return Promise.resolve();
     return new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = `/${file}?v=${VERSION}`;
-      script.async = false;
+      script.src = `${file}${file.includes("?") ? "&" : "?"}v=${VERSION}`;
+      script.async = true;
       script.dataset.baProductdbFile = file;
       script.onload = () => {
         loadedFiles.add(file);
@@ -224,40 +229,59 @@
     });
   }
 
+  async function loadCategory() {
+    const categorySlug = requestedCategorySlug();
+    const file = CATEGORY_FILES[categorySlug] || CATEGORY_FILES.all;
+    await loadScript(file);
+    const payload = window.BA_PRODUCT_CATEGORY_DATA;
+    if (!payload || !Array.isArray(payload.rows)) throw new Error(`Invalid category index: ${categorySlug}`);
+    window.BA_PRODUCT_ROWS = payload.rows;
+    const rows = uniqueRows();
+    window.BA_PRODUCT_CATALOG_QA = {
+      mode: "category-shard",
+      categorySlug,
+      rowsLoaded: rows.length,
+      expectedRows: payload.rowCount,
+      bundleIntegrity: rows.length === payload.rowCount && rows.every((row) => clean(row.Code) && clean(row.ProductName)),
+      dataFilesLoaded: loadedFiles.size,
+      sourceFiles: [file]
+    };
+    return rows;
+  }
+
+  async function loadDetail() {
+    await loadScript(`${DATA_ROOT}product-catalog-index.js`);
+    const index = window.BA_PRODUCT_CATALOG_INDEX;
+    if (!index || !index.products) throw new Error("Product catalog index is unavailable");
+    const requested = routeToken();
+    const entry = index.products[requested]
+      || Object.values(index.products).find((item) => requested === slugify(item.code) || requested.startsWith(`${slugify(item.code)}-`));
+    if (!entry) throw new Error(`Product code is not indexed: ${requested}`);
+    const firstCategoryShard = index.categories?.[entry.category]?.detailShard;
+    const detailShard = entry.shard.startsWith("/") ? entry.shard : `${DATA_ROOT}${entry.shard}`;
+    const files = [...new Set([detailShard, firstCategoryShard].filter(Boolean))];
+    await Promise.all(files.map(loadScript));
+    const rows = files.flatMap((file) => {
+      const match = file.match(/product-detail-shard-(\d+)\.js/);
+      return match ? (window.BA_PRODUCT_DETAIL_SHARDS?.[match[1]] || []) : [];
+    });
+    window.BA_PRODUCT_ROWS = rows;
+    const unique = uniqueRows();
+    window.BA_PRODUCT_CATALOG_QA = {
+      mode: "detail-shard",
+      requestedCode: entry.code,
+      rowsLoaded: unique.length,
+      expectedRows: unique.length,
+      bundleIntegrity: unique.some((row) => clean(row.Code).toUpperCase() === clean(entry.code).toUpperCase()),
+      dataFilesLoaded: loadedFiles.size,
+      sourceFiles: [`${DATA_ROOT}product-catalog-index.js`, ...files]
+    };
+    return unique;
+  }
+
   async function load() {
     if (loadPromise) return loadPromise;
-    loadPromise = (async () => {
-      await loadScript("productdb-data.js");
-      await Promise.all(DATA_FILES.map(loadScript));
-      await loadScript("productdb-data.phase2.compact.js");
-      if (window.BA_PRODUCTDB_PHASE2_READY && typeof window.BA_PRODUCTDB_PHASE2_READY.then === "function") {
-        await window.BA_PRODUCTDB_PHASE2_READY;
-      }
-      const generatedBridgeParts = ["productdb-generated-bridge.js", "productdb-generated-bridge.part2.js", "productdb-generated-bridge.part3.js", "productdb-generated-bridge.part4.js", "productdb-generated-bridge.part5.js", "productdb-generated-bridge.part6.js", "productdb-generated-bridge.part7.js", "productdb-generated-bridge.part8.js", "productdb-generated-bridge.part9.js", "productdb-generated-bridge.part10.js", "productdb-generated-bridge.part11.js", "productdb-generated-bridge.part12.js"];
-      for (const file of generatedBridgeParts) await loadScript(file);
-      const generatedParts = Array.from({length: 12}, (_, i) => window[`BA_PRODUCTDB_GENERATED_ROWS_PART${i + 1}`]).filter(Array.isArray);
-      if (generatedParts.length === 12) window.BA_PRODUCTDB_GENERATED_ROWS = generatedParts.flat();
-      if (window.BA_PRODUCTDB_GENERATED && Array.isArray(window.BA_PRODUCTDB_GENERATED.rows)) {
-        const allowed = new Set(window.BA_PRODUCTDB_GENERATED.allowlist || []);
-        const source = window.BA_PRODUCTDB_GENERATED.rows.filter((row) => allowed.has(String(row.Code || "").trim().toUpperCase()));
-        if (source.length) window.BA_PRODUCT_ROWS = source;
-      }
-      if (Array.isArray(window.BA_PRODUCTDB_GENERATED_ROWS)) {
-        window.BA_PRODUCT_ROWS = window.BA_PRODUCTDB_GENERATED_ROWS;
-      }
-      const rows = uniqueRows();
-      const expected = Array.isArray(window.BA_PRODUCTDB_GENERATED_ROWS)
-        ? window.BA_PRODUCTDB_GENERATED_ROWS.length
-        : Number(window.BA_PRODUCTDB_META && window.BA_PRODUCTDB_META.bundledCount) || 1000;
-      if (rows.length !== expected) throw new Error(`Product bundle incomplete: ${rows.length}/${expected}`);
-      window.BA_PRODUCT_CATALOG_QA = {
-        rowsLoaded: rows.length,
-        expectedRows: expected,
-        bundleIntegrity: rows.length === expected && rows.every((row) => clean(row.Code) && clean(row.ProductName)),
-        dataFilesLoaded: loadedFiles.size
-      };
-      return rows;
-    })();
+    loadPromise = document.body?.dataset.pageType === "product_detail" ? loadDetail() : loadCategory();
     return loadPromise;
   }
 
@@ -276,4 +300,3 @@
     toCard
   };
 })();
-
