@@ -47,6 +47,31 @@
     };
   }
 
+  function categoryNavigationMarkup() {
+    const groups = window.BA_TAXONOMY?.groups || [
+      { slug: "ghe-van-phong", name: "Ghế văn phòng", subcategories: [] },
+      { slug: "ban-van-phong", name: "Bàn văn phòng", subcategories: [] },
+      { slug: "ban-hop", name: "Bàn họp", subcategories: [] },
+      { slug: "tu-ho-so", name: "Tủ và hộc tài liệu", subcategories: [] },
+      { slug: "tu-locker", name: "Tủ sắt và locker", subcategories: [] },
+      { slug: "sofa-ghe-cho", name: "Sofa và ghế chờ", subcategories: [] },
+      { slug: "noi-that-truong-hoc", name: "Nội thất trường học", subcategories: [] },
+      { slug: "ke-gia-kho", name: "Kệ và giá kho", subcategories: [] }
+    ];
+    return groups.map((group) => {
+      const count = Number(group.count || window.BA_TAXONOMY_COUNTS?.[group.slug] || 0);
+      const children = (group.subcategories || []).slice(0, 4).map(([, slug, label]) => `
+        <a href="/danh-muc/${encodeURIComponent(group.slug)}?function=${encodeURIComponent(slug)}">${escapeHtml(label)}</a>
+      `).join("");
+      return `
+        <section class="pf-nav-catalog__group">
+          <a class="pf-nav-catalog__group-link" href="/danh-muc/${encodeURIComponent(group.slug)}"><strong>${escapeHtml(group.name)}</strong><span>${count.toLocaleString("vi-VN")} sản phẩm</span></a>
+          ${children ? `<div class="pf-nav-catalog__children">${children}</div>` : ""}
+        </section>
+      `;
+    }).join("");
+  }
+
   function headerTemplate() {
     return `
       <header class="pf-header" data-shared-component="SiteHeader">
@@ -58,7 +83,13 @@
           <span></span><span></span><span></span>
         </button>
         <nav id="main-nav" class="pf-nav main-nav" aria-label="Điều hướng chính">
-          <a href="/#categories">Danh mục</a>
+          <details class="pf-nav-catalog">
+            <summary>Danh mục</summary>
+            <div class="pf-nav-catalog__panel">
+              <div class="pf-nav-catalog__head"><strong>Danh mục sản phẩm</strong><a href="/category.html">Xem tất cả · 2.606</a></div>
+              <div class="pf-nav-catalog__grid">${categoryNavigationMarkup()}</div>
+            </div>
+          </details>
           <a href="/#featured">Sản phẩm</a>
           <a href="/#solutions">Giải pháp</a>
           <a href="/#projects">Dự án</a>
@@ -235,6 +266,22 @@
     });
   }
 
+  function upgradeStaticCategoryLink() {
+    const navigation = document.querySelector(".pf-header .main-nav");
+    const categoryLink = navigation?.querySelector(":scope > a");
+    if (!categoryLink || navigation.querySelector(".pf-nav-catalog")) return;
+    if (clean(categoryLink.textContent).toLowerCase() !== "danh mục") return;
+    categoryLink.outerHTML = `
+      <details class="pf-nav-catalog">
+        <summary>Danh mục</summary>
+        <div class="pf-nav-catalog__panel">
+          <div class="pf-nav-catalog__head"><strong>Danh mục sản phẩm</strong><a href="/category.html">Xem tất cả · 2.606</a></div>
+          <div class="pf-nav-catalog__grid">${categoryNavigationMarkup()}</div>
+        </div>
+      </details>
+    `;
+  }
+
   function prefillSearch() {
     const field = document.querySelector('.pf-search input[name="q"]');
     if (!field) return;
@@ -362,6 +409,8 @@
     } else if (document.querySelector(".pf-header, .pf-footer, #quote-wizard")) {
       document.documentElement.dataset.sharedShell = "homepage-reference";
     }
+    upgradeStaticCategoryLink();
+    bindMenu();
     return mounted;
   }
 

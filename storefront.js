@@ -14,76 +14,15 @@
     "BMG101A-2"
   ]);
 
-  const CATEGORY_DEFINITIONS = [
-    {
-      slug: "ghe-van-phong",
-      dataSlug: "ghe-van-phong",
-      name: "Ghế văn phòng",
-      shortName: "Ghế",
-      description: "Ghế làm việc, ghế lãnh đạo, ghế lưới và ghế phòng họp cho nhiều quy mô không gian.",
-      image: "/assets/category/approved/category-office-chair.webp"
-    },
-    {
-      slug: "ban-van-phong",
-      dataSlug: "ban-van-phong",
-      name: "Bàn văn phòng",
-      shortName: "Bàn",
-      description: "Bàn nhân viên, bàn quản lý và hệ bàn module đồng bộ cho môi trường làm việc hiện đại.",
-      image: "/assets/category/approved/category-office-desk.webp"
-    },
-    {
-      slug: "ban-hop",
-      dataSlug: "ban-hop",
-      name: "Bàn họp",
-      shortName: "Bàn họp",
-      description: "Bàn họp nhiều quy mô, từ phòng trao đổi nhóm nhỏ đến phòng họp điều hành.",
-      image: "/assets/category/approved/category-meeting-table.webp"
-    },
-    {
-      slug: "tu-ho-so",
-      dataSlug: "tu-hoc",
-      name: "Tủ và hộc tài liệu",
-      shortName: "Tủ và hộc",
-      description: "Giải pháp lưu trữ hồ sơ, tài liệu và hộc cá nhân cho văn phòng, trường học và dự án.",
-      image: "/assets/category/approved/category-cabinet-pedestal.webp"
-    },
-    {
-      slug: "tu-locker",
-      dataSlug: "locker",
-      name: "Tủ locker",
-      shortName: "Locker",
-      description: "Tủ locker và tủ thay đồ cho nhà máy, trường học, văn phòng và khu tiện ích.",
-      image: "/assets/category/approved/category-locker.webp"
-    },
-    {
-      slug: "sofa-ghe-cho",
-      dataSlug: "sofa",
-      name: "Sofa và ghế chờ",
-      shortName: "Sofa",
-      description: "Sofa văn phòng, ghế sảnh và khu chờ giúp hoàn thiện trải nghiệm tiếp đón.",
-      image: "/assets/category/approved/category-sofa-waiting.webp"
-    },
-    {
-      slug: "noi-that-truong-hoc",
-      dataSlug: "truong-hoc",
-      name: "Nội thất trường học",
-      shortName: "Trường học",
-      description: "Bàn ghế học sinh, bàn giáo viên và nội thất đồng bộ cho các không gian giáo dục.",
-      image: "/assets/category/approved/category-school.webp"
-    },
-    {
-      slug: "ke-gia-kho",
-      dataSlug: "ke-gia-kho",
-      name: "Kệ và giá kho",
-      shortName: "Kệ và giá kho",
-      description: "Hệ kệ lưu trữ và giá kho cho tài liệu, vật tư và không gian vận hành.",
-      image: "/assets/category/approved/category-storage-rack.webp"
-    }
-  ];
+  const CATEGORY_DEFINITIONS = (window.BA_TAXONOMY?.groups || []).map((group) => ({
+    ...group,
+    dataSlug: group.slug
+  }));
 
-  const CATEGORY_ALIASES = {
+  const CATEGORY_ALIASES = window.BA_TAXONOMY?.aliases || {
     "tu-hoc": "tu-ho-so",
     "tu-hoc-tai-lieu": "tu-ho-so",
+    "tu-sat-locker": "tu-locker",
     locker: "tu-locker",
     sofa: "sofa-ghe-cho",
     "truong-hoc": "noi-that-truong-hoc"
@@ -207,6 +146,8 @@
   }
 
   function categoryDefinitionForRow(row) {
+    const taxonomySlug = catalog.taxonomyGroup?.(row);
+    if (taxonomySlug && CATEGORY_BY_SLUG.has(taxonomySlug)) return CATEGORY_BY_SLUG.get(taxonomySlug);
     const categoryText = normalize([row.ProductName, row.Category, row.SubCategory, row.Source_Group].join(" "));
     if (categoryText.includes("locker")) return CATEGORY_BY_SLUG.get("tu-locker");
     return CATEGORY_DEFINITIONS.find((definition) => catalog.matchesCategory(row, definition.dataSlug))
@@ -230,6 +171,89 @@
       row.Material,
       row.Description
     ].join(" "));
+  }
+
+  function directValueOptions(rows, field) {
+    const counts = new Map();
+    rows.forEach((row) => {
+      const value = text(row[field]);
+      if (value) counts.set(value, (counts.get(value) || 0) + 1);
+    });
+    return [...counts.entries()]
+      .sort((first, second) => second[1] - first[1] || first[0].localeCompare(second[0], "vi"))
+      .map(([value, count]) => ({ value, label: value, count }));
+  }
+
+  function taxonomySubcategoryOptions(rows, definition) {
+    return (definition.subcategories || [])
+      .map(([, slug, label]) => ({
+        value: slug,
+        label,
+        count: rows.filter((row) => catalog.matchesSubcategory(row, slug)).length
+      }))
+      .filter((option) => option.count > 0)
+      .sort((first, second) => second.count - first.count || first.label.localeCompare(second.label, "vi"));
+  }
+
+  function filterDefinitions(rows, definition) {
+    const keys = definition.filterKeys || ["function", "material", "size"];
+    const definitions = [];
+    if (keys.includes("function")) {
+      const options = taxonomySubcategoryOptions(rows, definition);
+      if (options.length > 1) definitions.push({ key: "function", label: window.BA_TAXONOMY?.filterLabels?.function || "Công năng / phân nhóm nguồn", options });
+    }
+    if (keys.includes("material")) {
+      const options = directValueOptions(rows, "Material");
+      if (options.length > 1) definitions.push({ key: "material", label: "Chất liệu", options });
+    }
+    if (keys.includes("size")) {
+      const options = directValueOptions(rows, "Size");
+      if (options.length > 1) definitions.push({ key: "size", label: "Kích thước", options });
+    }
+    // The source contract currently has no trustworthy Brand, Leg_Type or
+    // door/compartment field. Those controls are intentionally omitted.
+    return definitions;
+  }
+
+  function filterValueMatches(row, key, value) {
+    if (!value) return true;
+    if (key === "function") return catalog.matchesSubcategory(row, value);
+    if (key === "material") return text(row.Material) === value;
+    if (key === "size") return text(row.Size) === value;
+    return true;
+  }
+
+  function updateCategoryUrl(nextValues) {
+    const url = new URL(window.location.href);
+    Object.entries(nextValues).forEach(([key, value]) => {
+      if (text(value)) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
+    });
+    window.history.replaceState({}, "", `${url.pathname}${url.search}${url.hash}`);
+  }
+
+  function categoryTaxonomyMarkup(definition, baseRows) {
+    const groups = CATEGORY_DEFINITIONS.map((item) => {
+      const count = Number(item.count || window.BA_TAXONOMY_COUNTS?.[item.slug] || 0);
+      return `<a class="sf-taxonomy-link${item.slug === definition.slug ? " is-active" : ""}" href="/danh-muc/${html(item.slug)}"><span>${html(item.name)}</span><strong>${count.toLocaleString("vi-VN")}</strong></a>`;
+    }).join("");
+    const subcategories = (definition.subcategories || [])
+      .map(([, slug, label]) => {
+        const count = baseRows.filter((row) => catalog.matchesSubcategory(row, slug)).length;
+        return count ? `<a href="${html(`/danh-muc/${definition.slug}?function=${encodeURIComponent(slug)}`)}">${html(label)} <span>${count.toLocaleString("vi-VN")}</span></a>` : "";
+      })
+      .filter(Boolean)
+      .join("");
+    return `
+      <section class="sf-taxonomy-panel" aria-labelledby="taxonomy-panel-title">
+        <div class="sf-taxonomy-panel__head">
+          <div><p class="sf-kicker">Điều hướng danh mục</p><h2 id="taxonomy-panel-title">Tìm đúng nhóm sản phẩm</h2></div>
+          <a class="sf-button sf-button-secondary" href="/category.html">Tất cả sản phẩm · 2.606</a>
+        </div>
+        <nav class="sf-taxonomy-groups" aria-label="Danh mục sản phẩm">${groups}</nav>
+        ${subcategories ? `<div class="sf-subcategory-links"><strong>Danh mục con ${html(definition.name)}</strong><div>${subcategories}</div></div>` : ""}
+      </section>
+    `;
   }
 
   function renderCategory(rows) {
@@ -275,6 +299,17 @@
       .filter((row) => text(row.Code) && text(row.ProductName))
       .sort((first, second) => categoryRowScore(second) - categoryRowScore(first));
 
+    const filterConfig = filterDefinitions(baseRows, activeDefinition);
+    const activeFilterValues = Object.fromEntries(filterConfig.map(({ key }) => [key, text(params.get(key))]));
+    const filterMarkup = filterConfig.map(({ key, label, options }) => `
+      <label class="sf-filter-field">${html(label)}
+        <select data-live-filter="${html(key)}">
+          <option value="">Tất cả</option>
+          ${options.map((option) => `<option value="${html(option.value)}"${activeFilterValues[key] === option.value ? " selected" : ""}>${html(option.label)} · ${option.count.toLocaleString("vi-VN")}</option>`).join("")}
+        </select>
+      </label>
+    `).join("");
+
     const viewAllParams = new URLSearchParams(window.location.search);
     viewAllParams.set("view", "all");
     const viewAllHref = `${window.location.pathname}?${viewAllParams.toString()}`;
@@ -296,7 +331,16 @@
             <img src="${html(activeDefinition.image)}" alt="${html(activeDefinition.name)}" width="1600" height="1200" fetchpriority="high" />
           </figure>
         </section>
+         ${categoryTaxonomyMarkup(activeDefinition, baseRows)}
         <section class="sf-category-content" aria-labelledby="category-products-title">
+           <div class="sf-filter-panel" data-filter-panel>
+             <div class="sf-filter-panel__head">
+               <div><p class="sf-kicker">Bộ lọc live</p><h2>Lọc theo dữ liệu có nguồn</h2></div>
+               <button type="button" class="sf-filter-clear" data-clear-filters${filterMarkup ? "" : " hidden"}>Xóa bộ lọc</button>
+             </div>
+             ${filterMarkup ? `<div class="sf-filter-grid">${filterMarkup}</div>` : `<p class="sf-filter-note">Chưa có thuộc tính nguồn đủ tin cậy để bật bộ lọc cho nhóm này.</p>`}
+             <p class="sf-filter-note">Bộ lọc chỉ đọc dữ liệu của danh mục hiện tại; không tải lại toàn bộ ProductDB.</p>
+           </div>
           <div class="sf-toolbar">
             <div class="sf-section-head">
               <p class="sf-kicker">Sản phẩm hiện có</p>
@@ -332,6 +376,8 @@
 
     const searchField = root.querySelector("[data-category-search]");
     const sortField = root.querySelector("[data-category-sort]");
+    const filterFields = [...root.querySelectorAll("[data-live-filter]")];
+    const clearFiltersButton = root.querySelector("[data-clear-filters]");
     const resultCopy = root.querySelector("[data-result-copy]");
     const grid = root.querySelector("[data-product-grid]");
     const browseStatus = root.querySelector("[data-browse-status]");
@@ -347,6 +393,7 @@
     let appendInProgress = false;
     let renderVersion = 0;
     let autoLoadTimer = 0;
+    const filterState = { ...activeFilterValues };
 
     if (["featured", "price-asc", "price-desc", "name"].includes(text(params.get("sort")))) {
       sortField.value = text(params.get("sort"));
@@ -369,7 +416,8 @@
           scrollY: window.scrollY,
           renderedCount,
           query: searchField.value,
-          sort: sortField.value
+          sort: sortField.value,
+          filters: filterState
         }));
       } catch (_error) {
         // Session storage is a progressive enhancement for back navigation.
@@ -427,9 +475,10 @@
 
     function getVisibleRows() {
       const query = normalize(searchField.value);
-      let visible = query
-        ? baseRows.filter((row) => rowSearchText(row).includes(query))
-        : baseRows.slice();
+      let visible = baseRows.filter((row) => {
+        if (query && !rowSearchText(row).includes(query)) return false;
+        return filterConfig.every(({ key }) => filterValueMatches(row, key, filterState[key]));
+      });
       if (sortField.value === "price-asc") visible.sort((a, b) => Number(a.SalePrice || 0) - Number(b.SalePrice || 0));
       if (sortField.value === "price-desc") visible.sort((a, b) => Number(b.SalePrice || 0) - Number(a.SalePrice || 0));
       if (sortField.value === "name") visible.sort((a, b) => text(a.ProductName).localeCompare(text(b.ProductName), "vi"));
@@ -462,8 +511,27 @@
       window.clearTimeout(autoLoadTimer);
       void appendTo(visibleRows.length);
     });
-    searchField.addEventListener("input", () => paint());
-    sortField.addEventListener("change", () => paint());
+    searchField.addEventListener("input", () => {
+      updateCategoryUrl({ q: searchField.value });
+      paint();
+    });
+    sortField.addEventListener("change", () => {
+      updateCategoryUrl({ sort: sortField.value === "featured" ? "" : sortField.value });
+      paint();
+    });
+    filterFields.forEach((field) => field.addEventListener("change", () => {
+      filterState[field.dataset.liveFilter] = field.value;
+      updateCategoryUrl({ [field.dataset.liveFilter]: field.value });
+      paint();
+    }));
+    clearFiltersButton?.addEventListener("click", () => {
+      filterFields.forEach((field) => {
+        field.value = "";
+        filterState[field.dataset.liveFilter] = "";
+      });
+      updateCategoryUrl(Object.fromEntries(filterConfig.map(({ key }) => [key, ""])));
+      paint();
+    });
     grid.addEventListener("click", (event) => {
       if (event.target.closest("a[href*='product-detail']")) saveBrowseState();
     });
@@ -492,6 +560,12 @@
     if (savedState) {
       if (typeof savedState.query === "string") searchField.value = savedState.query;
       if (["featured", "price-asc", "price-desc", "name"].includes(text(savedState.sort))) sortField.value = savedState.sort;
+      Object.entries(savedState.filters || {}).forEach(([key, value]) => {
+        if (!(key in filterState)) return;
+        filterState[key] = text(value);
+        const field = root.querySelector(`[data-live-filter="${CSS.escape(key)}"]`);
+        if (field) field.value = filterState[key];
+      });
     }
     const requestedCount = viewAllRequested
       ? visibleRows.length

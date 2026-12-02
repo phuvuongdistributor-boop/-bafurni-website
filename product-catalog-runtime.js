@@ -1,16 +1,21 @@
 (() => {
-  const VERSION = "web-r02-v1";
+  const VERSION = "web-r04-v1";
   const DATA_ROOT = "/data/web-r02/";
+  const TAXONOMY_ROOT = "/data/web-r04/";
   const CATEGORY_FILES = {
     all: `${DATA_ROOT}product-category-all.js`,
-    "ghe-van-phong": `${DATA_ROOT}product-category-ghe-van-phong.js`,
-    "ban-van-phong": `${DATA_ROOT}product-category-ban-van-phong.js`,
-    "ban-hop": `${DATA_ROOT}product-category-ban-hop.js`,
-    "tu-ho-so": `${DATA_ROOT}product-category-tu-ho-so.js`,
-    "tu-locker": `${DATA_ROOT}product-category-tu-locker.js`,
-    "sofa-ghe-cho": `${DATA_ROOT}product-category-sofa-ghe-cho.js`,
-    "noi-that-truong-hoc": `${DATA_ROOT}product-category-noi-that-truong-hoc.js`,
-    "ke-gia-kho": `${DATA_ROOT}product-category-ke-gia-kho.js`
+    "ghe-van-phong": `${TAXONOMY_ROOT}product-category-ghe-van-phong.js`,
+    "ban-van-phong": `${TAXONOMY_ROOT}product-category-ban-van-phong.js`,
+    "ban-hop": `${TAXONOMY_ROOT}product-category-ban-hop.js`,
+    "tu-ho-so": `${TAXONOMY_ROOT}product-category-tu-ho-so.js`,
+    "tu-locker": `${TAXONOMY_ROOT}product-category-tu-locker.js`,
+    "sofa-ghe-cho": `${TAXONOMY_ROOT}product-category-sofa-ghe-cho.js`,
+    "noi-that-truong-hoc": `${TAXONOMY_ROOT}product-category-noi-that-truong-hoc.js`,
+    "ke-gia-kho": `${TAXONOMY_ROOT}product-category-ke-gia-kho.js`,
+    "noi-that-cong-cong-cong-trinh": `${TAXONOMY_ROOT}product-category-noi-that-cong-cong-cong-trinh.js`,
+    "noi-that-y-te": `${TAXONOMY_ROOT}product-category-noi-that-y-te.js`,
+    "noi-that-gia-dinh-gia-dung": `${TAXONOMY_ROOT}product-category-noi-that-gia-dinh-gia-dung.js`,
+    "vach-phu-kien": `${TAXONOMY_ROOT}product-category-vach-phu-kien.js`
   };
   const CATEGORY_ALIASES = {
     "tu-hoc": "tu-ho-so",
@@ -66,6 +71,11 @@
   }
 
   function matchesCategory(row, requestedSlug) {
+    const taxonomy = window.BA_TAXONOMY;
+    if (taxonomy?.classifyRow) {
+      const normalized = taxonomy.aliases?.[requestedSlug] || requestedSlug;
+      if (taxonomy.groupBySlug?.has(normalized)) return taxonomy.classifyRow(row) === normalized;
+    }
     const slug = requestedSlug === "tu-ho-so" ? "tu-hoc" : requestedSlug;
     const group = rowGroup(row);
     const subCategory = rowSubCategory(row);
@@ -90,42 +100,80 @@
     const text = searchableText(row);
     const patterns = {
       "ghe-giam-doc": /\b(ghe )?(giam doc|lanh dao)\b/,
-      "ghe-leader": /\b(truong phong|leader)\b/,
+      "ghe-truong-phong": /\b(truong phong|leader|quan ly)\b/,
       "ghe-luoi": /\bghe luoi\b|\bluoi\b/,
       "ghe-chan-quy": /\bchan quy\b/,
       "ghe-da": /\bghe da\b|\bda that\b|\bda cao cap\b/,
       "ghe-training": /\b(training|dao tao)\b/,
-      "ghe-bar-cafe": /\b(bar|cafe)\b/,
+      "ghe-gap": /\bghe gap\b/,
+      "ghe-hoi-truong": /\bhoi truong\b/,
+      "ghe-phong-hop": /\b(ghe phong hop|phong hop)\b/,
+      "ghe-bar": /\bbar\b/,
+      "ghe-cafe": /\bcafe\b/,
       "ghe-xoay": /\bghe xoay\b|\bxoay\b/,
       "ban-nhan-vien": /\bban nhan vien\b/,
-      "ban-quan-ly": /\bban (quan ly|lanh dao)\b/,
+      "ban-truong-phong": /\bban (truong phong|quan ly)\b/,
       "ban-giam-doc": /\bban giam doc\b/,
       "ban-cum-module": /\b(cum ban|module)\b/,
       "ban-may-tinh": /\bban may tinh\b/,
+      "ban-dao-tao": /\b(dao tao|training)\b/,
+      "ban-gap": /\bban gap\b/,
+      "ban-le-tan": /\ble tan\b/,
       "ban-lam-viec": /\bban lam viec\b/,
       "ban-hop-lon": /\bban hop\b/,
       "ban-hop-nho": /\bban hop\b/,
       "ban-hop-oval": /\b(oval|elip)\b/,
+      "ban-hop-module": /\b(module|cum)\b/,
       "ban-hoi-truong": /\bhoi truong\b/,
+      "tu-go-van-phong": /\btu go\b|\btu van phong\b/,
       "tu-tai-lieu": /\btu tai lieu\b/,
       "tu-ho-so": /\btu (ho so|tai lieu)\b/,
       "hoc-di-dong": /\bhoc (di dong|tai lieu|sat)\b/,
+      "hoc-sat": /\bhoc sat\b/,
       "tu-thap": /\btu thap\b/,
+      "tu-ao-van-phong": /\btu ao\b|\bwardrobe\b/,
       "tu-sat": /\btu sat\b/,
       "tu-locker": /\blocker\b/,
+      "tu-sat-van-phong": /\btu sat\b/,
+      "tu-locker-dien-thoai": /\blocker\b.*\bdien thoai\b/,
+      "tu-cong-cu": /\btu cong cu\b/,
+      "tu-sat-quan-ao": /\btu sat\b.*\bquan ao\b/,
+      "tu-mam-non": /\btu mam non\b/,
       "sofa-van-phong": /\bsofa van phong\b|\bsofa\b/,
+      "bo-sofa-goc": /\bsofa goc\b/,
+      "bo-ghe-sofa": /\bbo ghe sofa\b/,
+      "ban-sofa": /\bban sofa\b/,
       "sofa-sanh": /\bsofa\b.*\bsanh\b|\bsanh\b.*\bsofa\b/,
-      "ghe-lounge": /\blounge\b/,
       "ghe-cho": /\bghe cho\b|\bbang cho\b/,
       "ban-hoc-sinh": /\bban (ghe )?hoc sinh\b/,
       "ghe-hoc-sinh": /\bghe hoc sinh\b/,
       "ban-giao-vien": /\bban giao vien\b/,
+      "ban-ghe-lop-hoc": /\bban ghe (hoc sinh|lop hoc)\b/,
+      "noi-that-thu-vien": /\bthu vien\b/,
       "noi-that-mam-non": /\bmam non\b/,
-      "tu-truong-hoc": /\btu (mam non|truong hoc)\b/,
-      "ban-ghe-dao-tao": /\b(dao tao|ban ghe hoc sinh)\b/,
+      "tu-ke-truong-hoc": /\btu (mam non|truong hoc)\b/,
       "ke-sat": /\bke sat\b/,
       "gia-kho": /\bgia kho\b|\bke kho\b/,
-      "ke-luu-tru": /\bke (luu tru|tai lieu|sat)\b/
+      "ke-luu-tru": /\bke (luu tru|tai lieu|sat)\b/,
+      "ke-trung-bay": /\bke trung bay\b/,
+      "noi-that-cong-trinh": /\bcong trinh\b/,
+      "noi-that-hoi-truong": /\bhoi truong\b/,
+      "buc-phat-bieu": /\bbuc phat bieu\b/,
+      "ghe-cong-cong": /\bcong cong\b/,
+      "ban-ghe-an-cong-nghiep": /\bban ghe an cong nghiep\b/,
+      "hang-muc-theo-ban-ve": /\bban ve\b/,
+      "giuong-y-te": /\bgiuong y te\b/,
+      "ban-kham-benh": /\bban kham benh\b/,
+      "tu-thuoc-y-te": /\btu thuoc\b|\by te\b/,
+      "xe-day-y-te": /\bxe day y te\b/,
+      "noi-that-phong-y-te": /\bphong y te\b/,
+      "noi-that-gia-dinh": /\bnoi that gia dinh\b/,
+      "san-pham-gia-dung": /\bsan pham gia dung\b/,
+      "giuong": /\bgiuong\b/,
+      "sofa-gia-dinh": /\bsofa gia dinh\b/,
+      "vach-van-phong": /\bvach van phong\b/,
+      "phu-kien-noi-that": /\bphu kien\b/,
+      "linh-kien-thay-the": /\blinh kien\b/
     };
     if (slug === "ban-may-tinh") return group === "BAN_MAY_TINH" || patterns[slug].test(text);
     if (slug === "tu-locker") return subCategory === "LOCKER" || patterns[slug].test(text);
@@ -293,6 +341,7 @@
     productsForCategory,
     matchesCategory,
     matchesSubcategory,
+    taxonomyGroup: (row) => window.BA_TAXONOMY?.classifyRow?.(row) || "",
     normalizeCategorySlug,
     slugify,
     money,

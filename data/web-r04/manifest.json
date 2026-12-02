@@ -1,0 +1,94 @@
+{
+  "version": "web-r04-source-backed-v1",
+  "generatedAt": "2026-12-02T09:47:11.289Z",
+  "source": "data/web-r02/product-category-all.js",
+  "sourceRows": 2606,
+  "uniqueRows": 2606,
+  "groups": [
+    {
+      "id": "OFFICE_CHAIR",
+      "slug": "ghe-van-phong",
+      "name": "Ghế văn phòng",
+      "count": 305
+    },
+    {
+      "id": "OFFICE_DESK",
+      "slug": "ban-van-phong",
+      "name": "Bàn văn phòng",
+      "count": 478
+    },
+    {
+      "id": "MEETING_TABLE",
+      "slug": "ban-hop",
+      "name": "Bàn họp",
+      "count": 51
+    },
+    {
+      "id": "CABINET_STORAGE",
+      "slug": "tu-ho-so",
+      "name": "Tủ và hộc tài liệu",
+      "count": 329
+    },
+    {
+      "id": "LOCKER_STEEL",
+      "slug": "tu-locker",
+      "name": "Tủ sắt và locker",
+      "count": 102
+    },
+    {
+      "id": "SOFA_WAITING",
+      "slug": "sofa-ghe-cho",
+      "name": "Sofa và ghế chờ",
+      "count": 182
+    },
+    {
+      "id": "SCHOOL_FURNITURE",
+      "slug": "noi-that-truong-hoc",
+      "name": "Nội thất trường học",
+      "count": 385
+    },
+    {
+      "id": "SHELVING_RACK",
+      "slug": "ke-gia-kho",
+      "name": "Kệ và giá kho",
+      "count": 48
+    },
+    {
+      "id": "PUBLIC_PROJECT",
+      "slug": "noi-that-cong-cong-cong-trinh",
+      "name": "Nội thất công cộng và công trình",
+      "count": 231
+    },
+    {
+      "id": "MEDICAL_FURNITURE",
+      "slug": "noi-that-y-te",
+      "name": "Nội thất y tế",
+      "count": 29
+    },
+    {
+      "id": "HOME_UTILITY",
+      "slug": "noi-that-gia-dinh-gia-dung",
+      "name": "Nội thất gia đình và gia dụng",
+      "count": 462
+    },
+    {
+      "id": "PARTITION_ACCESSORY",
+      "slug": "vach-phu-kien",
+      "name": "Vách và phụ kiện",
+      "count": 4
+    }
+  ],
+  "filterSources": {
+    "function": "SubCategory + historical taxonomy matcher",
+    "material": "Material",
+    "size": "Size",
+    "leg": "NOT_AVAILABLE",
+    "brand": "NOT_AVAILABLE",
+    "door": "NOT_AVAILABLE"
+  },
+  "integrity": {
+    "uniqueCodes": 2606,
+    "assignedCodes": 2606,
+    "unassignedCodes": 0
+  }
+}
