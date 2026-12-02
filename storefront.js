@@ -275,6 +275,10 @@
       .filter((row) => text(row.Code) && text(row.ProductName))
       .sort((first, second) => categoryRowScore(second) - categoryRowScore(first));
 
+    const viewAllParams = new URLSearchParams(window.location.search);
+    viewAllParams.set("view", "all");
+    const viewAllHref = `${window.location.pathname}?${viewAllParams.toString()}`;
+
     root.innerHTML = `
       <div class="sf-container">
         <nav class="sf-breadcrumb" aria-label="Breadcrumb">
@@ -314,6 +318,14 @@
             </div>
           </div>
           <div class="sf-product-grid" data-product-grid aria-live="polite"></div>
+          <div class="sf-browse-controls" data-browse-controls>
+            <div class="sf-browse-status" data-browse-status aria-live="polite"></div>
+            <div class="sf-browse-actions">
+              <button type="button" class="sf-button sf-button-primary" data-load-more>Xem thêm sản phẩm</button>
+              <a class="sf-button sf-button-secondary" data-load-all href="${html(viewAllHref)}">Xem tất cả sản phẩm</a>
+            </div>
+            <div class="sf-product-sentinel" data-browse-sentinel aria-hidden="true"></div>
+          </div>
         </section>
       </div>
     `;
@@ -322,8 +334,98 @@
     const sortField = root.querySelector("[data-category-sort]");
     const resultCopy = root.querySelector("[data-result-copy]");
     const grid = root.querySelector("[data-product-grid]");
+    const browseStatus = root.querySelector("[data-browse-status]");
+    const loadMoreButton = root.querySelector("[data-load-more]");
+    const loadAllLink = root.querySelector("[data-load-all]");
+    const sentinel = root.querySelector("[data-browse-sentinel]");
+    const PAGE_SIZE = 48;
+    const viewAllRequested = params.get("view") === "all";
+    const stateKey = `bafurni:r03:category:${window.location.pathname}:${window.location.search.replace(/([?&])view=all(&|$)/, "$1")}`;
+    let visibleRows = [];
+    let renderedCount = 0;
+    let renderedCodes = new Set();
+    let appendInProgress = false;
+    let renderVersion = 0;
+    let autoLoadTimer = 0;
 
-    function paint() {
+    if (["featured", "price-asc", "price-desc", "name"].includes(text(params.get("sort")))) {
+      sortField.value = text(params.get("sort"));
+    }
+
+    const nextFrame = () => new Promise((resolve) => window.requestAnimationFrame(resolve));
+
+    function readBrowseState() {
+      try {
+        const saved = window.sessionStorage.getItem(stateKey);
+        return saved ? JSON.parse(saved) : null;
+      } catch (_error) {
+        return null;
+      }
+    }
+
+    function saveBrowseState() {
+      try {
+        window.sessionStorage.setItem(stateKey, JSON.stringify({
+          scrollY: window.scrollY,
+          renderedCount,
+          query: searchField.value,
+          sort: sortField.value
+        }));
+      } catch (_error) {
+        // Session storage is a progressive enhancement for back navigation.
+      }
+    }
+
+    function updateBrowseControls() {
+      const total = visibleRows.length;
+      const shown = Math.min(renderedCount, total);
+      const statusText = `Đang xem ${shown.toLocaleString("vi-VN")}/${total.toLocaleString("vi-VN")} sản phẩm`;
+      browseStatus.textContent = statusText;
+      resultCopy.textContent = `${total.toLocaleString("vi-VN")} sản phẩm phù hợp · ${statusText.toLowerCase()}.`;
+      loadMoreButton.disabled = appendInProgress || shown >= total || total === 0;
+      loadMoreButton.hidden = total === 0 || shown >= total;
+      loadAllLink.hidden = total === 0 || shown >= total;
+      sentinel.hidden = total === 0 || shown >= total;
+      window.BA_CATEGORY_QA = {
+        ...(window.BA_CATEGORY_QA || {}),
+        renderedCount: shown,
+        loadedCount: shown,
+        visibleCount: total,
+        uniqueRenderedCount: renderedCodes.size,
+        batchSize: PAGE_SIZE,
+        viewAllRequested
+      };
+    }
+
+    async function appendTo(targetCount) {
+      if (appendInProgress) return;
+      appendInProgress = true;
+      const version = renderVersion;
+      const target = Math.min(Math.max(targetCount, PAGE_SIZE), visibleRows.length);
+      try {
+        while (renderedCount < target && version === renderVersion) {
+          const nextCount = Math.min(renderedCount + PAGE_SIZE, target);
+          const nextRows = visibleRows
+            .slice(renderedCount, nextCount)
+          .filter((row) => !renderedCodes.has(text(row.Code).toUpperCase()));
+          if (nextRows.length) {
+            const fragment = document.createRange().createContextualFragment(nextRows.map(productCard).join(""));
+            bindImageFallbacks(fragment);
+            grid.append(fragment);
+            nextRows.forEach((row) => renderedCodes.add(text(row.Code).toUpperCase()));
+          }
+          renderedCount = nextCount;
+          updateBrowseControls();
+          saveBrowseState();
+          if (renderedCount < target) await nextFrame();
+        }
+      } finally {
+        appendInProgress = false;
+        updateBrowseControls();
+      }
+    }
+
+    function getVisibleRows() {
       const query = normalize(searchField.value);
       let visible = query
         ? baseRows.filter((row) => rowSearchText(row).includes(query))
@@ -331,30 +433,70 @@
       if (sortField.value === "price-asc") visible.sort((a, b) => Number(a.SalePrice || 0) - Number(b.SalePrice || 0));
       if (sortField.value === "price-desc") visible.sort((a, b) => Number(b.SalePrice || 0) - Number(a.SalePrice || 0));
       if (sortField.value === "name") visible.sort((a, b) => text(a.ProductName).localeCompare(text(b.ProductName), "vi"));
-
-      const shown = visible.slice(0, 32);
-      resultCopy.textContent = `${visible.length.toLocaleString("vi-VN")} sản phẩm phù hợp${visible.length > 32 ? " · đang hiển thị 32 sản phẩm đầu tiên" : ""}.`;
-      grid.innerHTML = shown.length
-        ? shown.map(productCard).join("")
-        : `<div class="sf-empty"><h3>Chưa tìm thấy sản phẩm phù hợp.</h3><p>Thử tìm bằng mã sản phẩm hoặc một từ khóa ngắn hơn.</p></div>`;
-      bindImageFallbacks(grid);
-
-      window.BA_CATEGORY_QA = {
-        route: definition ? `/danh-muc/${definition.slug}` : "/category.html",
-        canonical,
-        categorySlug: definition?.slug || "all",
-        categoryName: activeDefinition.name,
-        rowsLoaded: rows.length,
-        categoryRowCount: baseRows.length,
-        visibleCount: visible.length,
-        renderedCount: shown.length,
-        demoContentCount: document.querySelectorAll("[data-demo-content]").length
-      };
+      return visible;
     }
 
-    searchField.addEventListener("input", paint);
-    sortField.addEventListener("change", paint);
-    paint();
+    function paint(targetCount = PAGE_SIZE, scrollY = 0) {
+      renderVersion += 1;
+      visibleRows = getVisibleRows();
+      renderedCount = 0;
+      renderedCodes = new Set();
+      grid.innerHTML = visibleRows.length
+        ? ""
+        : `<div class="sf-empty"><h3>Chưa tìm thấy sản phẩm phù hợp.</h3><p>Thử tìm bằng mã sản phẩm hoặc một từ khóa ngắn hơn.</p></div>`;
+      updateBrowseControls();
+      const requestedCount = viewAllRequested ? visibleRows.length : targetCount;
+      void appendTo(requestedCount).then(() => {
+        if (scrollY > 0) {
+          void nextFrame().then(() => window.scrollTo({ top: scrollY, behavior: "auto" }));
+        }
+      });
+    }
+
+    loadMoreButton.addEventListener("click", () => {
+      window.clearTimeout(autoLoadTimer);
+      void appendTo(renderedCount + PAGE_SIZE);
+    });
+    loadAllLink.addEventListener("click", (event) => {
+      event.preventDefault();
+      window.clearTimeout(autoLoadTimer);
+      void appendTo(visibleRows.length);
+    });
+    searchField.addEventListener("input", () => paint());
+    sortField.addEventListener("change", () => paint());
+    grid.addEventListener("click", (event) => {
+      if (event.target.closest("a[href*='product-detail']")) saveBrowseState();
+    });
+    window.addEventListener("pagehide", saveBrowseState);
+    window.addEventListener("pageshow", (event) => {
+      if (!event.persisted) return;
+      const saved = readBrowseState();
+      const scrollY = Math.max(0, Number(saved?.scrollY) || 0);
+      if (scrollY > 0) {
+        void nextFrame().then(() => nextFrame()).then(() => window.scrollTo({ top: scrollY, behavior: "auto" }));
+      }
+    });
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        window.clearTimeout(autoLoadTimer);
+        autoLoadTimer = window.setTimeout(() => {
+          void appendTo(renderedCount + PAGE_SIZE);
+        }, 1500);
+      }, { rootMargin: "800px 0px" });
+      observer.observe(sentinel);
+    }
+
+    const savedState = readBrowseState();
+    if (savedState) {
+      if (typeof savedState.query === "string") searchField.value = savedState.query;
+      if (["featured", "price-asc", "price-desc", "name"].includes(text(savedState.sort))) sortField.value = savedState.sort;
+    }
+    const requestedCount = viewAllRequested
+      ? visibleRows.length
+      : Math.max(PAGE_SIZE, Number(savedState?.renderedCount) || PAGE_SIZE);
+    paint(requestedCount, Number(savedState?.scrollY) || 0);
   }
 
   function addStructuredProduct(row, image, canonical) {

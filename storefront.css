@@ -288,6 +288,38 @@ body.sf-page {
   font-size: 0.94rem;
 }
 
+.sf-browse-controls {
+  display: grid;
+  gap: 16px;
+  margin-top: 26px;
+  justify-items: center;
+}
+
+.sf-browse-status {
+  color: var(--sf-muted);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.sf-browse-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.sf-button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.sf-product-sentinel {
+  width: 100%;
+  min-height: 2px;
+}
+
 .sf-image-placeholder {
   display: grid;
   width: 100%;
