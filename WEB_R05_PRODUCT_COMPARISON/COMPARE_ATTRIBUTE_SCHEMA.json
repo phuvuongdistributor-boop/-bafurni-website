@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "web-r05-compare-v1",
+  "source": "data/web-r04-1/compare-index.js via WEB-R04.1 Compare Data Readiness",
+  "unknownValue": "UNKNOWN",
+  "unknownDisplay": "Chưa có thông tin",
+  "selection": {
+    "minimumToOpen": 2,
+    "maximum": 4,
+    "storageKey": "ba_compare_selection",
+    "shareParameters": [
+      "sku",
+      "compare"
+    ]
+  },
+  "compatibility": {
+    "required": [
+      "taxonomyGroup",
+      "compatibility.domain",
+      "compatibility.keys"
+    ],
+    "rule": "same taxonomy group AND at least one shared verified function key"
+  },
+  "fields": [
+    {
+      "key": "sku",
+      "label": "Mã sản phẩm",
+      "source": "verified catalog code",
+      "required": true
+    },
+    {
+      "key": "name",
+      "label": "Tên sản phẩm",
+      "source": "catalog name",
+      "required": true
+    },
+    {
+      "key": "image",
+      "label": "Ảnh đã duyệt",
+      "source": "approved asset or verified source image",
+      "required": false
+    },
+    {
+      "key": "taxonomyGroup",
+      "label": "Nhóm taxonomy",
+      "source": "R04.1 mapping",
+      "required": true
+    },
+    {
+      "key": "functions",
+      "label": "Nhóm công năng",
+      "source": "R04.1 verified function",
+      "required": true
+    },
+    {
+      "key": "brand",
+      "label": "Thương hiệu",
+      "source": "source data",
+      "required": false
+    },
+    {
+      "key": "dimensionsMm",
+      "label": "Kích thước chuẩn hóa",
+      "source": "R04.1 normalized dimensions",
+      "required": false
+    },
+    {
+      "key": "sizeRaw",
+      "label": "Kích thước nguồn",
+      "source": "source data",
+      "required": false
+    },
+    {
+      "key": "sizeBucket",
+      "label": "Nhóm kích thước",
+      "source": "R04.1 normalized size bucket",
+      "required": false
+    },
+    {
+      "key": "material",
+      "label": "Chất liệu",
+      "source": "R04.1 normalized material",
+      "required": false
+    },
+    {
+      "key": "price",
+      "label": "Giá tham khảo",
+      "source": "SalePrice > 0 from readiness source",
+      "required": false,
+      "policy": "never use cost/internal price"
+    },
+    {
+      "key": "attributes",
+      "label": "Thuộc tính đặc thù",
+      "source": "verified source attributes only",
+      "required": false
+    }
+  ],
+  "specialAttributesByGroup": {
+    "Ghế văn phòng": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Bàn văn phòng": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Nội thất công cộng và công trình": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Tủ và hộc tài liệu": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Nội thất gia đình và gia dụng": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Bàn họp": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Nội thất trường học": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Nội thất y tế": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Sofa và ghế chờ": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Tủ sắt và locker": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Kệ và giá kho": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ],
+    "Vách và phụ kiện": [
+      "brand",
+      "compartmentCount",
+      "doorCount",
+      "legType"
+    ]
+  }
+}

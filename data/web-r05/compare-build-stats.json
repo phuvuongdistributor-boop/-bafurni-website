@@ -1,0 +1,24 @@
+{
+  "sourceVersion": "web-r04-1-compare-v1",
+  "schemaVersion": "web-r05-compare-v1",
+  "sourceRows": 2606,
+  "uniqueRecords": 2606,
+  "perSkuFiles": 2606,
+  "missingPrice": 71,
+  "missingImage": 8,
+  "missingFunction": 0,
+  "groups": {
+    "Ghế văn phòng": 305,
+    "Bàn văn phòng": 478,
+    "Tủ và hộc tài liệu": 224,
+    "Nội thất công cộng và công trình": 231,
+    "Nội thất gia đình và gia dụng": 462,
+    "Nội thất trường học": 385,
+    "Nội thất y tế": 29,
+    "Sofa và ghế chờ": 182,
+    "Bàn họp": 51,
+    "Kệ và giá kho": 48,
+    "Tủ sắt và locker": 207,
+    "Vách và phụ kiện": 4
+  }
+}

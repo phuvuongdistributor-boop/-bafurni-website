@@ -1,0 +1,218 @@
+{
+  "generatedAt": "2026-12-03T10:57:10.680Z",
+  "baseUrl": "http://127.0.0.1:4180",
+  "networkProfiles": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "isMobile": false,
+      "dpr": 1,
+      "download": 1310720,
+      "upload": 655360,
+      "latency": 40
+    },
+    {
+      "name": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "isMobile": true,
+      "dpr": 2,
+      "download": 209715.2,
+      "upload": 96000,
+      "latency": 150
+    }
+  ],
+  "selectedCodes": [
+    "TQ01",
+    "TQ05"
+  ],
+  "runsPerProfile": 3,
+  "runs": [
+    {
+      "profile": "desktop",
+      "run": 1,
+      "status": 200,
+      "ttfb": 41.299999952316284,
+      "compareEngineRequestsBeforeSelection": 0,
+      "recordRequests": [
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ01.js?v=web-r05-v1",
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ05.js?v=web-r05-v1"
+      ],
+      "recordRequestCount": 2,
+      "selectionLatencyMs": 311.5,
+      "compareOpenLatencyMs": 973,
+      "selected": [
+        "TQ01",
+        "TQ05"
+      ],
+      "tableColumns": 3,
+      "domNodes": 430,
+      "bodyOverflowX": "hidden",
+      "compareTableOverflowX": "auto",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": []
+    },
+    {
+      "profile": "desktop",
+      "run": 2,
+      "status": 200,
+      "ttfb": 41,
+      "compareEngineRequestsBeforeSelection": 0,
+      "recordRequests": [
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ01.js?v=web-r05-v1",
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ05.js?v=web-r05-v1"
+      ],
+      "recordRequestCount": 2,
+      "selectionLatencyMs": 306,
+      "compareOpenLatencyMs": 916,
+      "selected": [
+        "TQ01",
+        "TQ05"
+      ],
+      "tableColumns": 3,
+      "domNodes": 430,
+      "bodyOverflowX": "hidden",
+      "compareTableOverflowX": "auto",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": []
+    },
+    {
+      "profile": "desktop",
+      "run": 3,
+      "status": 200,
+      "ttfb": 40.799999952316284,
+      "compareEngineRequestsBeforeSelection": 0,
+      "recordRequests": [
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ01.js?v=web-r05-v1",
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ05.js?v=web-r05-v1"
+      ],
+      "recordRequestCount": 2,
+      "selectionLatencyMs": 285,
+      "compareOpenLatencyMs": 914,
+      "selected": [
+        "TQ01",
+        "TQ05"
+      ],
+      "tableColumns": 3,
+      "domNodes": 430,
+      "bodyOverflowX": "hidden",
+      "compareTableOverflowX": "auto",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": []
+    },
+    {
+      "profile": "mobile",
+      "run": 1,
+      "status": 200,
+      "ttfb": 150.90000009536743,
+      "compareEngineRequestsBeforeSelection": 0,
+      "recordRequests": [
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ01.js?v=web-r05-v1",
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ05.js?v=web-r05-v1"
+      ],
+      "recordRequestCount": 2,
+      "selectionLatencyMs": 2475.4000000953674,
+      "compareOpenLatencyMs": 2701,
+      "selected": [
+        "TQ01",
+        "TQ05"
+      ],
+      "tableColumns": 3,
+      "domNodes": 430,
+      "bodyOverflowX": "hidden",
+      "compareTableOverflowX": "auto",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": []
+    },
+    {
+      "profile": "mobile",
+      "run": 2,
+      "status": 200,
+      "ttfb": 151.40000009536743,
+      "compareEngineRequestsBeforeSelection": 0,
+      "recordRequests": [
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ01.js?v=web-r05-v1",
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ05.js?v=web-r05-v1"
+      ],
+      "recordRequestCount": 2,
+      "selectionLatencyMs": 2494.7000000476837,
+      "compareOpenLatencyMs": 2699,
+      "selected": [
+        "TQ01",
+        "TQ05"
+      ],
+      "tableColumns": 3,
+      "domNodes": 430,
+      "bodyOverflowX": "hidden",
+      "compareTableOverflowX": "auto",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": []
+    },
+    {
+      "profile": "mobile",
+      "run": 3,
+      "status": 200,
+      "ttfb": 151.5,
+      "compareEngineRequestsBeforeSelection": 0,
+      "recordRequests": [
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ01.js?v=web-r05-v1",
+        "http://127.0.0.1:4180/data/web-r05/compare/TQ05.js?v=web-r05-v1"
+      ],
+      "recordRequestCount": 2,
+      "selectionLatencyMs": 2506.5999999046326,
+      "compareOpenLatencyMs": 2670,
+      "selected": [
+        "TQ01",
+        "TQ05"
+      ],
+      "tableColumns": 3,
+      "domNodes": 430,
+      "bodyOverflowX": "hidden",
+      "compareTableOverflowX": "auto",
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": []
+    }
+  ],
+  "summary": {
+    "desktop": {
+      "selectionLatencyMs": {
+        "median": 306,
+        "p75": 308.75
+      },
+      "compareOpenLatencyMs": {
+        "median": 916,
+        "p75": 944.5
+      },
+      "ttfb": {
+        "median": 41,
+        "p75": 41.14999997615814
+      }
+    },
+    "mobile": {
+      "selectionLatencyMs": {
+        "median": 2494.7000000476837,
+        "p75": 2500.649999976158
+      },
+      "compareOpenLatencyMs": {
+        "median": 2699,
+        "p75": 2700
+      },
+      "ttfb": {
+        "median": 151.40000009536743,
+        "p75": 151.45000004768372
+      }
+    }
+  },
+  "blockers": []
+}

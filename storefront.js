@@ -145,6 +145,7 @@
           <h3><a href="${href}">${html(row.ProductName)}</a></h3>
           <span>${html(category)} · ${html(size)}</span>
           <strong>${html(catalog.money(row.SalePrice))}</strong>
+          <button class="sf-compare-select" type="button" data-compare-select="${html(row.Code)}" aria-pressed="false">Thêm so sánh</button>
         </div>
       </article>
     `;
@@ -772,6 +773,7 @@
             <div class="sf-product-actions">
               <button class="sf-button sf-button-primary" type="button" data-open-wizard>Nhận báo giá</button>
               <a class="sf-button sf-button-secondary" href="tel:0929878666">Gọi 0929.878.666</a>
+              <button class="sf-button sf-button-secondary sf-compare-select" type="button" data-compare-select="${html(row.Code)}" aria-pressed="false">Thêm so sánh</button>
             </div>
             <section class="sf-specs" aria-labelledby="spec-title">
               <h2 id="spec-title">Thông tin sản phẩm</h2>

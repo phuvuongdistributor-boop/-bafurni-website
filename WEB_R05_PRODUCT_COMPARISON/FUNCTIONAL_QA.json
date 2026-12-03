@@ -1,0 +1,163 @@
+{
+  "generatedAt": "2026-12-03T11:04:51.794Z",
+  "baseUrl": "http://127.0.0.1:4180",
+  "scenarios": [
+    {
+      "name": "2-ghế-cùng-công-năng",
+      "page": "/danh-muc/ghe-van-phong",
+      "requested": [
+        "TQ01",
+        "TQ05"
+      ],
+      "state": {
+        "selected": [
+          "TQ01",
+          "TQ05"
+        ],
+        "compareHref": "/compare.html?sku=TQ01&sku=TQ05",
+        "buttonStates": [
+          "TQ01",
+          "TQ05"
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "4-ghế-cùng-công-năng",
+      "page": "/danh-muc/ghe-van-phong",
+      "requested": [
+        "TQ01",
+        "TQ05",
+        "TQ22",
+        "TQ23"
+      ],
+      "state": {
+        "selected": [
+          "TQ01",
+          "TQ05",
+          "TQ22",
+          "TQ23"
+        ],
+        "compareHref": "/compare.html?sku=TQ01&sku=TQ05&sku=TQ22&sku=TQ23",
+        "buttonStates": [
+          "TQ01",
+          "TQ05",
+          "TQ22",
+          "TQ23"
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "2-bàn",
+      "page": "/danh-muc/ban-van-phong",
+      "requested": [
+        "DT1890V2",
+        "DT2010V2"
+      ],
+      "state": {
+        "selected": [
+          "DT1890V2",
+          "DT2010V2"
+        ],
+        "compareHref": "/compare.html?sku=DT1890V2&sku=DT2010V2",
+        "buttonStates": [
+          "DT2010V2",
+          "DT1890V2"
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "2-locker",
+      "page": "/danh-muc/tu-locker",
+      "requested": [
+        "TU983-3KS",
+        "TU982-2K"
+      ],
+      "state": {
+        "selected": [
+          "TU983-3KS",
+          "TU982-2K"
+        ],
+        "compareHref": "/compare.html?sku=TU983-3KS&sku=TU982-2K",
+        "buttonStates": [
+          "TU983-3KS",
+          "TU982-2K"
+        ]
+      },
+      "errors": [],
+      "passed": true
+    },
+    {
+      "name": "2-kệ-kho",
+      "page": "/danh-muc/ke-gia-kho",
+      "requested": [
+        "TK60",
+        "TK100"
+      ],
+      "state": {
+        "selected": [
+          "TK60",
+          "TK100"
+        ],
+        "compareHref": "/compare.html?sku=TK60&sku=TK100",
+        "buttonStates": [
+          "TK100",
+          "TK60"
+        ]
+      },
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "special": {
+    "incompatible": {
+      "chips": 1,
+      "status": "Sản phẩm này không cùng công năng tương thích với lựa chọn hiện tại."
+    },
+    "duplicate": {
+      "chips": 1
+    },
+    "fifth": {
+      "disabled": true,
+      "chipsBefore": 4,
+      "chipsAfter": 4
+    },
+    "clearAll": {
+      "chips": 4
+    },
+    "reload": {
+      "storedCodes": 2,
+      "method": "localStorage persistence before navigation"
+    },
+    "shareUrl": {
+      "href": "/compare.html?sku=TQ01&sku=TQ05",
+      "products": 2,
+      "columns": 3,
+      "rows": 12
+    },
+    "lead": {
+      "open": "",
+      "sku": "TQ01"
+    },
+    "detailRelated": {
+      "detailSku": "TQ05",
+      "relatedSku": "TQ01",
+      "chips": 2
+    },
+    "search": {
+      "query": "TQ05",
+      "selected": "TQ05"
+    },
+    "staleSku": {
+      "products": 0,
+      "alert": "NOT-REAL: SKU không còn tồn tại hoặc chưa có Compare Data."
+    }
+  },
+  "errors": [],
+  "blockers": []
+}

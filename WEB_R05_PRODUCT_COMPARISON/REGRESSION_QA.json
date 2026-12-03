@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-12-03T11:03:35.428Z",
+  "baseUrl": "http://127.0.0.1:4180",
+  "checks": {
+    "sourceSkuCount": 2606,
+    "taxonomyGroups": 12,
+    "homepageFeaturedCards": 8,
+    "tq05": {
+      "found": true,
+      "galleryImages": 1,
+      "specificationCount": 13,
+      "relatedCount": 4,
+      "compareButtons": 5,
+      "horizontalOverflow": false
+    },
+    "office": {
+      "visibleCount": 305,
+      "renderedCount": 48,
+      "compareButtons": 48,
+      "horizontalOverflow": false
+    },
+    "allCatalog": {
+      "initialCards": 48,
+      "visibleCount": 2606,
+      "expectedRows": 0,
+      "horizontalOverflow": false
+    }
+  },
+  "gates": {
+    "skuCount2606": true,
+    "taxonomyGroups12": true,
+    "homepageFeatured8": true,
+    "tq05ApprovedGalleryImage": true,
+    "tq05Specifications13": true,
+    "tq05Related4": true,
+    "allCatalogDataPresent": true,
+    "noHorizontalOverflow": true,
+    "noConsolePageRequestErrors": true
+  },
+  "errors": []
+}
