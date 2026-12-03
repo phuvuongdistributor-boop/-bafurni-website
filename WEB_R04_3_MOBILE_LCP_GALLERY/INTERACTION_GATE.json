@@ -1,0 +1,384 @@
+{
+  "generatedAt": "2026-12-03T09:05:22.216Z",
+  "baseUrl": "http://127.0.0.1:4179",
+  "runCount": 5,
+  "networkProfiles": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "mobile": false,
+      "dpr": 1,
+      "latencyMs": 40,
+      "downloadBytesPerSecond": 1310720
+    },
+    {
+      "name": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile": true,
+      "dpr": 2,
+      "latencyMs": 150,
+      "downloadBytesPerSecond": 209715.2
+    }
+  ],
+  "route": "/category.html -> click [data-load-all]",
+  "runs": [
+    {
+      "profile": "desktop",
+      "run": 1,
+      "navigation": {
+        "fcp": 440,
+        "lcp": 440,
+        "lcpElement": "span",
+        "cls": 0.029407407407407406,
+        "firstProduct": 485.5,
+        "renderedCount": 48,
+        "domNodes": 853,
+        "resources": 15
+      },
+      "interaction": {
+        "interactionLatency": 1293.5,
+        "postInteractionLcp": 516,
+        "longTaskCount": 1,
+        "longTaskDuration": 112,
+        "renderedCount": 2606,
+        "domNodes": 23876,
+        "productCards": 2606,
+        "resources": 27,
+        "uniqueCodes": 2606
+      },
+      "scroll": {
+        "frames": 30,
+        "maxFrameMs": 18,
+        "p75FrameMs": 17.09999990463257,
+        "over50msFrames": 0
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": [],
+      "measured": true
+    },
+    {
+      "profile": "desktop",
+      "run": 2,
+      "navigation": {
+        "fcp": 388,
+        "lcp": 464,
+        "lcpElement": "h1#category-title",
+        "cls": 0.029407407407407406,
+        "firstProduct": 444.5,
+        "renderedCount": 48,
+        "domNodes": 853,
+        "resources": 15
+      },
+      "interaction": {
+        "interactionLatency": 1305.7999999523163,
+        "postInteractionLcp": 988,
+        "longTaskCount": 1,
+        "longTaskDuration": 106,
+        "renderedCount": 2606,
+        "domNodes": 23876,
+        "productCards": 2606,
+        "resources": 27,
+        "uniqueCodes": 2606
+      },
+      "scroll": {
+        "frames": 30,
+        "maxFrameMs": 18.200000047683716,
+        "p75FrameMs": 17.09999990463257,
+        "over50msFrames": 0
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": [],
+      "measured": true
+    },
+    {
+      "profile": "desktop",
+      "run": 3,
+      "navigation": {
+        "fcp": 440,
+        "lcp": 440,
+        "lcpElement": "span",
+        "cls": 0.029407407407407406,
+        "firstProduct": 485.7000000476837,
+        "renderedCount": 48,
+        "domNodes": 853,
+        "resources": 15
+      },
+      "interaction": {
+        "interactionLatency": 1309.5,
+        "postInteractionLcp": 988,
+        "longTaskCount": 1,
+        "longTaskDuration": 102,
+        "renderedCount": 2606,
+        "domNodes": 23876,
+        "productCards": 2606,
+        "resources": 27,
+        "uniqueCodes": 2606
+      },
+      "scroll": {
+        "frames": 30,
+        "maxFrameMs": 17.59999990463257,
+        "p75FrameMs": 17.09999990463257,
+        "over50msFrames": 0
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": [],
+      "measured": true
+    },
+    {
+      "profile": "desktop",
+      "run": 4,
+      "navigation": {
+        "fcp": 456,
+        "lcp": 456,
+        "lcpElement": "span",
+        "cls": 0.029407407407407406,
+        "firstProduct": 497.5,
+        "renderedCount": 48,
+        "domNodes": 853,
+        "resources": 15
+      },
+      "interaction": {
+        "interactionLatency": 1324.7999999523163,
+        "postInteractionLcp": 1000,
+        "longTaskCount": 1,
+        "longTaskDuration": 100,
+        "renderedCount": 2606,
+        "domNodes": 23876,
+        "productCards": 2606,
+        "resources": 27,
+        "uniqueCodes": 2606
+      },
+      "scroll": {
+        "frames": 30,
+        "maxFrameMs": 17.59999990463257,
+        "p75FrameMs": 17,
+        "over50msFrames": 0
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": [],
+      "measured": true
+    },
+    {
+      "profile": "desktop",
+      "run": 5,
+      "navigation": {
+        "fcp": 436,
+        "lcp": 436,
+        "lcpElement": "span",
+        "cls": 0.029407407407407406,
+        "firstProduct": 470.5,
+        "renderedCount": 48,
+        "domNodes": 853,
+        "resources": 15
+      },
+      "interaction": {
+        "interactionLatency": 1271.2000000476837,
+        "postInteractionLcp": 964,
+        "longTaskCount": 1,
+        "longTaskDuration": 90,
+        "renderedCount": 2606,
+        "domNodes": 23876,
+        "productCards": 2606,
+        "resources": 27,
+        "uniqueCodes": 2606
+      },
+      "scroll": {
+        "frames": 30,
+        "maxFrameMs": 18.200000047683716,
+        "p75FrameMs": 17.100000143051147,
+        "over50msFrames": 0
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": [],
+      "measured": true
+    },
+    {
+      "profile": "mobile",
+      "run": 1,
+      "navigation": {
+        "fcp": 2304,
+        "lcp": 2304,
+        "lcpElement": "span",
+        "cls": 0,
+        "firstProduct": 2331.7999999523163,
+        "renderedCount": 48,
+        "domNodes": 853,
+        "resources": 15
+      },
+      "interaction": {
+        "interactionLatency": 6503.300000190735,
+        "postInteractionLcp": 2352,
+        "longTaskCount": 1,
+        "longTaskDuration": 185,
+        "renderedCount": 2606,
+        "domNodes": 23876,
+        "productCards": 2606,
+        "resources": 21,
+        "uniqueCodes": 2606
+      },
+      "scroll": {
+        "frames": 30,
+        "maxFrameMs": 18,
+        "p75FrameMs": 17.100000143051147,
+        "over50msFrames": 0
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": [],
+      "measured": true
+    },
+    {
+      "profile": "mobile",
+      "run": 2,
+      "navigation": {
+        "fcp": 2268,
+        "lcp": 2268,
+        "lcpElement": "span",
+        "cls": 0,
+        "firstProduct": 2302.2000000476837,
+        "renderedCount": 48,
+        "domNodes": 853,
+        "resources": 15
+      },
+      "interaction": {
+        "interactionLatency": 6451.099999904633,
+        "postInteractionLcp": 2316,
+        "longTaskCount": 1,
+        "longTaskDuration": 178,
+        "renderedCount": 2606,
+        "domNodes": 23876,
+        "productCards": 2606,
+        "resources": 21,
+        "uniqueCodes": 2606
+      },
+      "scroll": {
+        "frames": 30,
+        "maxFrameMs": 17.200000047683716,
+        "p75FrameMs": 17,
+        "over50msFrames": 0
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": [],
+      "measured": true
+    },
+    {
+      "profile": "mobile",
+      "run": 3,
+      "navigation": {
+        "fcp": 2240,
+        "lcp": 2240,
+        "lcpElement": "span",
+        "cls": 0,
+        "firstProduct": 2270.7999999523163,
+        "renderedCount": 48,
+        "domNodes": 853,
+        "resources": 15
+      },
+      "interaction": {
+        "interactionLatency": 6462,
+        "postInteractionLcp": 2284,
+        "longTaskCount": 1,
+        "longTaskDuration": 184,
+        "renderedCount": 2606,
+        "domNodes": 23876,
+        "productCards": 2606,
+        "resources": 21,
+        "uniqueCodes": 2606
+      },
+      "scroll": {
+        "frames": 30,
+        "maxFrameMs": 17.200000047683716,
+        "p75FrameMs": 17.09999990463257,
+        "over50msFrames": 0
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": [],
+      "measured": true
+    },
+    {
+      "profile": "mobile",
+      "run": 4,
+      "navigation": {
+        "fcp": 2288,
+        "lcp": 2288,
+        "lcpElement": "span",
+        "cls": 0,
+        "firstProduct": 2321.4000000953674,
+        "renderedCount": 48,
+        "domNodes": 853,
+        "resources": 15
+      },
+      "interaction": {
+        "interactionLatency": 6443.600000143051,
+        "postInteractionLcp": 2336,
+        "longTaskCount": 1,
+        "longTaskDuration": 180,
+        "renderedCount": 2606,
+        "domNodes": 23876,
+        "productCards": 2606,
+        "resources": 21,
+        "uniqueCodes": 2606
+      },
+      "scroll": {
+        "frames": 30,
+        "maxFrameMs": 17.300000190734863,
+        "p75FrameMs": 17.09999990463257,
+        "over50msFrames": 0
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": [],
+      "measured": true
+    },
+    {
+      "profile": "mobile",
+      "run": 5,
+      "navigation": {
+        "fcp": 2272,
+        "lcp": 2272,
+        "lcpElement": "span",
+        "cls": 0,
+        "firstProduct": 2311.7999999523163,
+        "renderedCount": 48,
+        "domNodes": 853,
+        "resources": 15
+      },
+      "interaction": {
+        "interactionLatency": 6444.799999952316,
+        "postInteractionLcp": 2324,
+        "longTaskCount": 1,
+        "longTaskDuration": 180,
+        "renderedCount": 2606,
+        "domNodes": 23876,
+        "productCards": 2606,
+        "resources": 21,
+        "uniqueCodes": 2606
+      },
+      "scroll": {
+        "frames": 30,
+        "maxFrameMs": 18,
+        "p75FrameMs": 17.09999990463257,
+        "over50msFrames": 0
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "requestFailures": [],
+      "measured": true
+    }
+  ],
+  "blockers": [],
+  "note": "Navigation LCP is captured before Xem tất cả; postInteractionLcp is reported separately and is not used as the navigation LCP gate."
+}

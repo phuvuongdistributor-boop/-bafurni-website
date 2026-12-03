@@ -10,19 +10,36 @@
     <link rel="icon" href="/assets/brand/ba-furniture-approved-v2-512.png" type="image/png" sizes="512x512" />
     <link rel="preload" href="/assets/fonts/v9/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/v9/playfair-display-vietnamese-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/product-catalog-runtime.js?v=web-r04-3-v1" as="script" fetchpriority="high" />
+    <link rel="preload" href="/storefront.js?v=web-r04-3-v1" as="script" fetchpriority="high" />
+    <link rel="preload" href="/site-shell.js?v=1.3.2-logo" as="script" fetchpriority="high" />
     <script>
       (() => {
         const aliases = { locker: "tu-locker", sofa: "sofa-ghe-cho", "tu-hoc": "tu-ho-so", "truong-hoc": "noi-that-truong-hoc" };
         const parts = location.pathname.split("/").filter(Boolean);
         const requested = parts[0] === "danh-muc" ? (parts[1] || "all") : "all";
         const slug = aliases[requested] || requested;
-        const file = `/data/web-r04-2/product-category-${slug === "all" ? "all-first" : slug}.js`;
+        const file = `/data/web-r04-2/product-category-${slug}-first.js`;
         const link = document.createElement("link");
         link.rel = "preload";
         link.as = "script";
         link.fetchPriority = "high";
-        link.href = `${file}?v=web-r04-2-v1`;
+        link.href = `${file}?v=web-r04-3-v1`;
         document.head.appendChild(link);
+        const mobileHeroBySlug = {
+          all: "/assets/category/approved/category-office-desk-800.webp",
+          "ghe-van-phong": "/assets/category/approved/category-office-chair-800.webp",
+          "tu-locker": "/assets/category/approved/category-locker-800.webp"
+        };
+        const hero = mobileHeroBySlug[slug];
+        if (!hero) return;
+        const image = document.createElement("link");
+        image.rel = "preload";
+        image.as = "image";
+        image.media = "(max-width: 700px)";
+        image.fetchPriority = "high";
+        image.href = hero;
+        document.head.appendChild(image);
       })();
     </script>
     <link rel="stylesheet" href="/style.css?v=7.0.2" />
@@ -60,10 +77,10 @@
 
     <script defer src="/lead-config.js?v=7.0.1"></script>
     <script defer src="/lead-attribution.js?v=1.0.0"></script>
-    <script defer src="/taxonomy.js?v=web-r04-2-v1"></script>
+    <script defer src="/taxonomy.js?v=web-r04-3-v1"></script>
     <script defer src="/site-shell.js?v=1.3.2-logo"></script>
-    <script defer src="/product-catalog-runtime.js?v=web-r04-2-v1"></script>
-    <script defer src="/storefront.js?v=web-r04-2-v1"></script>
+    <script defer src="/product-catalog-runtime.js?v=web-r04-3-v1"></script>
+    <script defer src="/storefront.js?v=web-r04-3-v1"></script>
     <script defer src="/lead-engine.js?v=7.1.1"></script>
   </body>
 </html>

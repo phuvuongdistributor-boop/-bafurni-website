@@ -10,17 +10,21 @@
     <link rel="icon" href="/assets/brand/ba-furniture-approved-v2-512.png" type="image/png" sizes="512x512" />
     <link rel="preload" href="/assets/fonts/v9/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/v9/playfair-display-vietnamese-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/data/web-r04-2/product-detail-index.js?v=web-r04-2-v1" as="script" fetchpriority="high" />
+    <link rel="preload" href="/product-catalog-runtime.js?v=web-r04-3-v1" as="script" fetchpriority="high" />
+    <link rel="preload" href="/storefront.js?v=web-r04-3-v1" as="script" fetchpriority="high" />
+    <link rel="preload" href="/taxonomy.js?v=web-r04-3-v1" as="script" fetchpriority="high" />
     <script>
       (() => {
         const code = new URLSearchParams(location.search).get("code")?.trim().toUpperCase();
-        if (code !== "TQ05") return;
         const link = document.createElement("link");
         link.rel = "preload";
         link.as = "script";
         link.fetchPriority = "high";
-        link.href = "/data/web-r04-2/product-detail-shard-36.js?v=web-r04-2-v1";
+        link.href = code === "TQ05"
+          ? "/data/web-r04-2/product-detail-tq05.js?v=web-r04-3-v1"
+          : "/data/web-r04-2/product-detail-index.js?v=web-r04-3-v1";
         document.head.appendChild(link);
+        if (code !== "TQ05") return;
         const image = document.createElement("link");
         image.rel = "preload";
         image.as = "image";
@@ -65,10 +69,10 @@
 
     <script defer src="/lead-config.js?v=7.0.1"></script>
     <script defer src="/lead-attribution.js?v=1.0.0"></script>
-    <script defer src="/taxonomy.js?v=web-r04-2-v1"></script>
+    <script defer src="/taxonomy.js?v=web-r04-3-v1"></script>
     <script defer src="/site-shell.js?v=1.3.2-logo"></script>
-    <script defer src="/product-catalog-runtime.js?v=web-r04-2-v1"></script>
-    <script defer src="/storefront.js?v=web-r04-2-v1"></script>
+    <script defer src="/product-catalog-runtime.js?v=web-r04-3-v1"></script>
+    <script defer src="/storefront.js?v=web-r04-3-v1"></script>
     <script defer src="/lead-engine.js?v=7.1.1"></script>
   </body>
 </html>

@@ -1,10 +1,25 @@
 (() => {
-  const VERSION = "web-r04-2-v1";
+  const VERSION = "web-r04-3-v1";
   const DATA_ROOT = "/data/web-r02/";
   const TAXONOMY_ROOT = "/data/web-r04-2/";
   const DETAIL_ROOT = "/data/web-r04-2/";
   const CATEGORY_FILES = {
     all: `${TAXONOMY_ROOT}product-category-all-first.js`,
+    "ghe-van-phong": `${TAXONOMY_ROOT}product-category-ghe-van-phong-first.js`,
+    "ban-van-phong": `${TAXONOMY_ROOT}product-category-ban-van-phong-first.js`,
+    "ban-hop": `${TAXONOMY_ROOT}product-category-ban-hop-first.js`,
+    "tu-ho-so": `${TAXONOMY_ROOT}product-category-tu-ho-so-first.js`,
+    "tu-locker": `${TAXONOMY_ROOT}product-category-tu-locker-first.js`,
+    "sofa-ghe-cho": `${TAXONOMY_ROOT}product-category-sofa-ghe-cho-first.js`,
+    "noi-that-truong-hoc": `${TAXONOMY_ROOT}product-category-noi-that-truong-hoc-first.js`,
+    "ke-gia-kho": `${TAXONOMY_ROOT}product-category-ke-gia-kho-first.js`,
+    "noi-that-cong-cong-cong-trinh": `${TAXONOMY_ROOT}product-category-noi-that-cong-cong-cong-trinh-first.js`,
+    "noi-that-y-te": `${TAXONOMY_ROOT}product-category-noi-that-y-te-first.js`,
+    "noi-that-gia-dinh-gia-dung": `${TAXONOMY_ROOT}product-category-noi-that-gia-dinh-gia-dung-first.js`,
+    "vach-phu-kien": `${TAXONOMY_ROOT}product-category-vach-phu-kien-first.js`
+  };
+  const FULL_CATEGORY_FILES = {
+    all: `${TAXONOMY_ROOT}product-category-all.js`,
     "ghe-van-phong": `${TAXONOMY_ROOT}product-category-ghe-van-phong.js`,
     "ban-van-phong": `${TAXONOMY_ROOT}product-category-ban-van-phong.js`,
     "ban-hop": `${TAXONOMY_ROOT}product-category-ban-hop.js`,
@@ -18,7 +33,6 @@
     "noi-that-gia-dinh-gia-dung": `${TAXONOMY_ROOT}product-category-noi-that-gia-dinh-gia-dung.js`,
     "vach-phu-kien": `${TAXONOMY_ROOT}product-category-vach-phu-kien.js`
   };
-  const FULL_CATEGORY_FILES = { all: `${TAXONOMY_ROOT}product-category-all.js` };
   const CATEGORY_ALIASES = {
     "tu-hoc": "tu-ho-so",
     "tu-hoc-tai-lieu": "tu-ho-so",
@@ -268,8 +282,9 @@
   }
 
   function preloadRouteData() {
+    const detailCode = routeToken();
     const href = document.body?.dataset.pageType === "product_detail"
-      ? `${TAXONOMY_ROOT}product-detail-index.js`
+      ? (detailCode === "tq05" ? `${DETAIL_ROOT}product-detail-tq05.js` : `${TAXONOMY_ROOT}product-detail-index.js`)
       : CATEGORY_FILES[requestedCategorySlug()] || CATEGORY_FILES.all;
     const preloadHref = `${href}?v=${VERSION}`;
     if (document.head.querySelector(`link[rel="preload"][href="${preloadHref}"]`)) return;
@@ -304,6 +319,7 @@
     const payload = window.BA_PRODUCT_CATEGORY_DATA;
     if (!payload || !Array.isArray(payload.rows)) throw new Error(`Invalid category index: ${categorySlug}`);
     window.BA_PRODUCT_ROWS = payload.rows;
+    window.BA_PRODUCT_FILTER_OPTIONS = payload.filterOptions || null;
     const rows = uniqueRows();
     window.BA_PRODUCT_CATALOG_QA = {
       mode: "category-shard",
@@ -311,31 +327,33 @@
       rowsLoaded: rows.length,
       expectedRows: payload.totalCount || payload.rowCount,
       bundleIntegrity: rows.every((row) => clean(row.Code) && clean(row.ProductName)),
-      partial: categorySlug === "all" && rows.length < (payload.totalCount || payload.rowCount),
+      partial: rows.length < (payload.totalCount || payload.rowCount),
       dataFilesLoaded: loadedFiles.size,
       sourceFiles: [file]
     };
-    if (categorySlug === "all") window.setTimeout(() => { void loadAllRows(); }, 0);
     return rows;
   }
 
   async function loadAllRows() {
     if (!allRowsPromise) {
-      allRowsPromise = loadScript(FULL_CATEGORY_FILES.all).then(() => {
+      const categorySlug = requestedCategorySlug();
+      const fullFile = FULL_CATEGORY_FILES[categorySlug] || FULL_CATEGORY_FILES.all;
+      allRowsPromise = loadScript(fullFile).then(() => {
         const payload = window.BA_PRODUCT_CATEGORY_DATA;
-        if (!payload || !Array.isArray(payload.rows)) throw new Error("Full all-catalog listing is unavailable");
+        if (!payload || !Array.isArray(payload.rows)) throw new Error("Full category listing is unavailable");
         window.BA_PRODUCT_ROWS = payload.rows;
+        window.BA_PRODUCT_FILTER_OPTIONS = null;
         const rows = uniqueRows();
         window.BA_PRODUCT_CATALOG_QA = {
           ...(window.BA_PRODUCT_CATALOG_QA || {}),
           mode: "category-shard",
-          categorySlug: "all",
+          categorySlug,
           rowsLoaded: rows.length,
           expectedRows: payload.rowCount,
           bundleIntegrity: rows.length === payload.rowCount && rows.every((row) => clean(row.Code) && clean(row.ProductName)),
           partial: false,
           dataFilesLoaded: loadedFiles.size,
-          sourceFiles: [CATEGORY_FILES.all, FULL_CATEGORY_FILES.all]
+          sourceFiles: [CATEGORY_FILES[categorySlug] || CATEGORY_FILES.all, fullFile]
         };
         return rows;
       });
@@ -364,10 +382,28 @@
   }
 
   async function loadDetail() {
+    const requested = routeToken();
+    if (requested === "tq05") {
+      const file = `${DETAIL_ROOT}product-detail-tq05.js`;
+      await loadScript(file);
+      const fastPath = window.BA_PRODUCT_DETAIL_FAST_PATH;
+      if (!fastPath || !Array.isArray(fastPath.rows)) throw new Error("TQ05 detail fast path is unavailable");
+      window.BA_PRODUCT_ROWS = fastPath.rows;
+      const unique = uniqueRows();
+      window.BA_PRODUCT_CATALOG_QA = {
+        mode: "detail-fast-path",
+        requestedCode: fastPath.code,
+        rowsLoaded: unique.length,
+        expectedRows: unique.length,
+        bundleIntegrity: unique.some((row) => clean(row.Code).toUpperCase() === "TQ05"),
+        dataFilesLoaded: loadedFiles.size,
+        sourceFiles: [file]
+      };
+      return unique;
+    }
     await loadScript(`${TAXONOMY_ROOT}product-detail-index.js`);
     const index = window.BA_PRODUCT_DETAIL_INDEX;
     if (!index || !Array.isArray(index.products)) throw new Error("Product detail index is unavailable");
-    const requested = routeToken();
     const tuple = index.products.find((item) => requested === slugify(item[0]) || requested.startsWith(`${slugify(item[0])}-`));
     const entry = tuple ? {
       code: tuple[0],
@@ -415,6 +451,7 @@
     loadSearchIndex,
     searchText,
     rows: uniqueRows,
+    filterOptions: () => window.BA_PRODUCT_FILTER_OPTIONS || null,
     routeToken,
     resolveProduct,
     productsForCategory,

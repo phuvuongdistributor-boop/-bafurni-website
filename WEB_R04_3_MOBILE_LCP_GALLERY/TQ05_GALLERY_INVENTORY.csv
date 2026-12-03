@@ -1,0 +1,6 @@
+asset_or_url,source,sha256,http_status,content_type,width,height,watermark_status,approval_status,detail_gallery_used,evidence
+/assets/products/approved/TQ05.webp,approved_local current rendered asset,4775A646652702D7947C619510E56ED46EBE69777696065A5850C2B48E222434,local,image/webp,600,600,not_observed_visual,approved,yes,production QA; historical data; current detail QA
+https://noithathoaphat.com/Uploads/images/ghe-van-phong/ghe-giam-doc/ghe-giam-doc-TQ05.jpg,ProductDB Image_URL / source audit,E089CAF750E804CACF2B58337DE515400E7B1B4CCA4811DAF49EE13AF60F4285,200,image/jpeg,600,600,not_observed_visual,source_verified,no_direct_hotlink,PRODUCT_IMAGE_PIPELINE_REPORT.md; downloaded source
+https://theone.vn/wp-content/uploads/2020/08/TQ05-1.jpg,manufacturer/source audit,4A8081207CF3B269CE4BF676DD20808561A0BC932C25FED91DD38921F11CC4BD,200,image/jpeg,580,580,not_observed_visual,source_verified,no,SOURCE_IMAGE_AUDIT.csv; downloaded source
+product-cards/TQ05.png,approved product-card manifest,,local,image/png,1200,1200,not_applicable,approved_card_only,no,"IMAGE_MANIFEST.csv; card asset, not gallery evidence"
+,acceptance statement: 7 images,,,,,,unverified_no_asset,not_approved,no,No seven distinct valid assets found in production/history/ProductDB evidence

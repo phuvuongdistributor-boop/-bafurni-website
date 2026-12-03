@@ -204,19 +204,19 @@
       .sort((first, second) => second.count - first.count || first.label.localeCompare(second.label, "vi"));
   }
 
-  function filterDefinitions(rows, definition) {
+  function filterDefinitions(rows, definition, presetOptions = null) {
     const keys = definition.filterKeys || ["function", "material", "size"];
     const definitions = [];
     if (keys.includes("function")) {
-      const options = taxonomySubcategoryOptions(rows, definition);
+      const options = presetOptions?.function || taxonomySubcategoryOptions(rows, definition);
       if (options.length > 1) definitions.push({ key: "function", label: window.BA_TAXONOMY?.filterLabels?.function || "Công năng / phân nhóm nguồn", options });
     }
     if (keys.includes("material")) {
-      const options = directValueOptions(rows, "Material", definition);
+      const options = presetOptions?.material || directValueOptions(rows, "Material", definition);
       if (options.length > 1) definitions.push({ key: "material", label: "Chất liệu", options });
     }
     if (keys.includes("size")) {
-      const options = directValueOptions(rows, "Size", definition);
+      const options = presetOptions?.size || directValueOptions(rows, "Size", definition);
       if (options.length > 1) definitions.push({ key: "size", label: "Kích thước", options });
     }
     // The source contract currently has no trustworthy Brand, Leg_Type or
@@ -241,14 +241,15 @@
     window.history.replaceState({}, "", `${url.pathname}${url.search}${url.hash}`);
   }
 
-  function categoryTaxonomyMarkup(definition, baseRows) {
+  function categoryTaxonomyMarkup(definition, optionRows, filterConfig = []) {
     const groups = CATEGORY_DEFINITIONS.map((item) => {
       const count = Number(item.count || window.BA_TAXONOMY_COUNTS?.[item.slug] || 0);
       return `<a class="sf-taxonomy-link${item.slug === definition.slug ? " is-active" : ""}" href="/danh-muc/${html(item.slug)}"><span>${html(item.name)}</span><strong>${count.toLocaleString("vi-VN")}</strong></a>`;
     }).join("");
+    const functionCounts = new Map((filterConfig.find((item) => item.key === "function")?.options || []).map((item) => [item.value, item.count]));
     const subcategories = (definition.subcategories || [])
       .map(([, slug, label]) => {
-        const count = baseRows.filter((row) => catalog.matchesSubcategory(row, slug)).length;
+        const count = functionCounts.has(slug) ? functionCounts.get(slug) : optionRows.filter((row) => catalog.matchesSubcategory(row, slug)).length;
         return count ? `<a href="${html(`/danh-muc/${definition.slug}?function=${encodeURIComponent(slug)}`)}">${html(label)} <span>${count.toLocaleString("vi-VN")}</span></a>` : "";
       })
       .filter(Boolean)
@@ -309,7 +310,8 @@
       .filter((row) => text(row.Code) && text(row.ProductName))
       .sort((first, second) => categoryRowScore(second) - categoryRowScore(first));
 
-    const filterConfig = definition ? filterDefinitions(baseRows, activeDefinition) : [];
+    const optionRows = baseRows;
+    const filterConfig = definition ? filterDefinitions(optionRows, activeDefinition, catalog.filterOptions?.()) : [];
     const activeFilterValues = Object.fromEntries(filterConfig.map(({ key }) => [key, text(params.get(key))]));
     const filterMarkup = filterConfig.map(({ key, label, options }) => `
       <label class="sf-filter-field">${html(label)}
@@ -341,7 +343,7 @@
             ${categoryImageMarkup(activeDefinition.image, activeDefinition.name)}
           </figure>
         </section>
-         ${categoryTaxonomyMarkup(activeDefinition, baseRows)}
+         ${categoryTaxonomyMarkup(activeDefinition, optionRows, filterConfig)}
         <section class="sf-category-content" aria-labelledby="category-products-title">
            <div class="sf-filter-panel" data-filter-panel>
              <div class="sf-filter-panel__head">
@@ -405,6 +407,13 @@
     let autoLoadTimer = 0;
     const filterState = { ...activeFilterValues };
 
+    const expectedRows = () => catalog.expectedCategoryCount?.() || baseRows.length;
+    const hasActiveRefinements = () => Boolean(
+      searchField.value.trim()
+      || sortField.value !== "featured"
+      || Object.values(filterState).some((value) => text(value))
+    );
+
     if (["featured", "price-asc", "price-desc", "name"].includes(text(params.get("sort")))) {
       sortField.value = text(params.get("sort"));
     }
@@ -435,8 +444,8 @@
     }
 
     function updateBrowseControls() {
-      const total = isAllCatalog
-        ? Math.max(visibleRows.length, catalog.expectedCategoryCount?.() || visibleRows.length)
+      const total = isAllCatalog || (baseRows.length < expectedRows() && !hasActiveRefinements())
+        ? Math.max(visibleRows.length, expectedRows())
         : visibleRows.length;
       const shown = Math.min(renderedCount, total);
       const statusText = `Đang xem ${shown.toLocaleString("vi-VN")}/${total.toLocaleString("vi-VN")} sản phẩm`;
@@ -463,9 +472,9 @@
       const version = renderVersion;
       let target = Math.min(Math.max(targetCount, PAGE_SIZE), visibleRows.length);
       try {
-        if (isAllCatalog && baseRows.length < (catalog.expectedCategoryCount?.() || baseRows.length) && (viewAllRequested || targetCount > baseRows.length)) {
+        if (baseRows.length < expectedRows() && (viewAllRequested || targetCount > baseRows.length)) {
           const allRows = await catalog.loadAllRows();
-          baseRows = allRows
+          baseRows = (definition ? allRows.filter((row) => catalog.matchesCategory(row, definition.dataSlug)) : allRows.slice())
             .filter((row) => text(row.Code) && text(row.ProductName))
             .sort((first, second) => categoryRowScore(second) - categoryRowScore(first));
           visibleRows = getVisibleRows();
@@ -526,6 +535,15 @@
       return visible;
     }
 
+    async function ensureFullRows() {
+      if (baseRows.length >= expectedRows()) return;
+      const allRows = await catalog.loadAllRows();
+      baseRows = (definition ? allRows.filter((row) => catalog.matchesCategory(row, definition.dataSlug)) : allRows.slice())
+        .filter((row) => text(row.Code) && text(row.ProductName))
+        .sort((first, second) => categoryRowScore(second) - categoryRowScore(first));
+      visibleRows = getVisibleRows();
+    }
+
     function paint(targetCount = PAGE_SIZE, scrollY = 0) {
       renderVersion += 1;
       visibleRows = getVisibleRows();
@@ -559,29 +577,27 @@
     searchField.addEventListener("input", async () => {
       updateCategoryUrl({ q: searchField.value });
       if (searchField.value.trim()) await catalog.loadSearchIndex?.();
-      if (isAllCatalog && baseRows.length < (catalog.expectedCategoryCount?.() || baseRows.length)) {
-        baseRows = await catalog.loadAllRows();
-      }
+      await ensureFullRows();
       paint();
     });
     sortField.addEventListener("change", async () => {
       updateCategoryUrl({ sort: sortField.value === "featured" ? "" : sortField.value });
-      if (isAllCatalog && baseRows.length < (catalog.expectedCategoryCount?.() || baseRows.length)) {
-        baseRows = await catalog.loadAllRows();
-      }
+      await ensureFullRows();
       paint();
     });
-    filterFields.forEach((field) => field.addEventListener("change", () => {
+    filterFields.forEach((field) => field.addEventListener("change", async () => {
       filterState[field.dataset.liveFilter] = field.value;
       updateCategoryUrl({ [field.dataset.liveFilter]: field.value });
+      await ensureFullRows();
       paint();
     }));
-    clearFiltersButton?.addEventListener("click", () => {
+    clearFiltersButton?.addEventListener("click", async () => {
       filterFields.forEach((field) => {
         field.value = "";
         filterState[field.dataset.liveFilter] = "";
       });
       updateCategoryUrl(Object.fromEntries(filterConfig.map(({ key }) => [key, ""])));
+      await ensureFullRows();
       paint();
     });
     grid.addEventListener("click", (event) => {
@@ -810,6 +826,11 @@
         if (catalog.expectedCategoryCount?.() > rows.length) rows = await catalog.loadAllRows();
       }
       const mode = document.body.dataset.pageType;
+      if (mode !== "product_detail") {
+        const params = new URLSearchParams(window.location.search);
+        const hasFilterState = ["sort", "function", "material", "size"].some((key) => params.get(key));
+        if (hasFilterState && catalog.expectedCategoryCount?.() > rows.length) rows = await catalog.loadAllRows();
+      }
       if (mode === "product_detail") renderProduct(rows);
       else renderCategory(rows);
       document.documentElement.dataset.storefront = "ready";
