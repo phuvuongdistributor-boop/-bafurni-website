@@ -229,10 +229,69 @@
   }
 
   function searchable(row) {
-    return [row.ProductName, row.Category, row.SubCategory, row.Source_Group]
+    return [row.ProductName, row.Category, row.SubCategory, row.Source_Group, row.Description, row.Material, row.Size]
       .map(clean)
       .join(" ")
+      .replaceAll("_", " ")
+      .replaceAll("-", " ")
       .toUpperCase();
+  }
+
+  function parseDimensions(value) {
+    const raw = clean(value);
+    if (!raw || /thiết kế theo yêu cầu|tính theo m²/i.test(raw)) return null;
+    const numbers = [...raw.matchAll(/(\d+(?:[.,]\d+)?)/g)].map((match) => Number(match[1].replace(",", ".")));
+    if (numbers.length < 3 || numbers.slice(0, 3).some((number) => !Number.isFinite(number) || number <= 0)) return null;
+    const unit = /cm\b/i.test(raw) && !/mm\b/i.test(raw) ? 10 : 1;
+    return { widthMm: Math.round(numbers[0] * unit), depthMm: Math.round(numbers[1] * unit), heightMm: Math.round(numbers[2] * unit), raw };
+  }
+
+  function sizeBucket(row, groupSlug) {
+    const dimensions = parseDimensions(row?.Size);
+    if (!dimensions) return "UNKNOWN";
+    const width = dimensions.widthMm;
+    if (groupSlug === "ghe-van-phong") {
+      if (width <= 500) return "Gọn";
+      if (width <= 650) return "Tiêu chuẩn";
+      return "Rộng";
+    }
+    if (["ban-van-phong", "ban-hop"].includes(groupSlug)) {
+      if (width <= 1200) return "Nhỏ";
+      if (width <= 1800) return "Trung bình";
+      return "Lớn";
+    }
+    if (["tu-ho-so", "tu-locker"].includes(groupSlug)) {
+      if (width <= 900) return "Gọn";
+      if (width <= 1200) return "Tiêu chuẩn";
+      return "Lớn";
+    }
+    if (width <= 1000) return "Nhỏ";
+    if (width <= 1600) return "Trung bình";
+    return "Lớn";
+  }
+
+  function materialValues(row) {
+    const raw = clean(row?.Material);
+    if (!raw) return [];
+    const value = raw.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
+    const values = [];
+    const add = (label) => { if (!values.includes(label)) values.push(label); };
+    if (value.includes("melamine")) add("Gỗ công nghiệp Melamine");
+    if (value.includes("laminate")) add("Gỗ công nghiệp Laminate");
+    if (value.includes("veneer")) add("Gỗ Veneer");
+    if (value.includes("pu")) add("Gỗ công nghiệp PU");
+    if (!values.some((item) => item.startsWith("Gỗ công nghiệp ") || item === "Gỗ Veneer") && (value.includes("go cn") || value.includes("go cong nghiep"))) add("Gỗ công nghiệp khác");
+    if (value.includes("go tu nhien")) add("Gỗ tự nhiên");
+    if (!values.some((item) => item.startsWith("Gỗ ")) && value.includes("go")) add("Gỗ khác");
+    if (value.includes("da")) add("Da");
+    if (value.includes("pvc")) add("PVC");
+    if (value.includes("vai")) add("Vải");
+    if (value.includes("luoi")) add("Lưới");
+    if (value.includes("inox")) add("Inox");
+    else if (/(sat|thep|kim loai)/.test(value)) add("Sắt/thép/kim loại");
+    if (value.includes("nhua")) add("Nhựa");
+    if (value.includes("kinh")) add("Kính");
+    return values;
   }
 
   // This is the recovered source-backed taxonomy rule. It uses existing
@@ -250,6 +309,7 @@
     if (source === "GIA_KE_SAT" || category === "KỆ" || ["STEEL_SHELVING", "KE"].includes(subcategory)) return "ke-gia-kho";
     if (source === "BAN_HOP" || subcategory === "MEETING_TABLE") return "ban-hop";
     if (source === "BAN_VAN_PHONG" || source === "BAN_MAY_TINH" || ["OFFICE_DESK", "COMPUTER_DESK"].includes(subcategory)) return "ban-van-phong";
+    if (["TỦ GIA CÔNG", "TỦ GIA CÔNG 2"].includes(source) || subcategory === "TỦ GIA CÔNG") return "tu-locker";
     if (source === "NOI_THAT_GIA_DINH" || source === "NOI_THAT_GIA_DUNG" || ["GIA_DINH", "GIA_DUNG"].includes(category) || ["NOI_THAT_GIA_INH", "SAN_PHAM_GIA_DUNG", "GIUONG", "BAN", "GHE"].includes(subcategory)) return "noi-that-gia-dinh-gia-dung";
     if (["LOCKER", "STEEL_LOCKER", "STEEL_PHONE_LOCKER", "STEEL_TOOL_CABINET", "STEEL_WARDROBE", "STEEL_CABINET_KINDERGARTEN"].includes(subcategory) || /\bLOCKER\b/.test(text)) return "tu-locker";
     if (source === "GHE_VAN_PHONG" || source === "GHE_NHAP" || ["OFFICE_CHAIR", "GHE_GAP", "GHE_HOI_TRUONG", "GHE_AU"].includes(subcategory) || category === "GHẾ") return "ghe-van-phong";
@@ -257,12 +317,33 @@
     return "";
   }
 
+  // Returns null for legacy subcategories whose historical matcher remains
+  // valid. A boolean result means R04.1 has an explicit evidence-backed rule.
+  function matchesSubcategory(row, slug) {
+    const folded = searchable(row).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
+    const subcategory = upper(row?.SubCategory).replaceAll("_", " ").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const source = upper(row?.Source_Group).replaceAll("_", " ").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    if (slug === "ban-hop-nho") return classifyRow(row) === "ban-hop" && ["Nhỏ", "Trung bình"].includes(sizeBucket(row, "ban-hop"));
+    if (slug === "ban-hop-lon") return classifyRow(row) === "ban-hop" && sizeBucket(row, "ban-hop") === "Lớn";
+    if (slug === "ghe-phong-hop") return subcategory === "OFFICE CHAIR" && /phong hop|ghe hop/.test(folded);
+    if (slug === "ghe-gap") return subcategory === "GHE GAP" || /ghe gap/.test(folded);
+    if (slug === "ghe-cho") return ["WAITING CHAIR", "GHE CHO"].includes(subcategory) || /ghe cho|bang cho/.test(folded);
+    if (slug === "tu-go-van-phong") return subcategory === "WOOD CABINET";
+    if (slug === "tu-sat-gia-cong") return source === "TU GIA CONG" || source === "TU GIA CONG 2" || subcategory === "TU GIA CONG";
+    if (slug === "vach-van-phong") return source === "VACH VAN PHONG" || subcategory === "OFFICE PARTITION";
+    return null;
+  }
+
   window.BA_TAXONOMY = {
-    version: "web-r04-source-backed-v1",
+    version: "web-r04-1-source-backed-v2",
     groups,
     aliases,
     groupBySlug,
     classifyRow,
+    matchesSubcategory,
+    parseDimensions,
+    sizeBucket,
+    materialValues,
     filterLabels: {
       function: "Công năng / phân nhóm nguồn",
       leg: "Kiểu chân",
@@ -283,8 +364,8 @@
       "ghe-van-phong": 305,
       "ban-van-phong": 478,
       "ban-hop": 51,
-      "tu-ho-so": 329,
-      "tu-locker": 102,
+      "tu-ho-so": 224,
+      "tu-locker": 207,
       "sofa-ghe-cho": 182,
       "noi-that-truong-hoc": 385,
       "ke-gia-kho": 48,

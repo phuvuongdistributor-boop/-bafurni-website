@@ -1,5 +1,5 @@
 (() => {
-  const VERSION = "web-r04-v1";
+  const VERSION = "web-r04-1-v1";
   const DATA_ROOT = "/data/web-r02/";
   const TAXONOMY_ROOT = "/data/web-r04/";
   const CATEGORY_FILES = {
@@ -95,6 +95,8 @@
   function matchesSubcategory(row, requestedSlug) {
     const slug = slugify(requestedSlug);
     if (!slug) return true;
+    const corrected = window.BA_TAXONOMY?.matchesSubcategory?.(row, slug);
+    if (corrected !== null && corrected !== undefined) return corrected;
     const group = rowGroup(row);
     const subCategory = rowSubCategory(row);
     const text = searchableText(row);

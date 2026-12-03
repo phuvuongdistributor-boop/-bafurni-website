@@ -1,6 +1,6 @@
 {
-  "version": "web-r04-source-backed-v1",
-  "generatedAt": "2026-12-02T09:47:11.289Z",
+  "version": "web-r04-1-source-backed-v2",
+  "generatedAt": "2026-12-03T00:10:38.827Z",
   "source": "data/web-r02/product-category-all.js",
   "sourceRows": 2606,
   "uniqueRows": 2606,
@@ -27,13 +27,13 @@
       "id": "CABINET_STORAGE",
       "slug": "tu-ho-so",
       "name": "Tủ và hộc tài liệu",
-      "count": 329
+      "count": 224
     },
     {
       "id": "LOCKER_STEEL",
       "slug": "tu-locker",
       "name": "Tủ sắt và locker",
-      "count": 102
+      "count": 207
     },
     {
       "id": "SOFA_WAITING",

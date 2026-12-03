@@ -50,7 +50,7 @@ fs.mkdirSync(outputRoot, { recursive: true });
 for (const group of taxonomy.groups) {
   const rows = uniqueRows.filter((row) => taxonomy.classifyRow(row) === group.slug).map(compact);
   const payload = {
-    version: "web-r04-source-backed-v1",
+    version: "web-r04-1-source-backed-v2",
     slug: group.slug,
     groupId: group.id,
     rowCount: rows.length,
@@ -62,7 +62,7 @@ for (const group of taxonomy.groups) {
 }
 
 const manifest = {
-  version: "web-r04-source-backed-v1",
+  version: "web-r04-1-source-backed-v2",
   generatedAt,
   source: "data/web-r02/product-category-all.js",
   sourceRows: sourceRows.length,

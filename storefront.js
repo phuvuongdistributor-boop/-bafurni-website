@@ -173,11 +173,15 @@
     ].join(" "));
   }
 
-  function directValueOptions(rows, field) {
+  function directValueOptions(rows, field, definition) {
     const counts = new Map();
     rows.forEach((row) => {
-      const value = text(row[field]);
-      if (value) counts.set(value, (counts.get(value) || 0) + 1);
+      const values = field === "Material"
+        ? (window.BA_TAXONOMY?.materialValues?.(row) || [])
+        : field === "Size"
+          ? [window.BA_TAXONOMY?.sizeBucket?.(row, definition.slug) || "UNKNOWN"]
+          : [text(row[field])];
+      values.filter((value) => value && value !== "UNKNOWN").forEach((value) => counts.set(value, (counts.get(value) || 0) + 1));
     });
     return [...counts.entries()]
       .sort((first, second) => second[1] - first[1] || first[0].localeCompare(second[0], "vi"))
@@ -203,11 +207,11 @@
       if (options.length > 1) definitions.push({ key: "function", label: window.BA_TAXONOMY?.filterLabels?.function || "Công năng / phân nhóm nguồn", options });
     }
     if (keys.includes("material")) {
-      const options = directValueOptions(rows, "Material");
+      const options = directValueOptions(rows, "Material", definition);
       if (options.length > 1) definitions.push({ key: "material", label: "Chất liệu", options });
     }
     if (keys.includes("size")) {
-      const options = directValueOptions(rows, "Size");
+      const options = directValueOptions(rows, "Size", definition);
       if (options.length > 1) definitions.push({ key: "size", label: "Kích thước", options });
     }
     // The source contract currently has no trustworthy Brand, Leg_Type or
@@ -218,8 +222,8 @@
   function filterValueMatches(row, key, value) {
     if (!value) return true;
     if (key === "function") return catalog.matchesSubcategory(row, value);
-    if (key === "material") return text(row.Material) === value;
-    if (key === "size") return text(row.Size) === value;
+    if (key === "material") return (window.BA_TAXONOMY?.materialValues?.(row) || []).includes(value);
+    if (key === "size") return window.BA_TAXONOMY?.sizeBucket?.(row, currentCategorySlug()) === value;
     return true;
   }
 
