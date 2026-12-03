@@ -100,6 +100,11 @@
     return { url: "", source: "missing" };
   }
 
+  function categoryImageMarkup(src, alt) {
+    const mobileSrc = text(src).replace(/\.webp$/i, "-800.webp");
+    return `<picture><source media="(max-width: 700px)" srcset="${html(mobileSrc)}" /><img src="${html(src)}" alt="${html(alt)}" width="1600" height="1200" loading="lazy" decoding="async" fetchpriority="low" /></picture>`;
+  }
+
   function imageMarkup(row, options = {}) {
     const image = productImage(row);
     const loading = options.eager ? "eager" : "lazy";
@@ -128,13 +133,13 @@
     return `/product-detail.html?code=${encodeURIComponent(text(row.Code))}`;
   }
 
-  function productCard(row) {
+  function productCard(row, options = {}) {
     const href = detailUrl(row);
     const category = text(row.Category) || text(row.Source_Group).replaceAll("_", " ") || "Sản phẩm";
     const size = text(row.Size) || "Thông số theo cấu hình";
     return `
       <article class="pf-product-card" data-product-code="${html(row.Code)}">
-        <a href="${href}" aria-label="Xem ${html(row.ProductName)}">${imageMarkup(row)}</a>
+        <a href="${href}" aria-label="Xem ${html(row.ProductName)}">${imageMarkup(row, options)}</a>
         <div>
           <p>${html(row.Code)}</p>
           <h3><a href="${href}">${html(row.ProductName)}</a></h3>
@@ -169,7 +174,7 @@
       row.SubCategory,
       row.Source_Group,
       row.Material,
-      row.Description
+      catalog.searchText?.(row) || row.Description
     ].join(" "));
   }
 
@@ -264,6 +269,7 @@
     const params = new URLSearchParams(window.location.search);
     const slug = currentCategorySlug();
     const definition = CATEGORY_BY_SLUG.get(slug);
+    const isAllCatalog = !definition;
     const initialQuery = text(params.get("q"));
     const searchMode = !definition && Boolean(initialQuery);
     const activeDefinition = definition || {
@@ -303,7 +309,7 @@
       .filter((row) => text(row.Code) && text(row.ProductName))
       .sort((first, second) => categoryRowScore(second) - categoryRowScore(first));
 
-    const filterConfig = filterDefinitions(baseRows, activeDefinition);
+    const filterConfig = definition ? filterDefinitions(baseRows, activeDefinition) : [];
     const activeFilterValues = Object.fromEntries(filterConfig.map(({ key }) => [key, text(params.get(key))]));
     const filterMarkup = filterConfig.map(({ key, label, options }) => `
       <label class="sf-filter-field">${html(label)}
@@ -332,7 +338,7 @@
             <p>${html(activeDefinition.description)}</p>
           </div>
           <figure class="sf-category-media">
-            <img src="${html(activeDefinition.image)}" alt="${html(activeDefinition.name)}" width="1600" height="1200" fetchpriority="high" />
+            ${categoryImageMarkup(activeDefinition.image, activeDefinition.name)}
           </figure>
         </section>
          ${categoryTaxonomyMarkup(activeDefinition, baseRows)}
@@ -389,7 +395,7 @@
     const loadAllLink = root.querySelector("[data-load-all]");
     const sentinel = root.querySelector("[data-browse-sentinel]");
     const PAGE_SIZE = 48;
-    const viewAllRequested = params.get("view") === "all";
+    let viewAllRequested = params.get("view") === "all";
     const stateKey = `bafurni:r03:category:${window.location.pathname}:${window.location.search.replace(/([?&])view=all(&|$)/, "$1")}`;
     let visibleRows = [];
     let renderedCount = 0;
@@ -429,7 +435,9 @@
     }
 
     function updateBrowseControls() {
-      const total = visibleRows.length;
+      const total = isAllCatalog
+        ? Math.max(visibleRows.length, catalog.expectedCategoryCount?.() || visibleRows.length)
+        : visibleRows.length;
       const shown = Math.min(renderedCount, total);
       const statusText = `Đang xem ${shown.toLocaleString("vi-VN")}/${total.toLocaleString("vi-VN")} sản phẩm`;
       browseStatus.textContent = statusText;
@@ -453,15 +461,44 @@
       if (appendInProgress) return;
       appendInProgress = true;
       const version = renderVersion;
-      const target = Math.min(Math.max(targetCount, PAGE_SIZE), visibleRows.length);
+      let target = Math.min(Math.max(targetCount, PAGE_SIZE), visibleRows.length);
       try {
-        while (renderedCount < target && version === renderVersion) {
+        if (isAllCatalog && baseRows.length < (catalog.expectedCategoryCount?.() || baseRows.length) && (viewAllRequested || targetCount > baseRows.length)) {
+          const allRows = await catalog.loadAllRows();
+          baseRows = allRows
+            .filter((row) => text(row.Code) && text(row.ProductName))
+            .sort((first, second) => categoryRowScore(second) - categoryRowScore(first));
+          visibleRows = getVisibleRows();
+          target = viewAllRequested ? visibleRows.length : Math.min(Math.max(targetCount, PAGE_SIZE), visibleRows.length);
+        }
+        if (isAllCatalog && viewAllRequested && renderedCount < target && version === renderVersion) {
+          // Keep the explicit “Xem tất cả” action as one layout transaction. The
+          // previous 48-card animation caused dozens of post-input layout shifts
+          // while the page grew, even though each individual batch was small.
+          const nextRows = visibleRows
+            .slice(renderedCount, target)
+            .filter((row) => !renderedCodes.has(text(row.Code).toUpperCase()));
+          if (nextRows.length) {
+            const fragment = document.createRange().createContextualFragment(nextRows.map((row, index) => productCard(row, {
+              eager: renderedCount === 0 && index === 0
+            })).join(""));
+            bindImageFallbacks(fragment);
+            grid.append(fragment);
+            nextRows.forEach((row) => renderedCodes.add(text(row.Code).toUpperCase()));
+          }
+          renderedCount = target;
+          updateBrowseControls();
+          saveBrowseState();
+        }
+        while (!(isAllCatalog && viewAllRequested) && renderedCount < target && version === renderVersion) {
           const nextCount = Math.min(renderedCount + PAGE_SIZE, target);
           const nextRows = visibleRows
             .slice(renderedCount, nextCount)
           .filter((row) => !renderedCodes.has(text(row.Code).toUpperCase()));
           if (nextRows.length) {
-            const fragment = document.createRange().createContextualFragment(nextRows.map(productCard).join(""));
+            const fragment = document.createRange().createContextualFragment(nextRows.map((row, index) => productCard(row, {
+              eager: renderedCount === 0 && index === 0
+            })).join(""));
             bindImageFallbacks(fragment);
             grid.append(fragment);
             nextRows.forEach((row) => renderedCodes.add(text(row.Code).toUpperCase()));
@@ -498,7 +535,9 @@
         ? ""
         : `<div class="sf-empty"><h3>Chưa tìm thấy sản phẩm phù hợp.</h3><p>Thử tìm bằng mã sản phẩm hoặc một từ khóa ngắn hơn.</p></div>`;
       updateBrowseControls();
-      const requestedCount = viewAllRequested ? visibleRows.length : targetCount;
+      const requestedCount = isAllCatalog
+        ? (viewAllRequested ? (catalog.expectedCategoryCount?.() || targetCount) : targetCount)
+        : (viewAllRequested ? visibleRows.length : targetCount);
       void appendTo(requestedCount).then(() => {
         if (scrollY > 0) {
           void nextFrame().then(() => window.scrollTo({ top: scrollY, behavior: "auto" }));
@@ -513,14 +552,23 @@
     loadAllLink.addEventListener("click", (event) => {
       event.preventDefault();
       window.clearTimeout(autoLoadTimer);
-      void appendTo(visibleRows.length);
+      viewAllRequested = true;
+      updateCategoryUrl({ view: "all" });
+      void appendTo(isAllCatalog ? (catalog.expectedCategoryCount?.() || visibleRows.length) : visibleRows.length);
     });
-    searchField.addEventListener("input", () => {
+    searchField.addEventListener("input", async () => {
       updateCategoryUrl({ q: searchField.value });
+      if (searchField.value.trim()) await catalog.loadSearchIndex?.();
+      if (isAllCatalog && baseRows.length < (catalog.expectedCategoryCount?.() || baseRows.length)) {
+        baseRows = await catalog.loadAllRows();
+      }
       paint();
     });
-    sortField.addEventListener("change", () => {
+    sortField.addEventListener("change", async () => {
       updateCategoryUrl({ sort: sortField.value === "featured" ? "" : sortField.value });
+      if (isAllCatalog && baseRows.length < (catalog.expectedCategoryCount?.() || baseRows.length)) {
+        baseRows = await catalog.loadAllRows();
+      }
       paint();
     });
     filterFields.forEach((field) => field.addEventListener("change", () => {
@@ -571,8 +619,10 @@
         if (field) field.value = filterState[key];
       });
     }
-    const requestedCount = viewAllRequested
-      ? visibleRows.length
+    const requestedCount = viewAllRequested && isAllCatalog
+      ? (catalog.expectedCategoryCount?.() || PAGE_SIZE)
+      : viewAllRequested
+        ? visibleRows.length
       : Math.max(PAGE_SIZE, Number(savedState?.renderedCount) || PAGE_SIZE);
     paint(requestedCount, Number(savedState?.scrollY) || 0);
   }
@@ -754,7 +804,11 @@
 
   async function boot() {
     try {
-      const rows = await catalog.load();
+      let rows = await catalog.load();
+      if (new URLSearchParams(window.location.search).get("q")) {
+        await catalog.loadSearchIndex?.();
+        if (catalog.expectedCategoryCount?.() > rows.length) rows = await catalog.loadAllRows();
+      }
       const mode = document.body.dataset.pageType;
       if (mode === "product_detail") renderProduct(rows);
       else renderCategory(rows);

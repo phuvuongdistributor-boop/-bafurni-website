@@ -1,9 +1,10 @@
 (() => {
-  const VERSION = "web-r04-1-v1";
+  const VERSION = "web-r04-2-v1";
   const DATA_ROOT = "/data/web-r02/";
-  const TAXONOMY_ROOT = "/data/web-r04/";
+  const TAXONOMY_ROOT = "/data/web-r04-2/";
+  const DETAIL_ROOT = "/data/web-r04-2/";
   const CATEGORY_FILES = {
-    all: `${DATA_ROOT}product-category-all.js`,
+    all: `${TAXONOMY_ROOT}product-category-all-first.js`,
     "ghe-van-phong": `${TAXONOMY_ROOT}product-category-ghe-van-phong.js`,
     "ban-van-phong": `${TAXONOMY_ROOT}product-category-ban-van-phong.js`,
     "ban-hop": `${TAXONOMY_ROOT}product-category-ban-hop.js`,
@@ -17,6 +18,7 @@
     "noi-that-gia-dinh-gia-dung": `${TAXONOMY_ROOT}product-category-noi-that-gia-dinh-gia-dung.js`,
     "vach-phu-kien": `${TAXONOMY_ROOT}product-category-vach-phu-kien.js`
   };
+  const FULL_CATEGORY_FILES = { all: `${TAXONOMY_ROOT}product-category-all.js` };
   const CATEGORY_ALIASES = {
     "tu-hoc": "tu-ho-so",
     "tu-hoc-tai-lieu": "tu-ho-so",
@@ -26,6 +28,8 @@
   };
   const loadedFiles = new Set();
   let loadPromise = null;
+  let searchPromise = null;
+  let allRowsPromise = null;
 
   function clean(value) {
     return String(value == null ? "" : value).trim();
@@ -263,6 +267,20 @@
     };
   }
 
+  function preloadRouteData() {
+    const href = document.body?.dataset.pageType === "product_detail"
+      ? `${TAXONOMY_ROOT}product-detail-index.js`
+      : CATEGORY_FILES[requestedCategorySlug()] || CATEGORY_FILES.all;
+    const preloadHref = `${href}?v=${VERSION}`;
+    if (document.head.querySelector(`link[rel="preload"][href="${preloadHref}"]`)) return;
+    const link = document.createElement("link");
+    link.rel = "preload";
+    link.as = "script";
+    link.href = preloadHref;
+    link.dataset.baProductdbPreload = "true";
+    document.head.appendChild(link);
+  }
+
   function loadScript(file) {
     if (loadedFiles.has(file)) return Promise.resolve();
     return new Promise((resolve, reject) => {
@@ -291,24 +309,79 @@
       mode: "category-shard",
       categorySlug,
       rowsLoaded: rows.length,
-      expectedRows: payload.rowCount,
-      bundleIntegrity: rows.length === payload.rowCount && rows.every((row) => clean(row.Code) && clean(row.ProductName)),
+      expectedRows: payload.totalCount || payload.rowCount,
+      bundleIntegrity: rows.every((row) => clean(row.Code) && clean(row.ProductName)),
+      partial: categorySlug === "all" && rows.length < (payload.totalCount || payload.rowCount),
       dataFilesLoaded: loadedFiles.size,
       sourceFiles: [file]
     };
+    if (categorySlug === "all") window.setTimeout(() => { void loadAllRows(); }, 0);
     return rows;
   }
 
+  async function loadAllRows() {
+    if (!allRowsPromise) {
+      allRowsPromise = loadScript(FULL_CATEGORY_FILES.all).then(() => {
+        const payload = window.BA_PRODUCT_CATEGORY_DATA;
+        if (!payload || !Array.isArray(payload.rows)) throw new Error("Full all-catalog listing is unavailable");
+        window.BA_PRODUCT_ROWS = payload.rows;
+        const rows = uniqueRows();
+        window.BA_PRODUCT_CATALOG_QA = {
+          ...(window.BA_PRODUCT_CATALOG_QA || {}),
+          mode: "category-shard",
+          categorySlug: "all",
+          rowsLoaded: rows.length,
+          expectedRows: payload.rowCount,
+          bundleIntegrity: rows.length === payload.rowCount && rows.every((row) => clean(row.Code) && clean(row.ProductName)),
+          partial: false,
+          dataFilesLoaded: loadedFiles.size,
+          sourceFiles: [CATEGORY_FILES.all, FULL_CATEGORY_FILES.all]
+        };
+        return rows;
+      });
+    }
+    return allRowsPromise;
+  }
+
+  function expectedCategoryCount() {
+    return Number(window.BA_PRODUCT_CATALOG_QA?.expectedRows || uniqueRows().length);
+  }
+
+  async function loadSearchIndex() {
+    if (!searchPromise) {
+      searchPromise = loadScript(`${TAXONOMY_ROOT}product-search-index.js`).then(() => {
+        const index = window.BA_PRODUCT_SEARCH_INDEX;
+        if (!index || !index.entries) throw new Error("Product search index is unavailable");
+        return index;
+      });
+    }
+    return searchPromise;
+  }
+
+  function searchText(row) {
+    const description = window.BA_PRODUCT_SEARCH_INDEX?.entries?.[clean(row.Code).toUpperCase()]?.description || "";
+    return [row.Code, row.ProductName, row.Category, row.SubCategory, row.Source_Group, row.Material, description].join(" ");
+  }
+
   async function loadDetail() {
-    await loadScript(`${DATA_ROOT}product-catalog-index.js`);
-    const index = window.BA_PRODUCT_CATALOG_INDEX;
-    if (!index || !index.products) throw new Error("Product catalog index is unavailable");
+    await loadScript(`${TAXONOMY_ROOT}product-detail-index.js`);
+    const index = window.BA_PRODUCT_DETAIL_INDEX;
+    if (!index || !Array.isArray(index.products)) throw new Error("Product detail index is unavailable");
     const requested = routeToken();
-    const entry = index.products[requested]
-      || Object.values(index.products).find((item) => requested === slugify(item.code) || requested.startsWith(`${slugify(item.code)}-`));
+    const tuple = index.products.find((item) => requested === slugify(item[0]) || requested.startsWith(`${slugify(item[0])}-`));
+    const entry = tuple ? {
+      code: tuple[0],
+      shard: index.shards[tuple[1]],
+      category: index.categories[tuple[2]],
+      categoryIndex: tuple[2]
+    } : null;
     if (!entry) throw new Error(`Product code is not indexed: ${requested}`);
-    const firstCategoryShard = index.categories?.[entry.category]?.detailShard;
-    const detailShard = entry.shard.startsWith("/") ? entry.shard : `${DATA_ROOT}${entry.shard}`;
+    const firstCategoryShardIndex = index.firstShardByCategory?.[entry.categoryIndex];
+    const firstCategoryShardValue = Number.isInteger(firstCategoryShardIndex) ? index.shards[firstCategoryShardIndex] : "";
+    const firstCategoryShard = firstCategoryShardValue
+      ? (firstCategoryShardValue.startsWith("/") ? firstCategoryShardValue : `${DETAIL_ROOT}${firstCategoryShardValue}`)
+      : "";
+    const detailShard = entry.shard.startsWith("/") ? entry.shard : `${DETAIL_ROOT}${entry.shard}`;
     const files = [...new Set([detailShard, firstCategoryShard].filter(Boolean))];
     await Promise.all(files.map(loadScript));
     const rows = files.flatMap((file) => {
@@ -324,7 +397,7 @@
       expectedRows: unique.length,
       bundleIntegrity: unique.some((row) => clean(row.Code).toUpperCase() === clean(entry.code).toUpperCase()),
       dataFilesLoaded: loadedFiles.size,
-      sourceFiles: [`${DATA_ROOT}product-catalog-index.js`, ...files]
+      sourceFiles: [`${TAXONOMY_ROOT}product-detail-index.js`, ...files]
     };
     return unique;
   }
@@ -337,6 +410,10 @@
 
   window.BAProductCatalog = {
     load,
+    loadAllRows,
+    expectedCategoryCount,
+    loadSearchIndex,
+    searchText,
     rows: uniqueRows,
     routeToken,
     resolveProduct,
@@ -350,4 +427,5 @@
     detailUrl,
     toCard
   };
+  preloadRouteData();
 })();

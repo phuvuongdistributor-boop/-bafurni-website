@@ -3,6 +3,7 @@
 
   const PHONE_DISPLAY = "0929.878.666";
   const PHONE_HREF = "tel:0929878666";
+  const BRAND_LOGO = "/assets/brand/ba-furniture-approved-v2-512.png";
   const ANNOUNCEMENT_INTERVAL_MS = 4600;
   const ANNOUNCEMENT_TRANSITION_MS = 500;
   const ANNOUNCEMENT_MESSAGES = [
@@ -76,7 +77,7 @@
     return `
       <header class="pf-header" data-shared-component="SiteHeader">
         <a class="pf-brand" href="/" aria-label="BA_Furniture trang chủ">
-          <img src="/images/brand/ba-furniture-approved-v2.png" alt="" width="1536" height="1024" fetchpriority="high" />
+          <img src="${BRAND_LOGO}" alt="" width="512" height="512" loading="lazy" fetchpriority="low" decoding="async" />
           <span>BA_Furniture</span>
         </a>
         <button class="pf-menu nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Mở menu">
@@ -120,7 +121,7 @@
       <footer class="pf-footer" data-shared-component="SiteFooter">
         <div class="pf-footer-brand">
           <a class="pf-brand" href="/" aria-label="BA_Furniture trang chủ">
-            <img src="/images/brand/ba-furniture-approved-v2.png" alt="" width="1536" height="1024" loading="lazy" />
+            <img src="${BRAND_LOGO}" alt="" width="512" height="512" loading="lazy" />
             <span>BA_Furniture</span>
           </a>
           <p>Giải pháp nội thất cho văn phòng, trường học và dự án.<br />Khách hàng ở đâu, chúng tôi ở đó.</p>
@@ -421,7 +422,7 @@
     components: {
       SiteAnnouncement: "pf-announcement",
       SiteHeader: "pf-header",
-      BrandLogo: "/images/brand/ba-furniture-approved-v2.png",
+      BrandLogo: BRAND_LOGO,
       DesktopNavigation: "pf-nav",
       MobileNavigation: "pf-menu",
       SiteFooter: "pf-footer",

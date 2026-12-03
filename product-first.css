@@ -81,6 +81,13 @@ body.pf-home {
   background: rgba(255, 255, 255, 0.97);
 }
 
+/* Route pages mount the shared header after the HTML shell is parsed. Keep
+   the exact header footprint reserved until that mount completes. */
+.pf-header-slot {
+  display: block;
+  min-height: 84px;
+}
+
 .pf-brand {
   display: inline-flex;
   gap: 10px;
@@ -1102,6 +1109,10 @@ body.pf-home {
     min-height: 68px;
     padding-top: 8px;
     padding-bottom: 8px;
+  }
+
+  .pf-header-slot {
+    min-height: 68px;
   }
 
   .pf-brand img {

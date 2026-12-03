@@ -8,8 +8,23 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://bafurni.com/category.html" />
     <link rel="icon" href="/assets/brand/ba-furniture-approved-v2-512.png" type="image/png" sizes="512x512" />
-    <link rel="preload" href="assets/fonts/v9/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/fonts/v9/playfair-display-vietnamese-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/v9/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/v9/playfair-display-vietnamese-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      (() => {
+        const aliases = { locker: "tu-locker", sofa: "sofa-ghe-cho", "tu-hoc": "tu-ho-so", "truong-hoc": "noi-that-truong-hoc" };
+        const parts = location.pathname.split("/").filter(Boolean);
+        const requested = parts[0] === "danh-muc" ? (parts[1] || "all") : "all";
+        const slug = aliases[requested] || requested;
+        const file = `/data/web-r04-2/product-category-${slug === "all" ? "all-first" : slug}.js`;
+        const link = document.createElement("link");
+        link.rel = "preload";
+        link.as = "script";
+        link.fetchPriority = "high";
+        link.href = `${file}?v=web-r04-2-v1`;
+        document.head.appendChild(link);
+      })();
+    </script>
     <link rel="stylesheet" href="/style.css?v=7.0.2" />
     <link rel="stylesheet" href="/product-first.css?v=1.2.1" />
     <link rel="stylesheet" href="/storefront.css?v=1.0.0" />
@@ -27,7 +42,7 @@
     <div class="pf-announcement" data-site-announcement>
       <span data-announcement-message aria-live="polite" aria-atomic="true">Thiết kế, cung cấp và sản xuất nội thất theo yêu cầu</span>
     </div>
-    <div data-site-header></div>
+    <div class="pf-header-slot" data-site-header></div>
 
     <main id="main" class="sf-main">
       <div id="storefront-root">
@@ -43,12 +58,12 @@
     <div data-site-wizard></div>
     <div data-site-footer></div>
 
-    <script src="/lead-config.js?v=7.0.1"></script>
-    <script src="/lead-attribution.js?v=1.0.0"></script>
-    <script src="/taxonomy.js?v=web-r04-1-v1"></script>
-    <script src="/site-shell.js?v=1.3.2-logo"></script>
-    <script src="/product-catalog-runtime.js?v=web-r04-1-v1"></script>
-    <script src="/storefront.js?v=web-r04-1-v1"></script>
-    <script src="/lead-engine.js?v=7.1.1"></script>
+    <script defer src="/lead-config.js?v=7.0.1"></script>
+    <script defer src="/lead-attribution.js?v=1.0.0"></script>
+    <script defer src="/taxonomy.js?v=web-r04-2-v1"></script>
+    <script defer src="/site-shell.js?v=1.3.2-logo"></script>
+    <script defer src="/product-catalog-runtime.js?v=web-r04-2-v1"></script>
+    <script defer src="/storefront.js?v=web-r04-2-v1"></script>
+    <script defer src="/lead-engine.js?v=7.1.1"></script>
   </body>
 </html>
