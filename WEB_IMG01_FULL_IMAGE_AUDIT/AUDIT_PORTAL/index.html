@@ -1,0 +1,29 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WEB-IMG01 Image Audit</title>
+<style>
+body{font:14px Arial;margin:0;background:#f5f7fa;color:#17202a}header{position:sticky;top:0;background:#fff;border-bottom:1px solid #d9e1ea;padding:14px;z-index:2}h1{font-size:20px;margin:0 0 8px}#filters{display:flex;gap:8px;flex-wrap:wrap}input,select,button{padding:8px;border:1px solid #c7d2de;border-radius:6px;background:#fff}#count{margin-top:8px;color:#536273}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;padding:14px}.card{background:#fff;border:1px solid #d9e1ea;border-radius:8px;overflow:hidden}.card img{display:block;width:100%;height:150px;object-fit:contain;background:#fff}.meta{padding:9px}.status{font-weight:700}.PASS{color:#18794e}.FAIL{color:#b42318}.REVIEW,.UNVERIFIED{color:#9a6700}.MISSING,.BROKEN{color:#b42318}.muted{color:#667085;font-size:12px}.tag{display:inline-block;background:#eef2f6;border-radius:4px;padding:2px 4px;margin:2px;font-size:11px}a{color:#075985}@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:8px;gap:8px}.card img{height:110px}.meta{padding:6px;font-size:12px}}
+</style>
+<header><h1>WEB-IMG01 — Full Image Quality Audit</h1><div id="filters">
+<input id="q" placeholder="SKU, URL, text…">
+<select id="status"><option value="">All status</option><option>PASS</option><option>FAIL</option><option>REVIEW</option><option>UNVERIFIED</option><option>MISSING</option><option>BROKEN</option></select>
+<select id="err"><option value="">All errors</option></select>
+<select id="cat"><option value="">All categories</option></select>
+<select id="size"><option value="">All resolution</option><option>HIGH</option><option>MEDIUM</option><option>LOW</option><option>VERY_LOW</option></select>
+</div><div id="count"></div></header>
+<main id="grid" class="grid"></main>
+<script src="audit-data.js"></script>
+<script>
+const D=window.WEB_IMG01_DATA.rows,q=document.querySelector('#q'),st=document.querySelector('#status'),er=document.querySelector('#err'),ca=document.querySelector('#cat'),sz=document.querySelector('#size'),grid=document.querySelector('#grid'),count=document.querySelector('#count');
+const esc=v=>String(v||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+for(const e of [...new Set(D.flatMap(x=>(x.errorCodes||'').split('|').filter(Boolean)))].sort()) er.insertAdjacentHTML('beforeend','<option>'+esc(e)+'</option>');
+for(const c of [...new Set(D.flatMap(x=>(x.categories||'').split('|').filter(Boolean)))].sort()) ca.insertAdjacentHTML('beforeend','<option>'+esc(c)+'</option>');
+function render(){
+ const term=q.value.toLowerCase();
+ const a=D.filter(x=>(!term||JSON.stringify(x).toLowerCase().includes(term))&&(!st.value||x.status===st.value)&&(!er.value||(x.errorCodes||'').split('|').includes(er.value))&&(!ca.value||(x.categories||'').split('|').includes(ca.value))&&(!sz.value||x.resolutionBucket===sz.value));
+ count.textContent='Showing '+a.length+' / '+D.length+' unique images';
+ grid.innerHTML=a.slice(0,240).map(x=>'<article class="card"><a href="'+x.url+'" target="_blank"><img loading="lazy" src="'+(x.cachePath||'')+'" alt="'+esc(x.skus)+'"></a><div class="meta"><div><b>'+esc(x.skus||'STATIC')+'</b> <span class="'+x.status+'">'+x.status+'</span></div><div>'+esc(x.categories)+' · '+esc(x.roles)+'</div><div class="muted">'+x.width+'×'+x.height+' · '+esc(x.resolutionBucket)+' · '+esc(x.sourceDomain)+'</div><div>'+((x.errorCodes||'').split('|').filter(Boolean).map(e=>'<span class="tag">'+esc(e)+'</span>').join(''))+'</div><div class="muted">'+esc(x.ocrText)+'</div></div></article>').join('');
+}
+render();[q,st,er,ca,sz].forEach(x=>x.addEventListener('input',render));
+</script>

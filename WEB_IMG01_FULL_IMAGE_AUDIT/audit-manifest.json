@@ -1,0 +1,31 @@
+{
+  "audit": "WEB-IMG01",
+  "date": "2026-12-04",
+  "baseline": "ab4648f02c7ef005e4f528291f63ed01bf9aad31",
+  "branch": "codex/web-img01-full-image-audit-20261204",
+  "catalogRows": 2606,
+  "referenceRows": 5316,
+  "uniqueImages": 2036,
+  "pixelOpened": 1784,
+  "ocr": {
+    "status": "COMPLETE",
+    "note": "processed=2036; engine=eng; all accessible records were opened for pixel analysis; OCR cap=10000"
+  },
+  "statusCounts": {
+    "MISSING": 249,
+    "REVIEW": 1537,
+    "FAIL": 247,
+    "BROKEN": 2,
+    "UNVERIFIED": 1
+  },
+  "errorCounts": {
+    "MISSING_IMAGE": 249,
+    "LOW_RESOLUTION": 1703,
+    "NON_WHITE_BACKGROUND": 244,
+    "TEXT_OVERLAY": 6,
+    "EXTERNAL_WEBSITE": 5,
+    "THIRD_PARTY_LOGO": 5,
+    "BROKEN_URL": 2
+  },
+  "contactSheets": 52
+}
