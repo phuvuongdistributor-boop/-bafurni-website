@@ -9,12 +9,12 @@
   "pixelOpened": 1784,
   "ocr": {
     "status": "COMPLETE",
-    "note": "processed=2036; engine=eng; all accessible records were opened for pixel analysis; OCR cap=10000"
+    "note": "processed=2036; engine=eng+vie; all accessible records were opened for pixel analysis; OCR cap=10000"
   },
   "statusCounts": {
     "MISSING": 249,
-    "REVIEW": 1537,
-    "FAIL": 247,
+    "REVIEW": 1535,
+    "FAIL": 249,
     "BROKEN": 2,
     "UNVERIFIED": 1
   },
@@ -22,9 +22,10 @@
     "MISSING_IMAGE": 249,
     "LOW_RESOLUTION": 1703,
     "NON_WHITE_BACKGROUND": 244,
-    "TEXT_OVERLAY": 6,
+    "TEXT_OVERLAY": 8,
     "EXTERNAL_WEBSITE": 5,
     "THIRD_PARTY_LOGO": 5,
+    "PHONE_NUMBER": 4,
     "BROKEN_URL": 2
   },
   "contactSheets": 52

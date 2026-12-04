@@ -13,4 +13,4 @@
 - [ ] No remediation was performed.
 
 ## Counts
-{"MISSING":249,"REVIEW":1537,"FAIL":247,"BROKEN":2,"UNVERIFIED":1}
+{"MISSING":249,"REVIEW":1535,"FAIL":249,"BROKEN":2,"UNVERIFIED":1}
