@@ -1,0 +1,8 @@
+Pillow>=10.0
+pytesseract>=0.3.10
+opencv-python-headless>=4.8
+onnxruntime>=1.17
+# Optional, only after license/weight review:
+# paddleocr
+# torch
+# transformers

@@ -1,0 +1,11 @@
+{
+  "source_priority": ["ProductDB", "GoogleDrive", "GitHub", "ORIGINAL", "CURRENT", "RECOVERED", "manufacturer_web", "supplier_web", "web_search"],
+  "exact_sku_required": true,
+  "similar_product_substitution": false,
+  "pdf_fallback": false,
+  "overwrite_original": false,
+  "overwrite_master_clean": false,
+  "double_watermark": false,
+  "operations": ["KEEP", "BACKGROUND_REMOVE", "BACKGROUND_TEXT_CLEAN", "AUTHORIZED_WATERMARK_CLEAN", "INPAINT", "SOURCE_REPLACE", "CROP_CENTER", "WATERMARK_V4", "WEBP_OPTIMIZE", "MANUAL_REVIEW"],
+  "rights_review_for_unconfirmed_third_party": true
+}

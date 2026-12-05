@@ -1,0 +1,6 @@
+adapter,status,runtime,device,model,evidence
+Sharp deterministic processing,EXECUTED,Node.js,CPU,none,Real pilot files generated
+Tesseract.js OCR,EXECUTED,Node.js,CPU,Tesseract eng+vie,OCR fields in PILOT_4_SKU_QA.csv
+OpenCV,NOT_EXECUTED,Python unavailable,NVIDIA GTX 1650 present but unused,none,Fail-closed
+BiRefNet/RMBG/SAM2,NOT_LOADED,Python unavailable,GPU not benchmarked,weights not downloaded,No model READY claim
+LaMa inpainting,NOT_EXECUTED,Python unavailable,GPU not benchmarked,weights not downloaded,No inpaint claim

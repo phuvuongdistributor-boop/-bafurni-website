@@ -1,0 +1,14 @@
+{
+  "standard": "IMAGE_STANDARD_V4",
+  "master_clean": {
+    "background": "#FFFFFF",
+    "square": true,
+    "preserve_product_identity": true,
+    "allow_upscale": false,
+    "forbidden": ["third_party_ad_text", "third_party_hotline", "third_party_website", "qr", "unapproved_watermark"]
+  },
+  "marketing_watermark": "CONFIG/watermark_config.json",
+  "processing_mode": "CLEAN_NOT_REMAKE",
+  "rights_default": "USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE",
+  "blocked_action": "MANUAL_REVIEW"
+}

@@ -1,0 +1,12 @@
+{
+  "background_white_pixel_threshold": 248,
+  "minimum_short_side_for_preference": 600,
+  "target_square": true,
+  "text_residue_action": "MANUAL_REVIEW",
+  "silhouette_change_action": "BLOCKED",
+  "target_bytes": {
+    "600_800px": 100000,
+    "1200px": 200000
+  },
+  "webp_quality_sweep": [75, 80, 85, 90, 95]
+}

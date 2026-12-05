@@ -1,0 +1,38 @@
+[
+  {
+    "sku": "AT120",
+    "role": "Bàn nhân viên",
+    "source": "WEB_IMG02_2_FINAL_CLEAN/ORIGINAL/AT120.jpg",
+    "source_group": "BAN_VAN_PHONG",
+    "exact_variant": true,
+    "rights_scope": "RIGHTS_REVIEW_NON_SUPPLIER_SOURCE",
+    "operation": "BACKGROUND_REMOVE|MANUAL_REVIEW"
+  },
+  {
+    "sku": "LK48-KD",
+    "role": "Tủ locker 48 ngăn có khoang dưới",
+    "source": "WEB_IMG02_2_FINAL_CLEAN/ORIGINAL/LK48-KD.jpg",
+    "source_group": "TU_GIA_CONG",
+    "exact_variant": true,
+    "rights_scope": "USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE",
+    "operation": "BACKGROUND_REMOVE|AUTHORIZED_WATERMARK_CLEAN|MANUAL_REVIEW"
+  },
+  {
+    "sku": "TQ23",
+    "role": "Ghế giám đốc",
+    "source": "WEB_IMG02_2_FINAL_CLEAN/ORIGINAL/TQ23.jpg",
+    "source_group": "GHE_GIAM_DOC",
+    "exact_variant": true,
+    "rights_scope": "USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE",
+    "operation": "KEEP|WATERMARK_V4|WEBP_OPTIMIZE"
+  },
+  {
+    "sku": "CT2010H5",
+    "role": "Bàn họp",
+    "source": "WEB_IMG02_2_FINAL_CLEAN/ORIGINAL/CT2010H5.jpg",
+    "source_group": "BAN_HOP",
+    "exact_variant": true,
+    "rights_scope": "USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE",
+    "operation": "KEEP|WATERMARK_V4|WEBP_OPTIMIZE"
+  }
+]

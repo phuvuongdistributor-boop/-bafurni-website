@@ -1,0 +1,3 @@
+sku,status,blocker,nextSafeAction,source,authorizationScope
+AT120,BLOCKED,Repeating theone.vn watermark crosses the product; no exact clean variant or safe inpaint model was available.,Acquire exact clean source or approved masked retouch workflow.,LOCAL_PRIOR_ORIGINAL,RIGHTS_REVIEW_NON_SUPPLIER_SOURCE
+LK48-KD,BLOCKED,Showroom and VI FURNITURE watermark overlap product pixels; candidate segmentation is not safe for final clean approval.,Acquire clean exact-SKU source or owner-approved pixel-preserving mask/inpaint review.,LOCAL_PRIOR_RECOVERED_SOURCE,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE

@@ -1,0 +1,19 @@
+{
+  "ocr": {
+    "primary": "Tesseract",
+    "secondary": "PaddleOCR",
+    "status_local": "Tesseract.js available; PaddleOCR not loaded"
+  },
+  "segmentation": {
+    "preferred": ["BiRefNet", "RMBG", "SAM2"],
+    "status_local": "No Python runtime or model weights; deterministic mask fallback only",
+    "fail_closed": true
+  },
+  "inpainting": {
+    "preferred": ["OpenCV", "LaMa"],
+    "status_local": "Not run; explicit mask/model required",
+    "fail_closed": true
+  },
+  "paid_api": false,
+  "gpu_execution": "only_after_real_model_inference"
+}
