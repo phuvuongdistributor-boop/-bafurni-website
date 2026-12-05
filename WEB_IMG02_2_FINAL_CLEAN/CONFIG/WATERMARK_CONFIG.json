@@ -1,0 +1,22 @@
+{
+  "standard": "IMAGE_STANDARD_V4",
+  "baseline": "926fb328980d722e7cc8715524af057cbee04001",
+  "text": "0929.878.666",
+  "opacity": 0.08,
+  "rotationDegrees": -50,
+  "direction": "bottom-left-to-top-right",
+  "fontFamily": "Arial",
+  "fontWeight": 600,
+  "fontColor": "#555555",
+  "fontSizeRatio": 0.056,
+  "position": "exact image center",
+  "horizontalAlignment": "center",
+  "verticalAlignment": "center",
+  "repeat": 1,
+  "shadow": false,
+  "stroke": false,
+  "background": false,
+  "logo": false,
+  "slogan": false,
+  "renderMethod": "deterministic SVG composited by Sharp"
+}

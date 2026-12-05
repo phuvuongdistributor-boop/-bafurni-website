@@ -1,0 +1,13 @@
+sku,sourceGroup,sourceProvenance,authorizationScope,previousOwnerVisualApproval,processingStatus,rightsNote
+TQ23,GHE_GIAM_DOC,IMG02.1 approved pilot master from ProductDB/current source asset,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,OWNER_VISUAL_APPROVED_PREVIOUS,READY_FOR_OWNER_REVIEW,No new license evidence invented.
+SG550,GHE_NHAN_VIEN,IMG02.1 QR-cleaned master from ProductDB/current source asset,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,OWNER_VISUAL_APPROVED_PREVIOUS,READY_FOR_OWNER_REVIEW,No new license evidence invented.
+SL601S,GHE_CHAN_QUY,IMG02.1 approved pilot master from ProductDB/current source asset,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,OWNER_VISUAL_APPROVED_PREVIOUS,READY_FOR_OWNER_REVIEW,No new license evidence invented.
+DT1890H2,BAN_GIAM_DOC,IMG02.1 approved pilot master from ProductDB/current source asset,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,OWNER_VISUAL_APPROVED_PREVIOUS,READY_FOR_OWNER_REVIEW,No new license evidence invented.
+AT120,BAN_VAN_PHONG,The One source URL; only 580x580 repeating-watermark source was evidenced,RIGHTS_REVIEW_NON_SUPPLIER_SOURCE,NO,BLOCKED,Manufacturer/source-site image not treated as supplier-scope authorization.
+CT2010H5,BAN_HOP,IMG02.1 recovered exact-SKU local 1200x1200 clean asset,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,OWNER_VISUAL_APPROVED_PREVIOUS,READY_FOR_OWNER_REVIEW,No new license evidence invented.
+TU09CK,TU_HO_SO_SAT,IMG02.1 approved pilot master from ProductDB/current source asset,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,OWNER_VISUAL_APPROVED_PREVIOUS,READY_FOR_OWNER_REVIEW,No new license evidence invented.
+AT1260,TU_HO_SO_GO,IMG02.1 approved pilot master from ProductDB/current source asset,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,OWNER_VISUAL_APPROVED_PREVIOUS,READY_FOR_OWNER_REVIEW,No new license evidence invented.
+LK48-KD,TU_GIA_CONG,Vinamax product-page source; 650x650 showroom image with VI FURNITURE mark,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,NO,BLOCKED,No new license evidence invented.
+GTT15DL,KE_KHO,IMG02.1 approved pilot master from ProductDB/current source asset,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,OWNER_VISUAL_APPROVED_PREVIOUS,READY_FOR_OWNER_REVIEW,No new license evidence invented.
+BHS20-2,BAN_GHE_TRUONG_HOC,IMG02.1 approved pilot master from ProductDB/current source asset,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,OWNER_VISUAL_APPROVED_PREVIOUS,READY_FOR_OWNER_REVIEW,No new license evidence invented.
+SF01,SOFA_VAN_PHONG,IMG02.1 approved pilot master from ProductDB/current source asset,USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE,OWNER_VISUAL_APPROVED_PREVIOUS,READY_FOR_OWNER_REVIEW,No new license evidence invented.
