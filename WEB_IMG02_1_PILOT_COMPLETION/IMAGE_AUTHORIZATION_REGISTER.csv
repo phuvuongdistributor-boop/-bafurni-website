@@ -1,0 +1,7 @@
+sourceId,sourceDomain,sourceType,authorizationStatus,scope,appliesTo,notes
+NOITHAT_HOAPHAT,noithathoaphat.com,manufacturer/supplier,USER_CONFIRMED_AUTHORIZATION,Supplier image use and editing for BA_Furniture sales/marketing,"TQ23, SG550, SL601S, DT1890H2, CT2010H5, TU09CK, AT1260, GTT15DL, BHS20-2, SF01 and matching ProductDB source rows",Do not extend to unrelated third-party marks.
+THEONE,theone.vn,manufacturer/supplier,USER_CONFIRMED_AUTHORIZATION,Supplier image use and editing for BA_Furniture sales/marketing,AT120,Watermark intersects product; no cleanup claimed.
+VINAMAX,vinamax.net.vn,supplier/source trail,USER_CONFIRMED_AUTHORIZATION,Supplier image use and editing for BA_Furniture sales/marketing,Tủ Gia Công recovery rows and LK48-KD,VI FURNITURE watermark remains under review; no unauthorized removal.
+LOCAL_PRODUCTDB_MEDIA,local BAFurniture_ProductDB_Auto4 media,existing local asset,USER_CONFIRMED_AUTHORIZATION_SOURCE_SCOPE,Staging review only; no production mapping change,CT2010H5 candidates,Product identity evidenced by ProductDB image trail; owner approval not claimed.
+GOOGLE_SEARCH,google.com/search,search index only,NOT_COVERED,No image license or source identity inferred,GHE_NHAP 88 identities,Search URLs are blockers; no scraping or substitution.
+UNMAPPED_TU_GIA_CONG_2,not identified,missing ProductDB row,NOT_AVAILABLE,No source evidence,Tủ Gia Công 2 68 identities,Requires source archive or manufacturer evidence.

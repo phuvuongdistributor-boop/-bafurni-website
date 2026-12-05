@@ -1,0 +1,4045 @@
+{
+  "generatedFromDriveSpreadsheet": "MASTER_DB LIVE ProductDB V2 2026-06-22 3228 SKU",
+  "spreadsheetId": "1-KhoUZ_A88aKLNKdiqwbb0HWD8aE5MNYp9wrDBB4dmw",
+  "missing": [
+    {
+      "identity": "assets/product_images/ghe_nhap/1.jpg",
+      "skus": "1",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/2008.jpg",
+      "skus": "2008",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/4019.jpg",
+      "skus": "4019",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/621.jpg",
+      "skus": "621",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/8015.jpg",
+      "skus": "8015",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/899.jpg",
+      "skus": "899",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/JY081.jpg",
+      "skus": "JY081",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK-50KC.jpg",
+      "skus": "LK-50KC",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK100.jpg",
+      "skus": "LK100",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK40ĐBT.jpg",
+      "skus": "LK40ĐBT|LK40%C4%90BT",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-36-ngan-6-khoang.jpg",
+      "skus": "LOCKER_36_NGAN_6_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/MDD.jpg",
+      "skus": "MDD",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k2.jpg",
+      "skus": "NTP09K2",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp118s.jpg",
+      "skus": "NTP118S",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp985.jpg",
+      "skus": "NTP985",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntpyt-01.jpg",
+      "skus": "NTPYT-01",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/pc2s.jpg",
+      "skus": "PC2S",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-02CMT.jpg",
+      "skus": "TSMN-02CMT",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-16N.jpg",
+      "skus": "TSMN-16N",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-CM02.jpg",
+      "skus": "TSMN-CM02",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-2B.jpg",
+      "skus": "TSQA-2B",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K5.jpg",
+      "skus": "TSVP-K5",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TVS-01C.jpg",
+      "skus": "TVS-01C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/1001.jpg",
+      "skus": "1001",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/245.jpg",
+      "skus": "245",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/4020.jpg",
+      "skus": "4020",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/668.jpg",
+      "skus": "668",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/8016.jpg",
+      "skus": "8016",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/900.jpg",
+      "skus": "900",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK01.jpg",
+      "skus": "LK01",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK12-2C.jpg",
+      "skus": "LK12-2C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK48-KD.jpg",
+      "skus": "LK48-KD",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-8-ngan-2-khoang.jpg",
+      "skus": "LOCKER_8_NGAN_2_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/mnntp984-3k.jpg",
+      "skus": "MNNTP984-3K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k2sa.jpg",
+      "skus": "NTP09K2SA",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp15f.jpg",
+      "skus": "NTP15F",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp985-4k.jpg",
+      "skus": "NTP985-4K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/O06.jpg",
+      "skus": "O06",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/phong-chay-chua-chay-am-tuong.jpg",
+      "skus": "PHONG_CHAY_CHUA_CHAY_AM_TUONG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-08.jpg",
+      "skus": "TSMN-08",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-18.jpg",
+      "skus": "TSMN-18",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-CM03.jpg",
+      "skus": "TSMN-CM03",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-3B1K.jpg",
+      "skus": "TSQA-3B1K",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K5QA.jpg",
+      "skus": "TSVP-K5QA",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TVS-02.jpg",
+      "skus": "TVS-02",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/W070.jpg",
+      "skus": "W070",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/1003-1NAN.jpg",
+      "skus": "1003-1NAN",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/333A.jpg",
+      "skus": "333A",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/5003.jpg",
+      "skus": "5003",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/7005.jpg",
+      "skus": "7005",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/8025.jpg",
+      "skus": "8025",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/9001.jpg",
+      "skus": "9001",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/dien-thoai-50-ngan.jpg",
+      "skus": "DIEN_THOAI_50_NGAN",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK02.jpg",
+      "skus": "LK02",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK12-3C.jpg",
+      "skus": "LK12-3C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK72N.jpg",
+      "skus": "LK72N",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-9-ngan-3-khoang.jpg",
+      "skus": "LOCKER_9_NGAN_3_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k3.jpg",
+      "skus": "NTP09K3",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp3bks.jpg",
+      "skus": "NTP3BKS",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp985-8k.jpg",
+      "skus": "NTP985-8K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/O81.jpg",
+      "skus": "O81",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/qa4s.jpg",
+      "skus": "QA4S",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-08CM.jpg",
+      "skus": "TSMN-08CM",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-18K.jpg",
+      "skus": "TSMN-18K",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-CM04.jpg",
+      "skus": "TSMN-CM04",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-2CL.jpg",
+      "skus": "TSVP-2CL",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K6.jpg",
+      "skus": "TSVP-K6",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TVS-1M.jpg",
+      "skus": "TVS-1M",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/W090.jpg",
+      "skus": "W090",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/1003-4NAN.jpg",
+      "skus": "1003-4NAN",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/366.jpg",
+      "skus": "366",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/5004.jpg",
+      "skus": "5004",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/7006.jpg",
+      "skus": "7006",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/8026.jpg",
+      "skus": "8026",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/9002.jpg",
+      "skus": "9002",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK03.jpg",
+      "skus": "LK03",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK15.jpg",
+      "skus": "LK15",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK90.jpg",
+      "skus": "LK90",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-canh-kinh-mica.jpg",
+      "skus": "LOCKER_CANH_KINH_MICA",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k3b.jpg",
+      "skus": "NTP09K3B",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp3f.jpg",
+      "skus": "NTP3F",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp986.jpg",
+      "skus": "NTP986",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/pc1s.jpg",
+      "skus": "PC1S",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-08K.jpg",
+      "skus": "TSMN-08K",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-20.jpg",
+      "skus": "TSMN-20",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-01C.jpg",
+      "skus": "TSQA-01C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-3BK.jpg",
+      "skus": "TSVP-3BK",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K8.jpg",
+      "skus": "TSVP-K8",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/XD.jpg",
+      "skus": "XD",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/1666A.jpg",
+      "skus": "1666A",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/4001.jpg",
+      "skus": "4001",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/5031.jpg",
+      "skus": "5031",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/7008.jpg",
+      "skus": "7008",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/816-5.jpg",
+      "skus": "816-5",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/9012.jpg",
+      "skus": "9012",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK04.jpg",
+      "skus": "LK04",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK16.jpg",
+      "skus": "LK16",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/LN.jpg",
+      "skus": "LN",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-co-lo-thoang-khi.jpg",
+      "skus": "LOCKER_CO_LO_THOANG_KHI",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/mam-non-15-ngan.jpg",
+      "skus": "MAM_NON_15_NGAN",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k3g.jpg",
+      "skus": "NTP09K3G",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp4f.jpg",
+      "skus": "NTP4F",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp986-3k.jpg",
+      "skus": "NTP986-3K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-09.jpg",
+      "skus": "TSMN-09",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-20K.jpg",
+      "skus": "TSMN-20K",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-02C.jpg",
+      "skus": "TSQA-02C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-3KS.jpg",
+      "skus": "TSVP-3KS",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "https://noithathoaphat.comhttps://noithathoaphat.com/Uploads/images/thiet-bi-y-te/TYT01.jpg",
+      "skus": "TYT01I430",
+      "sourceGroups": "NOI_THAT_Y_TE",
+      "status": "BROKEN",
+      "errorCodes": "BROKEN_URL"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/2001.jpg",
+      "skus": "2001",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/4005.jpg",
+      "skus": "4005",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/5032.jpg",
+      "skus": "5032",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/730.jpg",
+      "skus": "730",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/819.jpg",
+      "skus": "819",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/9951.jpg",
+      "skus": "9951",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/C-88.jpg",
+      "skus": "C-88",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/DT.jpg",
+      "skus": "DT",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK05.jpg",
+      "skus": "LK05",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK18.jpg",
+      "skus": "LK18",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-10-ngan-2-khoang.jpg",
+      "skus": "LOCKER_10_NGAN_2_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/mam-non-20a.jpg",
+      "skus": "MAM_NON_20A",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k3l.jpg",
+      "skus": "NTP09K3L",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp981-3k.jpg",
+      "skus": "NTP981-3K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp986-4k.jpg",
+      "skus": "NTP986-4K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TS-08.jpg",
+      "skus": "TS-08",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-09K.jpg",
+      "skus": "TSMN-09K",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-21.jpg",
+      "skus": "TSMN-21",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-03B.jpg",
+      "skus": "TSQA-03B",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K2CK.jpg",
+      "skus": "TSVP-K2CK",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/2002.jpg",
+      "skus": "2002",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/4008-1-NAN.jpg",
+      "skus": "4008-1-NAN",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/5035.jpg",
+      "skus": "5035",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/7301.jpg",
+      "skus": "7301",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/8301.jpg",
+      "skus": "8301",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/A38.jpg",
+      "skus": "A38",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ke-gia-sach-3-khoang.jpg",
+      "skus": "KE_GIA_SACH_3_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK06-1C.jpg",
+      "skus": "LK06-1C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK20.jpg",
+      "skus": "LK20",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-12-ngan-2-khoang.jpg",
+      "skus": "LOCKER_12_NGAN_2_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/MC.jpg",
+      "skus": "MC",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k4.jpg",
+      "skus": "NTP09K4",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp982.jpg",
+      "skus": "NTP982",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp987-3k.jpg",
+      "skus": "NTP987-3K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TS-K3QA.jpg",
+      "skus": "TS-K3QA",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-10.jpg",
+      "skus": "TSMN-10",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-24.jpg",
+      "skus": "TSMN-24",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-03C.jpg",
+      "skus": "TSQA-03C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K2CS.jpg",
+      "skus": "TSVP-K2CS",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/2003.jpg",
+      "skus": "2003",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/4008-4-NAN.jpg",
+      "skus": "4008-4-NAN",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/5037.jpg",
+      "skus": "5037",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/7302.jpg",
+      "skus": "7302",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/8302.jpg",
+      "skus": "8302",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/A39.jpg",
+      "skus": "A39",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK06-2C.jpg",
+      "skus": "LK06-2C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK24.jpg",
+      "skus": "LK24",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-12-ngan-3-khoang.jpg",
+      "skus": "LOCKER_12_NGAN_3_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp-01.jpg",
+      "skus": "NTP-01",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k5ck.jpg",
+      "skus": "NTP09K5CK",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp982-2k.jpg",
+      "skus": "NTP982-2K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp987-5k.jpg",
+      "skus": "NTP987-5K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TS-LKTK.jpg",
+      "skus": "TS-LKTK",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-12.jpg",
+      "skus": "TSMN-12",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-25.jpg",
+      "skus": "TSMN-25",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-04C.jpg",
+      "skus": "TSQA-04C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K2KT.jpg",
+      "skus": "TSVP-K2KT",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "https://noithathoaphat.comhttps://noithathoaphat.com/Uploads/images/thiet-bi-y-te/tu-do-y-te-tyt02.jpg",
+      "skus": "TYT02I430",
+      "sourceGroups": "NOI_THAT_Y_TE",
+      "status": "BROKEN",
+      "errorCodes": "BROKEN_URL"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/2004.jpg",
+      "skus": "2004",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/4009B.jpg",
+      "skus": "4009B",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/5039.jpg",
+      "skus": "5039",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/8001.jpg",
+      "skus": "8001",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/868.jpg",
+      "skus": "868",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/A526-3.jpg",
+      "skus": "A526-3",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/linh-kien-dien-48-ngan.jpg",
+      "skus": "LINH_KIEN_DIEN_48_NGAN",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK06-3C.jpg",
+      "skus": "LK06-3C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK25.jpg",
+      "skus": "LK25",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-15-ngan-3-khoang.jpg",
+      "skus": "LOCKER_15_NGAN_3_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp-hs1.jpg",
+      "skus": "NTP-HS1",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k6.jpg",
+      "skus": "NTP09K6",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp983.jpg",
+      "skus": "NTP983",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp987-6k.jpg",
+      "skus": "NTP987-6K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TS-PCCC.jpg",
+      "skus": "TS-PCCC",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-12K.jpg",
+      "skus": "TSMN-12K",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-28.jpg",
+      "skus": "TSMN-28",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-05C.jpg",
+      "skus": "TSQA-05C",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K2ST.jpg",
+      "skus": "TSVP-K2ST",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TĐBN.jpg",
+      "skus": "TĐBN|T%C4%90BN",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/XL.jpg",
+      "skus": "XL",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/2005.jpg",
+      "skus": "2005",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/4009C.jpg",
+      "skus": "4009C",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/588.jpg",
+      "skus": "588",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/8002.jpg",
+      "skus": "8002",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/881.jpg",
+      "skus": "881",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/linh-kien-dien-75-ngan.jpg",
+      "skus": "LINH_KIEN_DIEN_75_NGAN",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK08.jpg",
+      "skus": "LK08",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK25MK.jpg",
+      "skus": "LK25MK",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-1-cua-1-khoang-co-thanh-t.jpg",
+      "skus": "LOCKER_1_CUA_1_KHOANG_CO_THANH_T",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp07.jpg",
+      "skus": "NTP07",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k7ck.jpg",
+      "skus": "NTP09K7CK",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp983-2k.jpg",
+      "skus": "NTP983-2K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp987-8k.jpg",
+      "skus": "NTP987-8K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TS-VS01.jpg",
+      "skus": "TS-VS01",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-15.jpg",
+      "skus": "TSMN-15",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-28K.jpg",
+      "skus": "TSMN-28K",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-06.jpg",
+      "skus": "TSQA-06",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K2V.jpg",
+      "skus": "TSVP-K2V",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/XS01.jpg",
+      "skus": "XS01",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/2006.jpg",
+      "skus": "2006",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/4010B.jpg",
+      "skus": "4010B",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/6020-DA.jpg",
+      "skus": "6020-DA",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/8012.jpg",
+      "skus": "8012",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/882.jpg",
+      "skus": "882",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/cong-cu.jpg",
+      "skus": "CONG_CU",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/FY61-1.jpg",
+      "skus": "FY61-1",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/J098A.jpg",
+      "skus": "J098A",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK-10N.jpg",
+      "skus": "LK-10N",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK08Đ.jpg",
+      "skus": "LK08Đ|LK08%C4%90",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK30.jpg",
+      "skus": "LK30",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-25-ngan-5-khoang.jpg",
+      "skus": "LOCKER_25_NGAN_5_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp08g.jpg",
+      "skus": "NTP08G",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k7ckg.jpg",
+      "skus": "NTP09K7CKG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp984.jpg",
+      "skus": "NTP984",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp988-3k.jpg",
+      "skus": "NTP988-3K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ts2s.jpg",
+      "skus": "TS2S",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-15K.jpg",
+      "skus": "TSMN-15K",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-30.jpg",
+      "skus": "TSMN-30",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-08.jpg",
+      "skus": "TSQA-08",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K3.jpg",
+      "skus": "TSVP-K3",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/2007.jpg",
+      "skus": "2007",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/4010C.jpg",
+      "skus": "4010C",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/616.jpg",
+      "skus": "616",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/8013.jpg",
+      "skus": "8013",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/883.jpg",
+      "skus": "883",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/D003.jpg",
+      "skus": "D003",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/gia-ke-sach-2-khoang.jpg",
+      "skus": "GIA_KE_SACH_2_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/JY080.jpg",
+      "skus": "JY080",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK-20Đ.jpg",
+      "skus": "LK-20Đ|LK-20%C4%90",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK09.jpg",
+      "skus": "LK09",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/LK36.jpg",
+      "skus": "LK36",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/locker-30-ngan-5-khoang.jpg",
+      "skus": "LOCKER_30_NGAN_5_KHOANG",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/MD.jpg",
+      "skus": "MD",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k10.jpg",
+      "skus": "NTP09K10",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp09k8.jpg",
+      "skus": "NTP09K8",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntp984-4k.jpg",
+      "skus": "NTP984-4K",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/replacements/sanxuattusat_real_clean/ntps09ck.jpg",
+      "skus": "NTPS09CK",
+      "sourceGroups": "Tủ Gia Công 2",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-02CM.jpg",
+      "skus": "TSMN-02CM",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-16K.jpg",
+      "skus": "TSMN-16K",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSMN-6CCC.jpg",
+      "skus": "TSMN-6CCC",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSQA-10.jpg",
+      "skus": "TSQA-10",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images_cleaned/imported_sources/vinamax/TSVP-K4.jpg",
+      "skus": "TSVP-K4",
+      "sourceGroups": "Tủ Gia Công",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "assets/product_images/ghe_nhap/W118.jpg",
+      "skus": "W118",
+      "sourceGroups": "GHE_NHAP",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    },
+    {
+      "identity": "UNKNOWN",
+      "skus": "BRIC01|DOTGTT15|DOTGTT20|KBT02|KG0898|KG1499|KG1699|KG18",
+      "sourceGroups": "BAN_VAN_PHONG|GIA_KE_SAT|NOI_THAT_GIA_DUNG",
+      "status": "MISSING",
+      "errorCodes": "MISSING_IMAGE"
+    }
+  ],
+  "productdbRows": [
+    {
+      "Code": "BRIC01",
+      "ProductName": "Bàn văn phòng BRIC01",
+      "Category": "BÀN",
+      "SubCategory": "OFFICE_DESK",
+      "Source_Group": "BAN_VAN_PHONG",
+      "Variant": "ME",
+      "Image_URL": "",
+      "Image_Source": "NO_IMAGE_REQUIRED",
+      "Source_URL": "",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "4001",
+      "ProductName": "Ghế lưới chân quỳ chữ A 4001",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/4001.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=4001+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+ch%C3%A2n+qu%E1%BB%B3+ch%E1%BB%AF+A+4001",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "4019",
+      "ProductName": "Ghế lưới chân quỳ lưng thấp 4019",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/4019.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=4019+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0ng+th%E1%BA%A5p+4019",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "4009C",
+      "ProductName": "Ghế lưới chân quỳ lưng thấp 4009C",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/4009C.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=4009C+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0ng+th%E1%BA%A5p+4009C",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "4020",
+      "ProductName": "Ghế lưới lưng cao 4020",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/4020.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=4020+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+l%C6%B0ng+cao+4020",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "4010C",
+      "ProductName": "Ghế chân quỳ lưới lưng cao 4010C",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/4010C.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=4010C+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+l%C6%B0ng+cao+4010C",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "4005",
+      "ProductName": "Ghế xoay lưới 4005",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/4005.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=4005+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+4005",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "5003",
+      "ProductName": "Ghế xoay lưới tựa đầu (CM) 5003",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/5003.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=5003+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+t%E1%BB%B1a+%C4%91%E1%BA%A7u+%28CM%29+5003",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "1003-1NAN",
+      "ProductName": "Ghế xoay lưới 1003-1",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/1003-1NAN.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=1003-1NAN+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+1003-1",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "1003-4NAN",
+      "ProductName": "Ghế xoay lưới 1003-4",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/1003-4NAN.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=1003-4NAN+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+1003-4",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "5004",
+      "ProductName": "Ghế xoay lưới tựa đầu (CN) 5004",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/5004.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=5004+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+t%E1%BB%B1a+%C4%91%E1%BA%A7u+%28CN%29+5004",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "2001",
+      "ProductName": "Ghế chân quỳ lưới lưng thấp 2001",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/2001.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=2001+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+l%C6%B0ng+th%E1%BA%A5p+2001",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "2002",
+      "ProductName": "Ghế chân quỳ lưới lưng cao 2002",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/2002.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=2002+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+l%C6%B0ng+cao+2002",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "2003",
+      "ProductName": "Ghế chân quỳ da lưng thấp 2003",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/2003.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=2003+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+da+l%C6%B0ng+th%E1%BA%A5p+2003",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "2004",
+      "ProductName": "Ghế chân quỳ lưới lưng cao 2004",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/2004.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=2004+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+l%C6%B0ng+cao+2004",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "9001",
+      "ProductName": "Ghế xoay lưới 9001",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/9001.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=9001+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+9001",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "W118",
+      "ProductName": "Ghế chân quỳ da W118",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Vàng",
+      "Image_URL": "assets/product_images/ghe_nhap/W118.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=W118+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+da+W118",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "868",
+      "ProductName": "Ghế xoay lưới tựa đầu 868",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/868.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=868+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+t%E1%BB%B1a+%C4%91%E1%BA%A7u+868",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "A526-3",
+      "ProductName": "Ghế xoay lưới tựa,ngả,đỡ chân CC A526",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/A526-3.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=A526-3+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+t%E1%BB%B1a%2Cng%E1%BA%A3%2C%C4%91%E1%BB%A1+ch%C3%A2n+CC+A526",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "366",
+      "ProductName": "Ghế xoay lưới tựa,ngả,đỡ chân 366",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/366.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=366+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+t%E1%BB%B1a%2Cng%E1%BA%A3%2C%C4%91%E1%BB%A1+ch%C3%A2n+366",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "A39",
+      "ProductName": "Ghế Giám đốc CC A39",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/A39.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=A39+Gh%E1%BA%BF+Gi%C3%A1m+%C4%91%E1%BB%91c+CC+A39",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "A38",
+      "ProductName": "Ghế Giám đốc CC A38",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/A38.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=A38+Gh%E1%BA%BF+Gi%C3%A1m+%C4%91%E1%BB%91c+CC+A38",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "1",
+      "ProductName": "Ghế Giám đốc CC 001",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/1.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=1+Gh%E1%BA%BF+Gi%C3%A1m+%C4%91%E1%BB%91c+CC+001",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "245",
+      "ProductName": "Ghế Giám đốc CC 245",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Nâu",
+      "Image_URL": "assets/product_images/ghe_nhap/245.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=245+Gh%E1%BA%BF+Gi%C3%A1m+%C4%91%E1%BB%91c+CC+245",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "JY080",
+      "ProductName": "Ghế da leader CC JY080",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/JY080.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=JY080+Gh%E1%BA%BF+da+leader+CC+JY080",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "JY081",
+      "ProductName": "Ghế da leader CC JY080",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Cam",
+      "Image_URL": "assets/product_images/ghe_nhap/JY081.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=JY081+Gh%E1%BA%BF+da+leader+CC+JY080",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "XL",
+      "ProductName": "Ghế chân quỳ XL",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Xanh lá",
+      "Image_URL": "assets/product_images/ghe_nhap/XL.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=XL+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+XL",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "DT",
+      "ProductName": "Ghế chân quỳ DT",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen\ntrắng",
+      "Image_URL": "assets/product_images/ghe_nhap/DT.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=DT+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+DT",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "MD",
+      "ProductName": "Ghế chân quỳ MD",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/MD.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=MD+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+MD",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "MDD",
+      "ProductName": "Ghế chân quỳ MDD",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đỏ",
+      "Image_URL": "assets/product_images/ghe_nhap/MDD.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=MDD+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+MDD",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "XD",
+      "ProductName": "Ghế chân quỳ XD",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Xanh\nbiển",
+      "Image_URL": "assets/product_images/ghe_nhap/XD.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=XD+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+XD",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "5031",
+      "ProductName": "Ghế đệm da 5031",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Nâu, Xám",
+      "Image_URL": "assets/product_images/ghe_nhap/5031.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=5031+Gh%E1%BA%BF+%C4%91%E1%BB%87m+da+5031",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "MC",
+      "ProductName": "Ghế chân quỳ MC",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Cam",
+      "Image_URL": "assets/product_images/ghe_nhap/MC.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=MC+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+MC",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LN",
+      "ProductName": "Ghế chân quỳ lưng nhựa LN",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Trắng, ko đệm",
+      "Image_URL": "assets/product_images/ghe_nhap/LN.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=LN+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0ng+nh%E1%BB%B1a+LN",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "5032",
+      "ProductName": "Ghế đệm da 5032",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Trắng\nkem",
+      "Image_URL": "assets/product_images/ghe_nhap/5032.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=5032+Gh%E1%BA%BF+%C4%91%E1%BB%87m+da+5032",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "7005",
+      "ProductName": "Ghế xoay lưng lưới 7005",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/7005.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=7005+Gh%E1%BA%BF+xoay+l%C6%B0ng+l%C6%B0%E1%BB%9Bi+7005",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "7006",
+      "ProductName": "Ghế xoay lưng lưới 7006",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Xám\ntrắng",
+      "Image_URL": "assets/product_images/ghe_nhap/7006.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=7006+Gh%E1%BA%BF+xoay+l%C6%B0ng+l%C6%B0%E1%BB%9Bi+7006",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "8015",
+      "ProductName": "Ghế lưới chân quỳ 8015",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/8015.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=8015+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+ch%C3%A2n+qu%E1%BB%B3+8015",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "8016",
+      "ProductName": "Ghế lưới chân quỳ 8016",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Ghi",
+      "Image_URL": "assets/product_images/ghe_nhap/8016.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=8016+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+ch%C3%A2n+qu%E1%BB%B3+8016",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "7008",
+      "ProductName": "Ghế lưới xoay tựa đầu 7008",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/7008.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=7008+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+7008",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "588",
+      "ProductName": "Ghế lưới xoay tựa đầu 558",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen trắng",
+      "Image_URL": "assets/product_images/ghe_nhap/588.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=588+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+558",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "881",
+      "ProductName": "Ghế lưới xoay tựa đầu 881",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/881.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=881+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+881",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "883",
+      "ProductName": "Ghế lưới xoay tựa đầu 883",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Xám\ntrắng",
+      "Image_URL": "assets/product_images/ghe_nhap/883.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=883+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+883",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "8001",
+      "ProductName": "Ghế chân quỳ lưới 8001",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/8001.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=8001+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+8001",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "8002",
+      "ProductName": "Ghế chân quỳ lưới 8002",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Xám",
+      "Image_URL": "assets/product_images/ghe_nhap/8002.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=8002+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+8002",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "8012",
+      "ProductName": "Ghế chân quỳ lưới 8012",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/8012.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=8012+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+8012",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "6020-DA",
+      "ProductName": "Ghế chân quỳ da 6020",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen da",
+      "Image_URL": "assets/product_images/ghe_nhap/6020-DA.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=6020-DA+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+da+6020",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "4010B",
+      "ProductName": "Ghế chân quỳ da 4010B",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Dend",
+      "Image_URL": "assets/product_images/ghe_nhap/4010B.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=4010B+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+da+4010B",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "4009B",
+      "ProductName": "Ghế chân quỳ da 4009B",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen da",
+      "Image_URL": "assets/product_images/ghe_nhap/4009B.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=4009B+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+da+4009B",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "4008-1-NAN",
+      "ProductName": "Ghế chân quỳ da 4008-1",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/4008-1-NAN.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=4008-1-NAN+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+da+4008-1",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "4008-4-NAN",
+      "ProductName": "Ghế chân quỳ da 4008-4",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "DA",
+      "Image_URL": "assets/product_images/ghe_nhap/4008-4-NAN.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=4008-4-NAN+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+da+4008-4",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "1001",
+      "ProductName": "Ghế xoay lưới 1001",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/1001.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=1001+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+1001",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "2005",
+      "ProductName": "Ghế xoay lưới lưng thấp 2005",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/2005.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=2005+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+l%C6%B0ng+th%E1%BA%A5p+2005",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "2006",
+      "ProductName": "Ghế xoay lưới lưng cao 2006",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/2006.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=2006+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+l%C6%B0ng+cao+2006",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "2007",
+      "ProductName": "Ghế xoay da lưng thấp 2007",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/2007.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=2007+Gh%E1%BA%BF+xoay+da+l%C6%B0ng+th%E1%BA%A5p+2007",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "2008",
+      "ProductName": "Ghế xoay da lưng cao 2008",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/2008.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=2008+Gh%E1%BA%BF+xoay+da+l%C6%B0ng+cao+2008",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "W090",
+      "ProductName": "Ghế xoay da Leader W090",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/W090.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=W090+Gh%E1%BA%BF+xoay+da+Leader+W090",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "W070",
+      "ProductName": "Ghế xoay da Leader W070",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/W070.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=W070+Gh%E1%BA%BF+xoay+da+Leader+W070",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "333A",
+      "ProductName": "Ghế xoay da CC Leader 333A",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/333A.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=333A+Gh%E1%BA%BF+xoay+da+CC+Leader+333A",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "8013",
+      "ProductName": "Chân quỳ lưới 8013",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Xám\ntrắng",
+      "Image_URL": "assets/product_images/ghe_nhap/8013.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=8013+Ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+8013",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "J098A",
+      "ProductName": "Ghế xoay lưới tựa đầu J098A",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/J098A.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=J098A+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+t%E1%BB%B1a+%C4%91%E1%BA%A7u+J098A",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "9012",
+      "ProductName": "Ghế xoay lưới tựa đầu 9012",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Xám",
+      "Image_URL": "assets/product_images/ghe_nhap/9012.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=9012+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+t%E1%BB%B1a+%C4%91%E1%BA%A7u+9012",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "5037",
+      "ProductName": "Ghế da Leader Nữ CC 5037",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Trắng\ncam",
+      "Image_URL": "assets/product_images/ghe_nhap/5037.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=5037+Gh%E1%BA%BF+da+Leader+N%E1%BB%AF+CC+5037",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "9002",
+      "ProductName": "Ghế xoay lưới 9002",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Xám\nTrắng",
+      "Image_URL": "assets/product_images/ghe_nhap/9002.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=9002+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+9002",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "C-88",
+      "ProductName": "Ghế da Giám đốc C-88",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/C-88.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=C-88+Gh%E1%BA%BF+da+Gi%C3%A1m+%C4%91%E1%BB%91c+C-88",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "5035",
+      "ProductName": "Ghế da Leader Nữ 5035",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Kem",
+      "Image_URL": "assets/product_images/ghe_nhap/5035.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=5035+Gh%E1%BA%BF+da+Leader+N%E1%BB%AF+5035",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "1666A",
+      "ProductName": "Ghế da Leader Nữ 1666A",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Xám",
+      "Image_URL": "assets/product_images/ghe_nhap/1666A.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=1666A+Gh%E1%BA%BF+da+Leader+N%E1%BB%AF+1666A",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "FY61-1",
+      "ProductName": "Ghế da Leader Nữ FY61-1",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/FY61-1.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=FY61-1+Gh%E1%BA%BF+da+Leader+N%E1%BB%AF+FY61-1",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "5039",
+      "ProductName": "Ghế giám đốc da đỡ chân 5039",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Nâu",
+      "Image_URL": "assets/product_images/ghe_nhap/5039.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=5039+Gh%E1%BA%BF+gi%C3%A1m+%C4%91%E1%BB%91c+da+%C4%91%E1%BB%A1+ch%C3%A2n+5039",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "8025",
+      "ProductName": "Ghế chân quỳ lưới 8025",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/8025.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=8025+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+8025",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "8026",
+      "ProductName": "Ghế chân quỳ lưới 8026",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Xám\ntrắng",
+      "Image_URL": "assets/product_images/ghe_nhap/8026.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=8026+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+8026",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "8301",
+      "ProductName": "Ghế chân quỳ lưới 8301",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/8301.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=8301+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+8301",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "8302",
+      "ProductName": "Ghế chân quỳ lưới 8302",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Ghi",
+      "Image_URL": "assets/product_images/ghe_nhap/8302.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=8302+Gh%E1%BA%BF+ch%C3%A2n+qu%E1%BB%B3+l%C6%B0%E1%BB%9Bi+8302",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "7301",
+      "ProductName": "Ghế lưới xoay 7301",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/7301.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=7301+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+xoay+7301",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "7302",
+      "ProductName": "Ghế lưới xoay 7302",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Ghi",
+      "Image_URL": "assets/product_images/ghe_nhap/7302.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=7302+Gh%E1%BA%BF+l%C6%B0%E1%BB%9Bi+xoay+7302",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "819",
+      "ProductName": "Ghế xoay tựa đầu 819",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Trắng",
+      "Image_URL": "assets/product_images/ghe_nhap/819.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=819+Gh%E1%BA%BF+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+819",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "882",
+      "ProductName": "Ghế xoay tựa đầu 882",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/882.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=882+Gh%E1%BA%BF+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+882",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "O81",
+      "ProductName": "Ghế da giám đốc 081",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Ghi cam\nBe ghi",
+      "Image_URL": "assets/product_images/ghe_nhap/O81.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=O81+Gh%E1%BA%BF+da+gi%C3%A1m+%C4%91%E1%BB%91c+081",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "O06",
+      "ProductName": "Ghế xoay tựa đầu 006",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen trắng",
+      "Image_URL": "assets/product_images/ghe_nhap/O06.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=O06+Gh%E1%BA%BF+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+006",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "616",
+      "ProductName": "Ghế xoay tựa đầu 616",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen trắng",
+      "Image_URL": "assets/product_images/ghe_nhap/616.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=616+Gh%E1%BA%BF+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+616",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "899",
+      "ProductName": "Ghế xoay tựa đầu 899",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen trắng",
+      "Image_URL": "assets/product_images/ghe_nhap/899.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=899+Gh%E1%BA%BF+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+899",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "816-5",
+      "ProductName": "Ghế xoay tựa đầu 816-5",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/816-5.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=816-5+Gh%E1%BA%BF+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+816-5",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "XS01",
+      "ProductName": "Ghế xoay tựa đầu XS01",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "LUOI",
+      "Image_URL": "assets/product_images/ghe_nhap/XS01.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=XS01+Gh%E1%BA%BF+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+XS01",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "900",
+      "ProductName": "Ghế xoay tựa đầu 900",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Ghi +\nĐen",
+      "Image_URL": "assets/product_images/ghe_nhap/900.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=900+Gh%E1%BA%BF+xoay+t%E1%BB%B1a+%C4%91%E1%BA%A7u+900",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "730",
+      "ProductName": "Ghế xoay lưới 730",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/730.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=730+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+730",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "D003",
+      "ProductName": "Ghế da Giám đốc thư giãn D003",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Be",
+      "Image_URL": "assets/product_images/ghe_nhap/D003.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=D003+Gh%E1%BA%BF+da+Gi%C3%A1m+%C4%91%E1%BB%91c+th%C6%B0+gi%C3%A3n+D003",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "9951",
+      "ProductName": "Ghế da giám đốc cao cấp 9951",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/9951.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=9951+Gh%E1%BA%BF+da+gi%C3%A1m+%C4%91%E1%BB%91c+cao+c%E1%BA%A5p+9951",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "621",
+      "ProductName": "Ghế Xoay lưới tựa 621",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/621.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=621+Gh%E1%BA%BF+Xoay+l%C6%B0%E1%BB%9Bi+t%E1%BB%B1a+621",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "668",
+      "ProductName": "Ghế xoay lưới 668",
+      "Category": "GHẾ",
+      "SubCategory": "OFFICE_CHAIR",
+      "Source_Group": "GHE_NHAP",
+      "Variant": "Trắng Đen",
+      "Image_URL": "assets/product_images/ghe_nhap/668.jpg",
+      "Image_Source": "Excel: Ghế Nhập Phú Vương.xlsx",
+      "Source_URL": "https://www.google.com/search?q=668+Gh%E1%BA%BF+xoay+l%C6%B0%E1%BB%9Bi+668",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "DOTGTT15",
+      "ProductName": "Giá kệ sắt DOTGTT15",
+      "Category": "KỆ",
+      "SubCategory": "STEEL_SHELVING",
+      "Source_Group": "GIA_KE_SAT",
+      "Variant": "SAT",
+      "Image_URL": "",
+      "Image_Source": "NO_IMAGE_REQUIRED",
+      "Source_URL": "",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "DOTGTT20",
+      "ProductName": "Giá kệ sắt DOTGTT20",
+      "Category": "KỆ",
+      "SubCategory": "STEEL_SHELVING",
+      "Source_Group": "GIA_KE_SAT",
+      "Variant": "SAT",
+      "Image_URL": "",
+      "Image_Source": "NO_IMAGE_REQUIRED",
+      "Source_URL": "",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "KG18",
+      "ProductName": "Sản phẩm gia dụng KG18",
+      "Category": "GIA_DUNG",
+      "SubCategory": "SAN_PHAM_GIA_DUNG",
+      "Source_Group": "NOI_THAT_GIA_DUNG",
+      "Variant": "SAT",
+      "Image_URL": "",
+      "Image_Source": "NO_IMAGE_REQUIRED",
+      "Source_URL": "",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "KG0898",
+      "ProductName": "Sản phẩm gia dụng KG0898",
+      "Category": "GIA_DUNG",
+      "SubCategory": "SAN_PHAM_GIA_DUNG",
+      "Source_Group": "NOI_THAT_GIA_DUNG",
+      "Variant": "SAT",
+      "Image_URL": "",
+      "Image_Source": "NO_IMAGE_REQUIRED",
+      "Source_URL": "",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "KG1499",
+      "ProductName": "Sản phẩm gia dụng KG1499",
+      "Category": "GIA_DUNG",
+      "SubCategory": "SAN_PHAM_GIA_DUNG",
+      "Source_Group": "NOI_THAT_GIA_DUNG",
+      "Variant": "SAT",
+      "Image_URL": "",
+      "Image_Source": "NO_IMAGE_REQUIRED",
+      "Source_URL": "",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "KG1699",
+      "ProductName": "Sản phẩm gia dụng KG1699",
+      "Category": "GIA_DUNG",
+      "SubCategory": "SAN_PHAM_GIA_DUNG",
+      "Source_Group": "NOI_THAT_GIA_DUNG",
+      "Variant": "SAT",
+      "Image_URL": "",
+      "Image_Source": "NO_IMAGE_REQUIRED",
+      "Source_URL": "",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "KBT02",
+      "ProductName": "Bàn gấp KBT02",
+      "Category": "BÀN",
+      "SubCategory": "BAN_GAP",
+      "Source_Group": "NOI_THAT_GIA_DUNG",
+      "Variant": "INOX",
+      "Image_URL": "",
+      "Image_Source": "NO_IMAGE_REQUIRED",
+      "Source_URL": "",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TYT01I430",
+      "ProductName": "Tủ y tế TYT01I430",
+      "Category": "TỦ",
+      "SubCategory": "TU",
+      "Source_Group": "NOI_THAT_Y_TE",
+      "Variant": "INOX",
+      "Image_URL": "https://noithathoaphat.comhttps://noithathoaphat.com/Uploads/images/thiet-bi-y-te/TYT01.jpg",
+      "Image_Source": "NOITHATHOAPHAT",
+      "Source_URL": "https://noithathoaphat.com/tu-y-te-tyt01i430",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TYT02I430",
+      "ProductName": "Tủ thuốc inox TYT02I430",
+      "Category": "TỦ",
+      "SubCategory": "TU",
+      "Source_Group": "NOI_THAT_Y_TE",
+      "Variant": "INOX",
+      "Image_URL": "https://noithathoaphat.comhttps://noithathoaphat.com/Uploads/images/thiet-bi-y-te/tu-do-y-te-tyt02.jpg",
+      "Image_Source": "NOITHATHOAPHAT",
+      "Source_URL": "https://noithathoaphat.com/tu-thuoc-inox-tyt02i430",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK48-KD",
+      "ProductName": "Tủ locker 48 ngăn có khoang dưới",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK48-KD.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-locker-48-ngan-co-khoang-duoi",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TS-LKTK",
+      "ProductName": "Tủ sắt locker thêm khay",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TS-LKTK.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-them-khay",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-6CCC",
+      "ProductName": "Tủ sắt mầm non 6 cánh chăn chiếu",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-6CCC.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-6-canh-chan-chieu",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TVS-01C",
+      "ProductName": "Tủ sắt đựng dụng cụ vệ sinh 1 cánh",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TVS-01C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-dung-dung-cu-ve-sinh-1-canh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K2V",
+      "ProductName": "Tủ sắt văn phòng K2 cánh kính màu vàng",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K2V.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-k2-canh-kinh-mau-vang",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TS-K3QA",
+      "ProductName": "Tủ sắt K3 quần áo",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TS-K3QA.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-k3-quan-ao",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-3B1K",
+      "ProductName": "Tủ sắt quần áo 3 buồng 1 ngăn kéo",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-3B1K.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-3-buong-1-ngan-keo",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK-20Đ",
+      "ProductName": "Tủ sắt locker 20 ngăn màu đen trắng",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK-20Đ.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-20-ngan-mau-den-trang",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TS-PCCC",
+      "ProductName": "Tủ sắt phòng cháy chữa cháy",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TS-PCCC.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-phong-chay-chua-chay",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-02CM",
+      "ProductName": "Tủ sắt mầm non chăn màn 2 cánh màu xanh cam",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-02CM.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-chan-man-2-canh-mau-xanh-cam",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-03B",
+      "ProductName": "Tủ sắt quần áo 3 buồng",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-03B.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-3-buong",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K3",
+      "ProductName": "Tủ sắt văn phòng K3",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K3.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-k3",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-2B",
+      "ProductName": "Tủ sắt quần áo 2 buồng",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-2B.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-2-buong",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TS-08",
+      "ProductName": "Tủ sắt 8 cánh màu trắng vàng",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TS-08.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-8-canh-mau-trang-vang",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TĐBN",
+      "ProductName": "Tủ đựng bình nước",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TĐBN.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-dung-binh-nuoc",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-08CM",
+      "ProductName": "Tủ mầm non chăn màn 8 cánh",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-08CM.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-mam-non-chan-man-8-canh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-2CL",
+      "ProductName": "Tủ sắt văn phòng 2 cánh lùa",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-2CL.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-2-canh-lua",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-01C",
+      "ProductName": "Tủ sắt quần áo 1 cánh",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-01C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-1-canh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-02C",
+      "ProductName": "Tủ sắt quần áo 2 cánh",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-02C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-2-canh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-03C",
+      "ProductName": "Tủ sắt quần áo 3 cánh",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-03C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-3-canh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-04C",
+      "ProductName": "Tủ sắt quần áo 4 cánh",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-04C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-4-canh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-05C",
+      "ProductName": "Tủ sắt quần áo 5 cánh",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-05C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-5-canh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-06",
+      "ProductName": "Tủ sắt quần áo 6 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-06.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-6-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-08",
+      "ProductName": "Tủ sắt quần áo 8 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-08.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-8-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSQA-10",
+      "ProductName": "Tủ sắt quần áo 10 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSQA-10.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-quan-ao-10-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-02CMT",
+      "ProductName": "Tủ sắt mầm non chăn màn 2 cánh thấp",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-02CMT.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-chan-man-2-canh-thap",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-08",
+      "ProductName": "Tủ sắt mầm non 8 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-08.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-8-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-08K",
+      "ProductName": "Tủ sắt mầm non 8 ngăn thêm khay giày dép",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-08K.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-8-ngan-them-khay-giay-dep",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-09",
+      "ProductName": "Tủ sắt mầm non 9 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-09.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-9-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-09K",
+      "ProductName": "Tủ sắt mầm non 9 ngăn thêm khay giày dép",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-09K.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-9-ngan-them-khay-giay-dep",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-10",
+      "ProductName": "Tủ sắt mầm non 10 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-10.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-10-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-12",
+      "ProductName": "Tủ sắt mầm non 12 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-12.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-12-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-12K",
+      "ProductName": "Tủ sắt mầm non 12 ngăn thêm khay giày dép",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-12K.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-12-ngan-them-khay-giay-dep",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-15",
+      "ProductName": "Tủ sắt mầm non 15 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-15.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-15-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-15K",
+      "ProductName": "Tủ sắt mầm non 15 ngăn thêm khay giày dép",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-15K.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-15-ngan-them-khay-giay-dep",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-16N",
+      "ProductName": "Tủ sắt mầm non 16 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-16N.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-16-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-16K",
+      "ProductName": "Tủ sắt mầm non 16 ngăn thêm khay giày dép",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-16K.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-16-ngan-them-khay-giay-dep",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-18",
+      "ProductName": "Tủ sắt mầm non 18 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-18.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-18-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-18K",
+      "ProductName": "Tủ sắt mầm non 18 ngăn thêm khay giày dép",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-18K.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-18-ngan-them-khay-giay-dep",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-20",
+      "ProductName": "Tủ sắt mầm non 20 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-20.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-20-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-20K",
+      "ProductName": "Tủ sắt mầm non 20 ngăn thêm khay giày dép",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-20K.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-20-ngan-them-khay-giay-dep",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-21",
+      "ProductName": "Tủ sắt mầm non 21 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-21.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-21-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-24",
+      "ProductName": "Tủ sắt mầm non 24 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-24.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-24-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-25",
+      "ProductName": "Tủ sắt mầm non 25 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-25.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-25-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-28",
+      "ProductName": "Tủ sắt mầm non 28 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-28.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-28-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-28K",
+      "ProductName": "Tủ sắt mầm non 28 ngăn thêm khay giày dép",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-28K.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-28-ngan-them-khay-giay-dep",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-30",
+      "ProductName": "Tủ sắt mầm non 30 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-30.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-30-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-CM02",
+      "ProductName": "Tủ sắt mầm non chăn màn 2 cánh",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-CM02.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-chan-man-2-canh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K5QA",
+      "ProductName": "Tủ sắt K5 quần áo",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K5QA.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-k5-quan-ao",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK01",
+      "ProductName": "Tủ sắt locker 1 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK01.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-1-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK02",
+      "ProductName": "Tủ sắt locker 2 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK02.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-2-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK03",
+      "ProductName": "Tủ sắt locker 3 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK03.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-3-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK04",
+      "ProductName": "Tủ sắt locker 4 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK04.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-4-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK05",
+      "ProductName": "Tủ sắt locker 5 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK05.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-5-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK06-1C",
+      "ProductName": "Tủ sắt locker 6 ngăn 1 cột",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK06-1C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-6-ngan-1-cot",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK06-2C",
+      "ProductName": "Tủ sắt locker 6 ngăn 2 cột",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK06-2C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-6-ngan-2-cot",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK06-3C",
+      "ProductName": "Tủ sắt locker 6 ngăn 3 cột",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK06-3C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-6-ngan-3-cot",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK08",
+      "ProductName": "Tủ sắt locker 8 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK08.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-8-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK09",
+      "ProductName": "Tủ sắt locker 9 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK09.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-9-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK-10N",
+      "ProductName": "Tủ sắt locker 10 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK-10N.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-10-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK12-2C",
+      "ProductName": "Tủ sắt locker 12 ngăn 2 cột",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK12-2C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-12-ngan-2-cot",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK12-3C",
+      "ProductName": "Tủ sắt locker 12 ngăn 3 cột",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK12-3C.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-12-ngan-3-cot",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK15",
+      "ProductName": "Tủ sắt locker 15 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK15.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-15-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK16",
+      "ProductName": "Tủ sắt locker 16 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK16.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-16-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK18",
+      "ProductName": "Tủ sắt locker 18 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK18.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-18-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK20",
+      "ProductName": "Tủ sắt locker 20 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK20.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-20-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK24",
+      "ProductName": "Tủ sắt locker 24 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK24.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-24-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK25",
+      "ProductName": "Tủ sắt locker 25 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK25.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-25-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK30",
+      "ProductName": "Tủ sắt locker 30 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK30.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-30-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TVS-02",
+      "ProductName": "Tủ sắt đựng dụng cụ vệ sinh màu xám",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TVS-02.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-dung-dung-cu-ve-sinh-mau-xam",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TVS-1M",
+      "ProductName": "Tủ sắt đựng dụng cụ vệ sinh 1m",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TVS-1M.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-dung-dung-cu-ve-sinh-1m",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TS-VS01",
+      "ProductName": "Tủ sắt đựng dụng cụ vệ sinh mái vát",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TS-VS01.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-dung-dung-cu-ve-sinh-mai-vat",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK40ĐBT",
+      "ProductName": "Tủ sắt locker 40 ngăn đựng bì thư",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK40ĐBT.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-40-ngan-dung-bi-thu",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK25MK",
+      "ProductName": "Tủ sắt locker 25 ngăn kính mika",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK25MK.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-25-ngan-kinh-mika",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK08Đ",
+      "ProductName": "Tủ sắt locker 8 ngăn thêm khay để giày dép",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK08Đ.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-8-ngan-them-khay-de-giay-dep",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK-50KC",
+      "ProductName": "Tủ sắt locker 50 ngăn để giày dép",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK-50KC.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-50-ngan-de-giay-dep",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK72N",
+      "ProductName": "Tủ sắt locker 72 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK72N.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-72-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK36",
+      "ProductName": "Tủ sắt locker 36 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK36.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-36-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK90",
+      "ProductName": "Tủ sắt locker 90 ngăn để điện thoại",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK90.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-90-ngan-de-dien-thoai",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "LK100",
+      "ProductName": "Tủ sắt locker 100 ngăn để điện thoại",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/LK100.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-locker-100-ngan-de-dien-thoai",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-CM03",
+      "ProductName": "Tủ sắt mầm non chăn màn 3 cánh",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-CM03.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-chan-man-3-canh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSMN-CM04",
+      "ProductName": "Tủ sắt mầm non chăn màn 4 cánh",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSMN-CM04.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-mam-non-chan-man-4-canh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K4",
+      "ProductName": "Tủ sắt văn phòng 4 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K4.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-4-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K6",
+      "ProductName": "Tủ sắt văn phòng 6 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K6.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-6-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K8",
+      "ProductName": "Tủ sắt văn phòng 8 ngăn",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K8.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-8-ngan",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-3BK",
+      "ProductName": "Tủ sắt văn phòng 3 cánh kính",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-3BK.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-3-canh-kinh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K2KT",
+      "ProductName": "Tủ sắt văn phòng K2 cánh kính thấp",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K2KT.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-k2-canh-kinh-thap",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K2ST",
+      "ProductName": "Tủ sắt văn phòng K2 cánh sắt thấp",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K2ST.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-k2-canh-sat-thap",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-3KS",
+      "ProductName": "Tủ sắt văn phòng 3 cánh kính suốt",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-3KS.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-3-canh-kinh-suot",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K2CK",
+      "ProductName": "Tủ sắt văn phòng K2 cánh kính",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K2CK.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-k2-canh-kinh",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K2CS",
+      "ProductName": "Tủ sắt văn phòng K2 cánh sắt",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K2CS.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-k2-canh-sat",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TSVP-K5",
+      "ProductName": "Tủ sắt văn phòng K5",
+      "Category": "TỦ",
+      "SubCategory": "STEEL_CABINET",
+      "Source_Group": "Tủ Gia Công",
+      "Variant": "",
+      "Image_URL": "assets/product_images/vinamax/TSVP-K5.jpg",
+      "Image_Source": "VINAMAX",
+      "Source_URL": "https://vinamax.net.vn/tu-sat-van-phong-k5",
+      "Status": "ACTIVE"
+    }
+  ]
+}
