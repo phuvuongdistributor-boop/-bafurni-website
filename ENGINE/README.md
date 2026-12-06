@@ -4,16 +4,21 @@ The engine is staging-only. It keeps `ORIGINAL` immutable, resolves exact SKU
 sources, records SHA-256/provenance, fails closed when a model or rights scope
 is missing, and separates `MASTER_CLEAN` from `MARKETING_WATERMARK`.
 
-## Local execution in this environment
+## WEB-IMG03.1 real AI execution
 
-Python is not installed in the current Windows host. The pilot is therefore
-executed by `node_engine_runner.js`, a real Sharp/Tesseract adapter that uses
-the same locked V4 config and emits real image files. It is not a model-based
-segmentation claim.
+The pilot uses `real_ai_pilot.py` with a pinned BiRefNet_lite-matting 512 ONNX
+model. DirectML is selected when available, followed by CUDA and then CPU.
+The runner writes actual masks and candidates, and the pipeline only marks a
+job `SUCCESS` after file-open, SHA-256, and technical-QA gates pass.
+
+The full 1024px BiRefNet_lite ONNX export was also tested but exceeded the
+available CPU/GPU memory on this host. The 512px MIT model was used for the
+real four-SKU pilot. LK48-KD remains `MANUAL_REVIEW` because its real mask was
+empty; no fallback candidate is promoted automatically.
 
 ```powershell
-node ENGINE/node_engine_runner.js
-node TESTS/run_node_tests.js
+python ENGINE/real_ai_pilot.py --model <MODEL_PATH> --manifest CONFIG/real_ai_pilot_sources.json --pilot-root <PILOT_ROOT> --output <OUTPUT> --config CONFIG/image_standard_v4.json
+python ENGINE/finalize_real_ai_pilot.py --output <OUTPUT>
 ```
 
 ## Python/Colab execution
@@ -25,5 +30,7 @@ pip install -r requirements.txt
 python -m image_engine.pipeline --config CONFIG/image_standard_v4.json --input-manifest CONFIG/pilot_sources.json --output ./run --dry-run
 ```
 
-The optional model adapters remain disabled until their weights are downloaded,
-license is reviewed, and inference is benchmarked on the target device.
+For Colab, use `notebooks/AUTO_IMAGE_ENGINE_COLAB.ipynb`. It mounts Drive,
+clones the exact branch, installs `requirements-real-ai.txt` plus the GPU ONNX
+runtime, verifies the model SHA-256, executes the four-SKU pilot, and writes
+the review package back to Drive.

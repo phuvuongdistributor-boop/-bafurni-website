@@ -1,0 +1,49 @@
+[
+  {
+    "sku": "AT120",
+    "role": "Bàn nhân viên",
+    "source": "PILOT_INPUTS/AT120.jpg",
+    "source_url": "https://noithathoaphat.com.vn/product_images/q/036/ban-lam-viec-hoa-phat-AT120__09274_zoom.jpg",
+    "source_group": "BAN_VAN_PHONG",
+    "exact_variant": true,
+    "rights_scope": "SUPPLIER_SOURCE_SCOPE_REVIEW",
+    "mode": "AI_SOURCE_REPLACE",
+    "expected_color": "vân gỗ sáng",
+    "expected_dimensions_evidence": "source image binary inspected; product page/URL identifies AT120"
+  },
+  {
+    "sku": "LK48-KD",
+    "role": "Tủ locker 48 ngăn có khoang dưới",
+    "source": "PILOT_INPUTS/LK48-KD.jpg",
+    "source_url": "https://vinamax.net.vn/wp-content/uploads/2026/06/tu-locker-48-ngan-khoang-duoi.jpg",
+    "source_page": "https://vinamax.net.vn/tu-locker-48-ngan-co-khoang-duoi",
+    "source_group": "TU_GIA_CONG",
+    "exact_variant": true,
+    "rights_scope": "USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE",
+    "mode": "AI_BACKGROUND_REMOVE",
+    "expected_color": "ghi sáng",
+    "expected_dimensions_evidence": "650x650 source; page states 6 cột x 8 hàng = 48 ngăn and 2 khoang dưới"
+  },
+  {
+    "sku": "TQ23",
+    "role": "Ghế giám đốc",
+    "source": "PILOT_INPUTS/TQ23.jpg",
+    "control_master": "PILOT_INPUTS/TQ23_MASTER_CLEAN.webp",
+    "source_group": "GHE_GIAM_DOC",
+    "exact_variant": true,
+    "rights_scope": "USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE",
+    "mode": "CONTROL_KEEP_MASTER",
+    "expected_dimensions_evidence": "inherited approved MASTER_CLEAN from WEB-IMG03.0"
+  },
+  {
+    "sku": "CT2010H5",
+    "role": "Bàn họp",
+    "source": "PILOT_INPUTS/CT2010H5.jpg",
+    "control_master": "PILOT_INPUTS/CT2010H5_MASTER_CLEAN.webp",
+    "source_group": "BAN_HOP",
+    "exact_variant": true,
+    "rights_scope": "USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE",
+    "mode": "CONTROL_KEEP_MASTER",
+    "expected_dimensions_evidence": "inherited approved MASTER_CLEAN from WEB-IMG03.0"
+  }
+]

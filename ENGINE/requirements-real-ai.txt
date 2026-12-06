@@ -1,0 +1,4 @@
+numpy>=1.23
+Pillow>=9.5
+onnxruntime>=1.17; platform_system != "Linux"
+onnxruntime-gpu>=1.17; platform_system == "Linux"

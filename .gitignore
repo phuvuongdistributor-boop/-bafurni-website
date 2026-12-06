@@ -1,6 +1,8 @@
 .artifact-sl-chair/
 .artifact-gl4xx/
 **/__pycache__/
+/.runtime/
+/WEB_IMG03_1_REAL_AI_EXECUTION/
 *.inspect.ndjson
 qa/sl-chair-theone/*
 !qa/sl-chair-theone/APPROVED_IMAGE_SELECTION.md
