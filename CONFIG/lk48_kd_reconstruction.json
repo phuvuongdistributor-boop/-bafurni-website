@@ -1,0 +1,55 @@
+{
+  "sku": "LK48-KD",
+  "asset_type": "RECONSTRUCTED_3D",
+  "mode": "RECONSTRUCT_3D",
+  "clean_attempt_status": "FAILED",
+  "source_replace_attempt_status": "FAILED",
+  "source": {
+    "page_url": "https://vinamax.net.vn/tu-locker-48-ngan-co-khoang-duoi",
+    "image_url": "https://vinamax.net.vn/wp-content/uploads/2026/06/tu-locker-48-ngan-khoang-duoi.jpg",
+    "provenance": "VINAMAX_SOURCE_PAGE_AND_IMAGE",
+    "authorization_scope": "USER_CONFIRMED_AUTHORIZATION_SUPPLIER_SCOPE"
+  },
+  "verified": {
+    "upper_columns": 6,
+    "upper_rows": 8,
+    "small_compartment_count": 48,
+    "lower_compartment_count": 2,
+    "lock_presence_per_small_door": true,
+    "material": "cold-rolled steel with powder coating",
+    "color": "light gray",
+    "lower_doors": 2
+  },
+  "visual_only": {
+    "cabinet_front_is_flat_and_rectangular": true,
+    "small_front_locks_are_visible": true,
+    "lower_vertical_handles_are_visible": true,
+    "closed_lower_plinth": true,
+    "catalog_three_quarter_view": true
+  },
+  "unknown": [
+    "absolute_width_mm",
+    "absolute_height_mm",
+    "absolute_depth_mm",
+    "sheet_thickness_mm",
+    "exact_lock_model",
+    "exact_handle_model",
+    "exact_base_foot_geometry",
+    "manufacturer_technical_drawing"
+  ],
+  "render": {
+    "width": 1200,
+    "height": 1200,
+    "background": "#FFFFFF",
+    "renderer": "PARAMETRIC_MESH_RENDERER_CPU_V1",
+    "camera": "catalog_three_quarter_front_right",
+    "marketing_watermark": {
+      "text": "0929.878.666",
+      "opacity": 0.08,
+      "rotation_degrees": -50,
+      "font_size_ratio": 0.056,
+      "font_color": "#555555",
+      "repeat": 1
+    }
+  }
+}

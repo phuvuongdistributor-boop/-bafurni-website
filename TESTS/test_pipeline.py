@@ -6,10 +6,26 @@ from pathlib import Path
 
 from PIL import Image
 
-from image_engine.pipeline import run
+from image_engine.pipeline import run, select_adapter_mode
 
 
 class PipelineTests(unittest.TestCase):
+    def test_reconstruct_3d_is_only_a_failed_clean_replace_fallback(self):
+        self.assertEqual(
+            select_adapter_mode({
+                "mode": "RECONSTRUCT_3D",
+                "attempts": {"CLEAN": "FAILED", "SOURCE_REPLACE": "BLOCKED"},
+            }),
+            "RECONSTRUCT_3D",
+        )
+        self.assertEqual(
+            select_adapter_mode({
+                "mode": "RECONSTRUCT_3D",
+                "attempts": {"CLEAN": "SUCCESS", "SOURCE_REPLACE": "FAILED"},
+            }),
+            "MANUAL_REVIEW",
+        )
+
     def test_delegate_is_not_completed_and_resume_retries(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

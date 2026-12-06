@@ -3,6 +3,7 @@
 **/__pycache__/
 /.runtime/
 /WEB_IMG03_1_REAL_AI_EXECUTION/
+/WEB_IMG03_2A_3D_RECONSTRUCTION/
 *.inspect.ndjson
 qa/sl-chair-theone/*
 !qa/sl-chair-theone/APPROVED_IMAGE_SELECTION.md

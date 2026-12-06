@@ -24,6 +24,31 @@ VALID_STATUSES = {
     "MANUAL_REVIEW",
 }
 
+# Adapter modes are separate from job statuses.  3D reconstruction is a
+# fail-closed fallback after both CLEAN and SOURCE_REPLACE fail.
+ADAPTER_MODES = ("KEEP", "CLEAN", "SOURCE_REPLACE", "RECONSTRUCT_3D")
+FAILURE_STATES = ("FAILED", "BLOCKED", "MANUAL_REVIEW", "NOT_FOUND")
+
+
+def select_adapter_mode(item: Dict) -> str:
+    """Select the first viable image path, with 3D as a fallback."""
+    requested = item.get("mode")
+    attempts = item.get("attempts", {}) or {}
+    if requested in ("KEEP", "CLEAN", "SOURCE_REPLACE"):
+        return requested
+    if requested == "RECONSTRUCT_3D":
+        clean = attempts.get("CLEAN", item.get("clean_attempt_status"))
+        replacement = attempts.get("SOURCE_REPLACE", item.get("source_replace_attempt_status"))
+        if clean in FAILURE_STATES and replacement in FAILURE_STATES:
+            return "RECONSTRUCT_3D"
+        return "MANUAL_REVIEW"
+    for mode in ("KEEP", "CLEAN", "SOURCE_REPLACE"):
+        if attempts.get(mode) == "SUCCESS":
+            return mode
+    if attempts.get("CLEAN") in FAILURE_STATES and attempts.get("SOURCE_REPLACE") in FAILURE_STATES:
+        return "RECONSTRUCT_3D"
+    return "MANUAL_REVIEW"
+
 
 def _now() -> str:
     return datetime.now(timezone.utc).isoformat()

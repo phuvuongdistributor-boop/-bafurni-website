@@ -34,3 +34,12 @@ For Colab, use `notebooks/AUTO_IMAGE_ENGINE_COLAB.ipynb`. It mounts Drive,
 clones the exact branch, installs `requirements-real-ai.txt` plus the GPU ONNX
 runtime, verifies the model SHA-256, executes the four-SKU pilot, and writes
 the review package back to Drive.
+
+## Parametric 3D fallback
+
+`image_engine/reconstruction_3d.py` is a deterministic CPU fallback for
+`RECONSTRUCT_3D`. It exports an OBJ/MTL mesh and a 1200×1200 catalog render.
+The pipeline selects this mode only after CLEAN and SOURCE_REPLACE are
+explicitly failed or blocked. The current pilot is LK48-KD only and keeps
+unknown dimensions and hardware in `MANUAL_REVIEW`; the render is never
+represented as a photograph.
