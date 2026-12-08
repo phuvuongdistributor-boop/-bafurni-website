@@ -233,7 +233,13 @@ class Segmenter(object):
             opts.intra_op_num_threads = int(os.environ.get("BA_ORT_THREADS", "8"))
             opts.inter_op_num_threads = 1
             opts.enable_mem_pattern = False
-            providers = ["CPUExecutionProvider"]
+            preferred_provider = str(os.environ.get("BA_ORT_PROVIDER", "CPUExecutionProvider")).strip()
+            available_providers = list(ort.get_available_providers())
+            providers = [preferred_provider] if preferred_provider in available_providers else []
+            if "CPUExecutionProvider" in available_providers and "CPUExecutionProvider" not in providers:
+                providers.append("CPUExecutionProvider")
+            if not providers:
+                providers = ["CPUExecutionProvider"]
             self.session = ort.InferenceSession(str(self.model_path), sess_options=opts, providers=providers)
             inp = self.session.get_inputs()[0]
             self.input_name = inp.name
